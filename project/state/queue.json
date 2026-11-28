@@ -57975,12 +57975,14 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 3,
       "priority": 5,
       "started": "2026-11-28T23:16:34+00:00",
-      "worker": 0
+      "worker": 0,
+      "finished": "2026-11-28T23:17:00+00:00",
+      "seconds": 26.6
     },
     {
       "id": "E11_fj_celery_oracle_young_H30_s100",
@@ -58028,10 +58030,14 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:17:20+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T23:17:39+00:00",
+      "seconds": 18.6
     },
     {
       "id": "E11_fj_celery_oracle_old_H180_s100",
@@ -58045,10 +58051,14 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:17:00+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T23:17:20+00:00",
+      "seconds": 19.5
     },
     {
       "id": "E11_fj_celery_oracle_s101",
@@ -58077,12 +58087,14 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 3,
       "priority": 5,
       "started": "2026-11-28T23:16:34+00:00",
-      "worker": 1
+      "worker": 1,
+      "finished": "2026-11-28T23:16:59+00:00",
+      "seconds": 24.8
     },
     {
       "id": "E11_fj_celery_oracle_young_H30_s101",
@@ -58130,10 +58142,16 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:17:44+00:00",
+      "worker": 0,
+      "resets": 1,
+      "log": [
+        "2026-11-28T23:17:44+00:00 reset running->pending on restart (attempt refunded)"
+      ]
     },
     {
       "id": "E11_fj_celery_oracle_old_H180_s101",
@@ -58147,10 +58165,14 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:17:01+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T23:17:18+00:00",
+      "seconds": 17.6
     },
     {
       "id": "E11_fj_celery_oracle_s102",
@@ -58179,12 +58201,14 @@
         "project": "fj_celery",
         "seed": 102
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 3,
       "priority": 5,
       "started": "2026-11-28T23:16:34+00:00",
-      "worker": 2
+      "worker": 2,
+      "finished": "2026-11-28T23:17:00+00:00",
+      "seconds": 26.1
     },
     {
       "id": "E11_fj_celery_oracle_young_H30_s102",
@@ -58232,10 +58256,16 @@
         "project": "fj_celery",
         "seed": 102
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:17:44+00:00",
+      "worker": 1,
+      "resets": 1,
+      "log": [
+        "2026-11-28T23:17:44+00:00 reset running->pending on restart (attempt refunded)"
+      ]
     },
     {
       "id": "E11_fj_celery_oracle_old_H180_s102",
@@ -58249,10 +58279,14 @@
         "project": "fj_celery",
         "seed": 102
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:17:01+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T23:17:22+00:00",
+      "seconds": 20.1
     },
     {
       "id": "E11_fj_celery_oracle_s103",
@@ -58281,12 +58315,14 @@
         "project": "fj_celery",
         "seed": 103
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 3,
       "priority": 5,
       "started": "2026-11-28T23:16:35+00:00",
-      "worker": 3
+      "worker": 3,
+      "finished": "2026-11-28T23:17:01+00:00",
+      "seconds": 26.6
     },
     {
       "id": "E11_fj_celery_oracle_young_H30_s103",
@@ -58334,10 +58370,16 @@
         "project": "fj_celery",
         "seed": 103
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:17:44+00:00",
+      "worker": 2,
+      "resets": 1,
+      "log": [
+        "2026-11-28T23:17:44+00:00 reset running->pending on restart (attempt refunded)"
+      ]
     },
     {
       "id": "E11_fj_celery_oracle_old_H180_s103",
@@ -58351,10 +58393,14 @@
         "project": "fj_celery",
         "seed": 103
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:17:18+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T23:17:39+00:00",
+      "seconds": 20.6
     },
     {
       "id": "E11_fj_celery_oracle_s104",
@@ -58383,10 +58429,14 @@
         "project": "fj_celery",
         "seed": 104
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:16:59+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T23:17:18+00:00",
+      "seconds": 19.1
     },
     {
       "id": "E11_fj_celery_oracle_young_H30_s104",
@@ -58434,10 +58484,16 @@
         "project": "fj_celery",
         "seed": 104
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:17:44+00:00",
+      "worker": 3,
+      "resets": 1,
+      "log": [
+        "2026-11-28T23:17:44+00:00 reset running->pending on restart (attempt refunded)"
+      ]
     },
     {
       "id": "E11_fj_celery_oracle_old_H180_s104",
@@ -58451,10 +58507,14 @@
         "project": "fj_celery",
         "seed": 104
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:17:18+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T23:17:39+00:00",
+      "seconds": 20.7
     },
     {
       "id": "E11_fj_okhttp_oracle_s100",
@@ -66055,6 +66115,5466 @@
       "attempts": 0,
       "cycle": 3,
       "priority": 6
+    },
+    {
+      "id": "E13_brackets_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_brackets_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_brackets_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_brackets_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_brackets_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_brackets_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_brackets_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_brackets_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_brackets_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_brackets_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_brackets_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_brackets_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "brackets",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_broadleaf_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "broadleaf",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_camel_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "camel",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_jgroups_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "jgroups",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_matplotlib_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "matplotlib",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_npm_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "npm",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_spring-integration_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "spring-integration",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_tomcat_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "tomcat",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_wagtail_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "wagtail",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_zulip_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "zulip",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_activemq_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_activemq",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_cassandra_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_cassandra",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_flink_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_flink",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_groovy_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_groovy",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hbase_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hbase",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_hive_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_hive",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_ignite_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_ignite",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_aj_kafka_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "aj_kafka",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_flask_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_flask",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_requests_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_requests",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_tornado_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_tornado",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_celery_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_celery",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_okhttp_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_okhttp",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_express_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_express",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_mocha_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_mocha",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_oracle_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_nowait_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_oracle_young_H30_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_oracle_old_H180_shuf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_oracle_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_nowait_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_oracle_young_H30_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_oracle_old_H180_shuf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_oracle_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_nowait_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_oracle_young_H30_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_young",
+        "oracle_H": 30,
+        "variant": "oracle_young_H30_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
+    },
+    {
+      "id": "E13_fj_jekyll_oracle_old_H180_shuf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_old",
+        "oracle_H": 180,
+        "variant": "oracle_old_H180_shuf",
+        "shuffle_xy": true,
+        "experiment": "E13",
+        "split": "mechanism",
+        "project": "fj_jekyll",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 3,
+      "priority": 7
     }
   ]
 }

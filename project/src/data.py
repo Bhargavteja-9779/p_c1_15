@@ -111,3 +111,12 @@ def load_freshjit(name, cache=True):
     if cache:
         d.to_pickle(cp)
     return d
+
+def shuffle_xy(df, seed):
+    """plan_v7 control: permute rows of (X, y) with a seeded permutation, keep the time grid t, and give each moved
+    commit its own discovery delay (t_found - t). Destroys temporal drift; preserves latency and class balance."""
+    rng = np.random.default_rng(seed + 104729)
+    perm = rng.permutation(len(df)); src = df.iloc[perm].reset_index(drop=True)
+    delay = src["t_found"].values - src["t"].values
+    out = src.copy(); out["t"] = df["t"].values; out["t_found"] = df["t"].values + delay
+    return out
