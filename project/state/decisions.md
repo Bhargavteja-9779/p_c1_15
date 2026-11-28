@@ -88,3 +88,6 @@ Every decision with reason and UTC timestamp. Append-only.
 
 - **2026-11-28T22:39:04+00:00** — State set to FINISHED (honest exit, Section 11.7 / Rule 11) after cycle 2; FINAL_REPORT.md written
   - Reason: Gates G3, G5, G6, G10 unmet; no untouched confirmation data available; see FINAL_REPORT.md section 'What a human needs to do'. To resume, set status back to RUNNING and start cycle 3 with fresh mined data.
+
+- **2026-11-28T23:12:53+00:00** — Cycle 3 opened (honest-exit status reverted) on owner directive: continue until novelty >= 20/25, any number of rounds
+  - Reason: Owner instruction 2026-11-28. Ceilings in Section 0 still apply (120 CPU-h, 12 cycles). Path: untouched mined benchmark + pre-registered H10/H11 (plan_v6) to strengthen C3, plus a released protocol/dataset (Type D).

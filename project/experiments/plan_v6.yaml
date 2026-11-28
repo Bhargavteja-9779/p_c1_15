@@ -1,0 +1,30 @@
+# plan_v6 — cycle 3 — written 2026-11-28 BEFORE any repository below was cloned or mined.
+# Reason: owner directive to continue until novelty >= 20/25. Blind review (13/25) and panel round 1 said the only new
+# finding (C3: the ranking cost of verification latency sits in the newest labels, per corrected label) rests on two
+# benchmarks that disagree, with a post-hoc explanation. The only honest way to strengthen it is an UNTOUCHED benchmark.
+version: 6
+cycle: 3
+new_benchmark:
+  name: "FreshJIT (mined in this project)"
+  method: >
+    Commit Guru-style labelling, as used to build the Cabral et al. data: non-merge commits on the default branch;
+    fix commits = message matches \b(fix(e[sd])?|bug|defect|patch|fault|crash|error|issue|resolve[sd]?)\b (case-insensitive);
+    SZZ: for each fix commit, lines deleted/modified in source files (by extension, tests included) are blamed on the
+    parent (git blame -w, blank lines ignored); every blamed commit is defect-inducing; discovery time = earliest fix
+    commit date blaming it. Fix commits older than the blamed commit are impossible by construction. 14 Kamei metrics
+    computed at commit time from history up to that commit (ns, nd, nf, entropy, la, ld, lt, fix, ndev, age, nuc, exp,
+    rexp, sexp).
+  candidate_projects_in_order: [pallets/flask, psf/requests, tornadoweb/tornado, celery/celery, square/okhttp,
+    expressjs/express, mochajs/mocha, jekyll/jekyll, sinatra/sinatra, scrapy/scrapy, google/gson, redis/redis-py]
+  inclusion_rule: "first 8 candidates (in this order) that clone successfully, are not in Cabral or ApacheJIT, have >= 2500 non-merge commits, >= 5 years of history and >= 300 defect-inducing commits. Decided before mining; reported with all exclusions."
+  seeds: [100, 101, 102, 103, 104]
+experiments:
+  E11_decomposition_fresh: {variants: [oracle, nowait, oracle_young_H30, oracle_young_H180, oracle_old_H30, oracle_old_H180]}
+  E12_frozen_comparison_fresh: {variants: "plan_v3 frozen LAW + 6 baselines + oracle (third replication of H6; no re-tuning)"}
+  diagnostics: "flipped-label counts per partial oracle (scripts/round1_analyses.py logic), benchmark profile"
+hypotheses:
+  H10 (primary): "Per corrected label, recent labels are worth more: for each project let v_young = recovery(young_H30)/share_corrected(young_H30) and v_old = recovery(old_H180)/share_corrected(old_H180). v_young > v_old on the median project, and paired one-sided Wilcoxon over FreshJIT projects p < 0.05."
+  H5_rep: "H5 rule unchanged (median young-30 recovery >= 0.5 and old-180 <= 0.2)."
+  H11: "Commit density predicts how much of the gap the last 30 days hold: Spearman(commits per 30 days, young-30 recovery) > 0 over all 26 held-out projects (Cabral test 10 + ApacheJIT 8 + FreshJIT 8) with a benchmark-stratified permutation test (permute within benchmark), one-sided p < 0.05."
+  H6_rep: "Frozen LAW vs ODaSC-kNN-W30: no prediction (reported); equivalence within +/-0.02 tested."
+decision_rules: "All three reported whatever the outcome. No variant is changed after mining starts."
