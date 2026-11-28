@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E3",
+    "project": "tomcat",
+    "method": "wait",
+    "variant": "wait_W90_ds2",
+    "seed": 101,
+    "split": "test",
+    "W": 90,
+    "delay_scale": 2.0,
+    "gmean": 0.625118196370416,
+    "r0": 0.5285341594651883,
+    "r1": 0.7393519461993071,
+    "rdiff": 0.21081778673411877,
+    "auc": 0.680678806129904,
+    "mcc": 0.24316719890249497,
+    "n_eval": 17173,
+    "seconds": 41.21,
+    "n_inspected": 0,
+    "job_id": "E3_tomcat_wait_W90_ds2_s101",
+    "written": "2026-11-28T19:07:31+00:00",
+    "cycle": 2
+  }
+]

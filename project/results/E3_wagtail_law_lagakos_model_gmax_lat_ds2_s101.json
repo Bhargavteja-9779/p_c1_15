@@ -1,0 +1,26 @@
+[
+  {
+    "experiment": "E3",
+    "project": "wagtail",
+    "method": "law",
+    "variant": "law_lagakos_model_gmax_lat_ds2",
+    "seed": 101,
+    "split": "test",
+    "delay_est": "lagakos",
+    "prior": "model",
+    "delay_scale": 2.0,
+    "thr_policy": "gmax_lat",
+    "gmean": 0.666632657838249,
+    "r0": 0.6500165947560571,
+    "r1": 0.6836734693877551,
+    "rdiff": 0.033656874631697975,
+    "auc": 0.7478745729954775,
+    "mcc": 0.22804972312474442,
+    "n_eval": 6908,
+    "seconds": 16.55,
+    "n_inspected": 0,
+    "job_id": "E3_wagtail_law_lagakos_model_gmax_lat_ds2_s101",
+    "written": "2026-11-28T19:07:49+00:00",
+    "cycle": 2
+  }
+]

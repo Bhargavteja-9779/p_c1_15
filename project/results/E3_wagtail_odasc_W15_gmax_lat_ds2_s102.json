@@ -1,0 +1,26 @@
+[
+  {
+    "experiment": "E3",
+    "project": "wagtail",
+    "method": "odasc",
+    "variant": "odasc_W15_gmax_lat_ds2",
+    "seed": 102,
+    "split": "test",
+    "W": 15,
+    "delay_scale": 2.0,
+    "odasc_delta": 0.9,
+    "thr_policy": "gmax_lat",
+    "gmean": 0.7194650462284159,
+    "r0": 0.6412213740458015,
+    "r1": 0.8072562358276644,
+    "rdiff": 0.16603486178186289,
+    "auc": 0.7622681720104791,
+    "mcc": 0.30365350138915914,
+    "n_eval": 6908,
+    "seconds": 12.38,
+    "n_inspected": 0,
+    "job_id": "E3_wagtail_odasc_W15_gmax_lat_ds2_s102",
+    "written": "2026-11-28T19:08:09+00:00",
+    "cycle": 2
+  }
+]

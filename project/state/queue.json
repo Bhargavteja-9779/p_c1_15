@@ -28054,12 +28054,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 2,
       "priority": 40,
       "started": "2026-11-28T19:06:50+00:00",
-      "worker": 3
+      "worker": 3,
+      "finished": "2026-11-28T19:07:31+00:00",
+      "seconds": 41.2
     },
     {
       "id": "E3_tomcat_odasc_W30_ds2_s101",
@@ -28145,12 +28147,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 2,
       "priority": 40,
       "started": "2026-11-28T19:06:51+00:00",
-      "worker": 1
+      "worker": 1,
+      "finished": "2026-11-28T19:07:32+00:00",
+      "seconds": 40.5
     },
     {
       "id": "E3_tomcat_odasc_W30_ds2_s102",
@@ -28236,12 +28240,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 2,
       "priority": 40,
       "started": "2026-11-28T19:06:54+00:00",
-      "worker": 2
+      "worker": 2,
+      "finished": "2026-11-28T19:07:35+00:00",
+      "seconds": 41.4
     },
     {
       "id": "E3_tomcat_odasc_W30_ds2_s103",
@@ -28327,12 +28333,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 2,
       "priority": 40,
       "started": "2026-11-28T19:06:58+00:00",
-      "worker": 0
+      "worker": 0,
+      "finished": "2026-11-28T19:07:39+00:00",
+      "seconds": 41.0
     },
     {
       "id": "E3_tomcat_odasc_W30_ds2_s104",
@@ -28396,10 +28404,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:07:32+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T19:07:49+00:00",
+      "seconds": 17.7
     },
     {
       "id": "E3_wagtail_wait_W90_ds2_s100",
@@ -28414,10 +28426,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:22+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T19:08:32+00:00",
+      "seconds": 9.7
     },
     {
       "id": "E3_wagtail_odasc_W30_ds2_s100",
@@ -28433,10 +28449,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:07+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T19:08:20+00:00",
+      "seconds": 13.0
     },
     {
       "id": "E3_wagtail_odasc_W15_gmax_lat_ds2_s100",
@@ -28453,10 +28473,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:07:49+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T19:08:02+00:00",
+      "seconds": 12.3
     },
     {
       "id": "E3_wagtail_law_lagakos_model_gmax_lat_ds2_s101",
@@ -28473,10 +28497,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:07:32+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T19:07:49+00:00",
+      "seconds": 16.6
     },
     {
       "id": "E3_wagtail_wait_W90_ds2_s101",
@@ -28491,10 +28519,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:27+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T19:08:38+00:00",
+      "seconds": 10.8
     },
     {
       "id": "E3_wagtail_odasc_W30_ds2_s101",
@@ -28510,10 +28542,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:10+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T19:08:22+00:00",
+      "seconds": 12.3
     },
     {
       "id": "E3_wagtail_odasc_W15_gmax_lat_ds2_s101",
@@ -28530,10 +28566,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:07:54+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T19:08:07+00:00",
+      "seconds": 13.4
     },
     {
       "id": "E3_wagtail_law_lagakos_model_gmax_lat_ds2_s102",
@@ -28550,10 +28590,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:07:35+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T19:07:54+00:00",
+      "seconds": 18.4
     },
     {
       "id": "E3_wagtail_wait_W90_ds2_s102",
@@ -28568,10 +28612,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:31+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T19:08:42+00:00",
+      "seconds": 11.1
     },
     {
       "id": "E3_wagtail_odasc_W30_ds2_s102",
@@ -28587,10 +28635,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:15+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T19:08:27+00:00",
+      "seconds": 12.7
     },
     {
       "id": "E3_wagtail_odasc_W15_gmax_lat_ds2_s102",
@@ -28607,10 +28659,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:07:57+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T19:08:09+00:00",
+      "seconds": 12.4
     },
     {
       "id": "E3_wagtail_law_lagakos_model_gmax_lat_ds2_s103",
@@ -28627,10 +28683,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:07:39+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T19:07:57+00:00",
+      "seconds": 17.9
     },
     {
       "id": "E3_wagtail_wait_W90_ds2_s103",
@@ -28645,10 +28705,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:32+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T19:08:42+00:00",
+      "seconds": 10.5
     },
     {
       "id": "E3_wagtail_odasc_W30_ds2_s103",
@@ -28664,10 +28728,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:18+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T19:08:31+00:00",
+      "seconds": 12.8
     },
     {
       "id": "E3_wagtail_odasc_W15_gmax_lat_ds2_s103",
@@ -28684,10 +28752,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:02+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T19:08:14+00:00",
+      "seconds": 12.8
     },
     {
       "id": "E3_wagtail_law_lagakos_model_gmax_lat_ds2_s104",
@@ -28704,10 +28776,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:07:49+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T19:08:06+00:00",
+      "seconds": 17.4
     },
     {
       "id": "E3_wagtail_wait_W90_ds2_s104",
@@ -28722,10 +28798,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:32+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T19:08:43+00:00",
+      "seconds": 10.2
     },
     {
       "id": "E3_wagtail_odasc_W30_ds2_s104",
@@ -28741,10 +28821,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:20+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T19:08:32+00:00",
+      "seconds": 12.2
     },
     {
       "id": "E3_wagtail_odasc_W15_gmax_lat_ds2_s104",
@@ -28761,10 +28845,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:06+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T19:08:18+00:00",
+      "seconds": 12.1
     },
     {
       "id": "E3_zulip_law_lagakos_model_gmax_lat_ds2_s100",
@@ -28781,10 +28869,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:38+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T19:09:53+00:00",
+      "seconds": 74.6
     },
     {
       "id": "E3_zulip_wait_W90_ds2_s100",
@@ -28799,10 +28891,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:11:55+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T19:12:31+00:00",
+      "seconds": 35.4
     },
     {
       "id": "E3_zulip_odasc_W30_ds2_s100",
@@ -28818,10 +28914,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:10:48+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T19:11:38+00:00",
+      "seconds": 50.0
     },
     {
       "id": "E3_zulip_odasc_W15_gmax_lat_ds2_s100",
@@ -28838,10 +28938,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:09:54+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T19:10:46+00:00",
+      "seconds": 52.7
     },
     {
       "id": "E3_zulip_law_lagakos_model_gmax_lat_ds2_s101",
@@ -28858,10 +28962,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:42+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T19:09:54+00:00",
+      "seconds": 71.5
     },
     {
       "id": "E3_zulip_wait_W90_ds2_s101",
@@ -28876,10 +28984,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:12:28+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T19:13:04+00:00",
+      "seconds": 35.8
     },
     {
       "id": "E3_zulip_odasc_W30_ds2_s101",
@@ -28895,10 +29007,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:11:03+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T19:11:55+00:00",
+      "seconds": 51.9
     },
     {
       "id": "E3_zulip_odasc_W15_gmax_lat_ds2_s101",
@@ -28915,10 +29031,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:09:56+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T19:10:48+00:00",
+      "seconds": 52.3
     },
     {
       "id": "E3_zulip_law_lagakos_model_gmax_lat_ds2_s102",
@@ -28935,10 +29055,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:42+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T19:09:56+00:00",
+      "seconds": 73.4
     },
     {
       "id": "E3_zulip_wait_W90_ds2_s102",
@@ -28953,10 +29077,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:12:28+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T19:13:02+00:00",
+      "seconds": 33.9
     },
     {
       "id": "E3_zulip_odasc_W30_ds2_s102",
@@ -28972,10 +29100,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:11:37+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T19:12:28+00:00",
+      "seconds": 50.8
     },
     {
       "id": "E3_zulip_odasc_W15_gmax_lat_ds2_s102",
@@ -28992,10 +29124,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:09:57+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T19:10:48+00:00",
+      "seconds": 51.4
     },
     {
       "id": "E3_zulip_law_lagakos_model_gmax_lat_ds2_s103",
@@ -29012,10 +29148,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:08:43+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T19:09:57+00:00",
+      "seconds": 74.3
     },
     {
       "id": "E3_zulip_wait_W90_ds2_s103",
@@ -29030,10 +29170,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:12:29+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T19:13:04+00:00",
+      "seconds": 35.4
     },
     {
       "id": "E3_zulip_odasc_W30_ds2_s103",
@@ -29049,10 +29193,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:11:38+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T19:12:28+00:00",
+      "seconds": 49.3
     },
     {
       "id": "E3_zulip_odasc_W15_gmax_lat_ds2_s103",
@@ -29069,10 +29217,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:10:46+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T19:11:37+00:00",
+      "seconds": 50.9
     },
     {
       "id": "E3_zulip_law_lagakos_model_gmax_lat_ds2_s104",
@@ -29089,10 +29241,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:09:53+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T19:11:03+00:00",
+      "seconds": 70.6
     },
     {
       "id": "E3_zulip_wait_W90_ds2_s104",
@@ -29107,10 +29263,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:12:31+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T19:13:04+00:00",
+      "seconds": 33.4
     },
     {
       "id": "E3_zulip_odasc_W30_ds2_s104",
@@ -29126,10 +29286,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:11:40+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T19:12:29+00:00",
+      "seconds": 48.6
     },
     {
       "id": "E3_zulip_odasc_W15_gmax_lat_ds2_s104",
@@ -29146,10 +29310,14 @@
         "experiment": "E3",
         "split": "test"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 2,
-      "priority": 40
+      "priority": 40,
+      "started": "2026-11-28T19:10:48+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T19:11:40+00:00",
+      "seconds": 51.9
     },
     {
       "id": "D1_fabric_oracle_young_H30_s0",

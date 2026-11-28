@@ -1,0 +1,26 @@
+[
+  {
+    "experiment": "E3",
+    "project": "zulip",
+    "method": "odasc",
+    "variant": "odasc_W15_gmax_lat_ds2",
+    "seed": 101,
+    "split": "test",
+    "W": 15,
+    "delay_scale": 2.0,
+    "odasc_delta": 0.9,
+    "thr_policy": "gmax_lat",
+    "gmean": 0.6623443418049595,
+    "r0": 0.6675208199871877,
+    "r1": 0.6572080060805675,
+    "rdiff": 0.0103128139066202,
+    "auc": 0.7311644782523743,
+    "mcc": 0.29062482913249726,
+    "n_eval": 14874,
+    "seconds": 52.25,
+    "n_inspected": 0,
+    "job_id": "E3_zulip_odasc_W15_gmax_lat_ds2_s101",
+    "written": "2026-11-28T19:10:48+00:00",
+    "cycle": 2
+  }
+]

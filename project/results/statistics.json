@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T18:03:19+00:00",
+ "generated": "2026-11-28T22:32:39+00:00",
  "E1_main_proposed_vs_baselines": [
   {
    "proposed": "law_lagakos_model_gmax_lat",
@@ -109,69 +109,122 @@
   {
    "proposed": "law_lagakos_model_gmax_lat",
    "baseline": "law_lagakos_model",
-   "n_projects": 5,
-   "mean_diff": 0.0618,
+   "n_projects": 10,
+   "mean_diff": 0.0798,
    "ci95": [
-    0.0432,
-    0.0803
+    0.0504,
+    0.1168
    ],
-   "wins": 5,
+   "wins": 10,
    "losses": 0,
-   "wilcoxon_p": 0.0625,
-   "paired_t_p": 0.004465520114453937,
+   "wilcoxon_p": 0.001953125,
+   "paired_t_p": 0.0015996679602571708,
    "rank_biserial": 1.0,
-   "holm_p": 0.25,
-   "G5_pass": false
+   "holm_p": 0.0078125,
+   "G5_pass": true
   },
   {
    "proposed": "law_lagakos_model_gmax_lat",
    "baseline": "law_naive_model_gmax_lat",
-   "n_projects": 4,
-   "mean_diff": 0.0036,
+   "n_projects": 10,
+   "mean_diff": 0.0026,
    "ci95": [
-    -0.0008,
-    0.0107
+    0.0006,
+    0.0055
    ],
-   "wins": 3,
+   "wins": 9,
    "losses": 1,
-   "wilcoxon_p": null,
-   "paired_t_p": 0.3823201006659317,
-   "rank_biserial": 0.4,
-   "holm_p": 1.0,
+   "wilcoxon_p": 0.01953125,
+   "paired_t_p": 0.09562334859051017,
+   "rank_biserial": 0.818,
+   "holm_p": 0.01953125,
    "G5_pass": false
   },
   {
    "proposed": "law_lagakos_model_gmax_lat",
    "baseline": "law_lagakos_base_gmax_lat",
-   "n_projects": 5,
-   "mean_diff": 0.016,
+   "n_projects": 10,
+   "mean_diff": 0.023,
    "ci95": [
-    0.0093,
-    0.0226
+    0.0161,
+    0.0306
    ],
-   "wins": 5,
+   "wins": 10,
    "losses": 0,
-   "wilcoxon_p": 0.0625,
-   "paired_t_p": 0.01413029710945977,
+   "wilcoxon_p": 0.001953125,
+   "paired_t_p": 0.00024865051886426617,
    "rank_biserial": 1.0,
-   "holm_p": 0.25,
-   "G5_pass": false
+   "holm_p": 0.0078125,
+   "G5_pass": true
   },
   {
    "proposed": "law_lagakos_model_gmax_lat",
    "baseline": "nowait_gmax_lat",
-   "n_projects": 4,
+   "n_projects": 10,
    "mean_diff": 0.019,
    "ci95": [
-    0.0125,
-    0.0246
+    0.015,
+    0.0228
    ],
-   "wins": 4,
+   "wins": 10,
    "losses": 0,
-   "wilcoxon_p": null,
-   "paired_t_p": 0.014625946368356254,
+   "wilcoxon_p": 0.001953125,
+   "paired_t_p": 8.16939891477324e-06,
    "rank_biserial": 1.0,
-   "holm_p": 1.0,
+   "holm_p": 0.0078125,
+   "G5_pass": false
+  }
+ ],
+ "E3_robust_delay_x2": [
+  {
+   "proposed": "law_lagakos_model_gmax_lat_ds2",
+   "baseline": "odasc_W30_ds2",
+   "n_projects": 10,
+   "mean_diff": -0.0077,
+   "ci95": [
+    -0.0171,
+    0.0017
+   ],
+   "wins": 2,
+   "losses": 8,
+   "wilcoxon_p": 0.10546875,
+   "paired_t_p": 0.16288301182149056,
+   "rank_biserial": -0.6,
+   "holm_p": 0.2109375,
+   "G5_pass": false
+  },
+  {
+   "proposed": "law_lagakos_model_gmax_lat_ds2",
+   "baseline": "wait_W90_ds2",
+   "n_projects": 10,
+   "mean_diff": 0.0452,
+   "ci95": [
+    0.0281,
+    0.0645
+   ],
+   "wins": 10,
+   "losses": 0,
+   "wilcoxon_p": 0.001953125,
+   "paired_t_p": 0.0013121547272863928,
+   "rank_biserial": 1.0,
+   "holm_p": 0.005859375,
+   "G5_pass": true
+  },
+  {
+   "proposed": "law_lagakos_model_gmax_lat_ds2",
+   "baseline": "odasc_W15_gmax_lat_ds2",
+   "n_projects": 10,
+   "mean_diff": -0.005,
+   "ci95": [
+    -0.0154,
+    0.0033
+   ],
+   "wins": 5,
+   "losses": 5,
+   "wilcoxon_p": 0.625,
+   "paired_t_p": 0.35076497200861445,
+   "rank_biserial": -0.2,
+   "holm_p": 0.625,
    "G5_pass": false
   }
  ],

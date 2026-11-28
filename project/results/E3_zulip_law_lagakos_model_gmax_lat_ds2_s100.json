@@ -1,0 +1,26 @@
+[
+  {
+    "experiment": "E3",
+    "project": "zulip",
+    "method": "law",
+    "variant": "law_lagakos_model_gmax_lat_ds2",
+    "seed": 100,
+    "split": "test",
+    "delay_est": "lagakos",
+    "prior": "model",
+    "delay_scale": 2.0,
+    "thr_policy": "gmax_lat",
+    "gmean": 0.654820874013804,
+    "r0": 0.6231353527958269,
+    "r1": 0.688117557638713,
+    "rdiff": 0.06498220484288608,
+    "auc": 0.6830220495696282,
+    "mcc": 0.27576042784554655,
+    "n_eval": 14874,
+    "seconds": 74.6,
+    "n_inspected": 0,
+    "job_id": "E3_zulip_law_lagakos_model_gmax_lat_ds2_s100",
+    "written": "2026-11-28T19:09:53+00:00",
+    "cycle": 2
+  }
+]

@@ -1,10 +1,10 @@
-# RESULTS SUMMARY (auto-generated 2026-11-28T18:03:21+00:00 by scripts/final_report.py)
+# RESULTS SUMMARY (auto-generated 2026-11-28T22:32:40+00:00 by scripts/final_report.py)
 
 Journal: JKSU-CIS (see journal_selection/selected_journal.md). Topic: topic/selected_topic.md. Plan: experiments/plan_v*.yaml.
 
 Frozen config: `{"frozen": "2026-11-25T07:54:45+00:00", "plan": "plan_v3", "proposed": {"variant": "law_lagakos_model_gmax_lat", "method": "law", "delay_est": "lagakos", "prior": "model", "thr_policy": "gmax_lat"}, "baselines": [{"variant": "nowait", "method": "nowait"}, {"variant": "wait_W90", "method": "wait", "W": 90}, {"variant": "orb_W90", "method": "orb", "W": 90}, {"variant": "odasc_W30", "method": "odasc", "W": 30, "odasc_delta": 0.9}, {"variant": "wait_W30_gmax_lat", "method": "wait", "W": 30, "thr_policy": "gmax_lat"}, {"variant": "odasc_W15_gmax_lat", "method": "odasc", "W": 15, "odasc_delta": 0.9, "thr_policy": "gmax_lat"}], "oracle": {"variant": "oracle", "method": "oracle"}, "primary_comparator": "odasc_W30", "n_dev_variants": 44, "n_dev_runs": 528, "dev_means": {"oracle": 0.7938, "law_lagakos_model_gmax_lat": 0.7632, "law_naive_model_gmax_lat": 0.7611, "odasc_W30": 0.7497, "odasc_W15_gmax_lat": 0.7491, "odasc_W30_gmax_lat": 0.7489, "law_naive_base_gmax_lat": 0.7475, "law_lagakos_base_gmax_lat": 0.7474, "odasc_W15": 0.7466, "wait_W30_gmax_lat": 0.7437, "odasc_W60_gmax_lat": 0.7424, "wait_W60_gmax_lat": 0.7392, "wait_W15_gmax_lat": 0.7389, "odasc_W60": 0.7367, "wait_W90_gmax_lat": 0.7367, "odasc_W90_gmax_lat": 0.7339, "wait_W180_gmax_lat": 0.7317, "orb_W180_gmax_lat": 0.7288, "orb_W90": 0.7239, "odasc_W180_gmax_lat": 0.7229, "orb_W90_gmax_lat": 0.7178, "odasc_W90": 0.7167, "orb_W60": 0.7116, "orb_W60_gmax_lat": 0.7097, "wait_W90": 0.7095, "orb_W180": 0.6901, "nowait_gmax_lat": 0.6881, "wait_W60": 0.686, "orb_W30_gmax_lat": 0.6832, "wait_W180": 0.6831, "law_lagakos_base_ratematch": 0.6784, "law_naive_base_ratematch": 0.6764, "law_lagakos_base": 0.6643, "law_naive_base": 0.6637, "orb_W30": 0.6636, "odasc_W180": 0.6564, "orb_W15_gmax_lat": 0.6463, "nowait_ratematch": 0.6327, "wait_W30": 0.6206, "law_lagakos_model": 0.6128, "orb_W15": 0.6065, "law_naive_model": 0.58, "wait_W15": 0.5457, "nowait": 0.3855}}`
 
-Jobs: {'done': 2249, 'running': 4, 'pending': 309}
+Jobs: {'done': 2562}
 
 ## G-mean by project (mean over seeds)
 
@@ -91,12 +91,21 @@ Jobs: {'done': 2249, 'running': 4, 'pending': 309}
 
 ### E2
 
-| variant                   |   brackets |   broadleaf |   camel |   jgroups |   matplotlib |   MEAN |
-|:--------------------------|-----------:|------------:|--------:|----------:|-------------:|-------:|
-| law_naive_model_gmax_lat  |      0.775 |       0.731 |   0.696 |     0.632 |      nan     |  0.709 |
-| law_lagakos_base_gmax_lat |      0.767 |       0.71  |   0.689 |     0.619 |        0.711 |  0.699 |
-| nowait_gmax_lat           |      0.752 |       0.722 |   0.68  |     0.619 |      nan     |  0.693 |
-| law_lagakos_model         |      0.721 |       0.643 |   0.652 |     0.56  |        0.691 |  0.653 |
+| variant                   |   brackets |   broadleaf |   camel |   jgroups |   matplotlib |   npm |   spring-integration |   tomcat |   wagtail |   zulip |   MEAN |
+|:--------------------------|-----------:|------------:|--------:|----------:|-------------:|------:|---------------------:|---------:|----------:|--------:|-------:|
+| law_naive_model_gmax_lat  |      0.775 |       0.731 |   0.696 |     0.632 |        0.725 | 0.653 |                0.678 |    0.694 |     0.689 |   0.663 |  0.694 |
+| nowait_gmax_lat           |      0.752 |       0.722 |   0.68  |     0.619 |        0.715 | 0.638 |                0.658 |    0.67  |     0.679 |   0.638 |  0.677 |
+| law_lagakos_base_gmax_lat |      0.767 |       0.71  |   0.689 |     0.619 |        0.711 | 0.616 |                0.636 |    0.668 |     0.665 |   0.649 |  0.673 |
+| law_lagakos_model         |      0.721 |       0.643 |   0.652 |     0.56  |        0.691 | 0.449 |                0.633 |    0.664 |     0.543 |   0.607 |  0.616 |
+
+### E3
+
+| variant                        |   brackets |   broadleaf |   camel |   jgroups |   matplotlib |   npm |   spring-integration |   tomcat |   wagtail |   zulip |   MEAN |
+|:-------------------------------|-----------:|------------:|--------:|----------:|-------------:|------:|---------------------:|---------:|----------:|--------:|-------:|
+| odasc_W30_ds2                  |      0.748 |       0.739 |   0.718 |     0.65  |        0.726 | 0.658 |                0.669 |    0.689 |     0.713 |   0.669 |  0.698 |
+| odasc_W15_gmax_lat_ds2         |      0.769 |       0.722 |   0.694 |     0.641 |        0.735 | 0.64  |                0.688 |    0.686 |     0.714 |   0.663 |  0.695 |
+| law_lagakos_model_gmax_lat_ds2 |      0.771 |       0.729 |   0.698 |     0.64  |        0.725 | 0.653 |                0.665 |    0.69  |     0.673 |   0.656 |  0.69  |
+| wait_W90_ds2                   |      0.731 |       0.688 |   0.67  |     0.588 |        0.649 | 0.628 |                0.558 |    0.624 |     0.669 |   0.644 |  0.645 |
 
 ### E7
 
@@ -149,7 +158,7 @@ Jobs: {'done': 2249, 'running': 4, 'pending': 309}
 
 ```json
 {
- "generated": "2026-11-28T18:03:19+00:00",
+ "generated": "2026-11-28T22:32:39+00:00",
  "E1_main_proposed_vs_baselines": [
   {
    "proposed": "law_lagakos_model_gmax_lat",
@@ -259,69 +268,122 @@ Jobs: {'done': 2249, 'running': 4, 'pending': 309}
   {
    "proposed": "law_lagakos_model_gmax_lat",
    "baseline": "law_lagakos_model",
-   "n_projects": 5,
-   "mean_diff": 0.0618,
+   "n_projects": 10,
+   "mean_diff": 0.0798,
    "ci95": [
-    0.0432,
-    0.0803
+    0.0504,
+    0.1168
    ],
-   "wins": 5,
+   "wins": 10,
    "losses": 0,
-   "wilcoxon_p": 0.0625,
-   "paired_t_p": 0.004465520114453937,
+   "wilcoxon_p": 0.001953125,
+   "paired_t_p": 0.0015996679602571708,
    "rank_biserial": 1.0,
-   "holm_p": 0.25,
-   "G5_pass": false
+   "holm_p": 0.0078125,
+   "G5_pass": true
   },
   {
    "proposed": "law_lagakos_model_gmax_lat",
    "baseline": "law_naive_model_gmax_lat",
-   "n_projects": 4,
-   "mean_diff": 0.0036,
+   "n_projects": 10,
+   "mean_diff": 0.0026,
    "ci95": [
-    -0.0008,
-    0.0107
+    0.0006,
+    0.0055
    ],
-   "wins": 3,
+   "wins": 9,
    "losses": 1,
-   "wilcoxon_p": null,
-   "paired_t_p": 0.3823201006659317,
-   "rank_biserial": 0.4,
-   "holm_p": 1.0,
+   "wilcoxon_p": 0.01953125,
+   "paired_t_p": 0.09562334859051017,
+   "rank_biserial": 0.818,
+   "holm_p": 0.01953125,
    "G5_pass": false
   },
   {
    "proposed": "law_lagakos_model_gmax_lat",
    "baseline": "law_lagakos_base_gmax_lat",
-   "n_projects": 5,
-   "mean_diff": 0.016,
+   "n_projects": 10,
+   "mean_diff": 0.023,
    "ci95": [
-    0.0093,
-    0.0226
+    0.0161,
+    0.0306
    ],
-   "wins": 5,
+   "wins": 10,
    "losses": 0,
-   "wilcoxon_p": 0.0625,
-   "paired_t_p": 0.01413029710945977,
+   "wilcoxon_p": 0.001953125,
+   "paired_t_p": 0.00024865051886426617,
    "rank_biserial": 1.0,
-   "holm_p": 0.25,
-   "G5_pass": false
+   "holm_p": 0.0078125,
+   "G5_pass": true
   },
   {
    "proposed": "law_lagakos_model_gmax_lat",
    "baseline": "nowait_gmax_lat",
-   "n_projects": 4,
+   "n_projects": 10,
    "mean_diff": 0.019,
    "ci95": [
-    0.0125,
-    0.0246
+    0.015,
+    0.0228
    ],
-   "wins": 4,
+   "wins": 10,
    "losses": 0,
-   "wilcoxon_p": null,
-   "paired_t_p": 0.014625946368356254,
+   "wilcoxon_p": 0.001953125,
+   "paired_t_p": 8.16939891477324e-06,
    "rank_biserial": 1.0,
-   "holm_p": 1.0,
+   "holm_p": 0.0078125,
+   "G5_pass": false
+  }
+ ],
+ "E3_robust_delay_x2": [
+  {
+   "proposed": "law_lagakos_model_gmax_lat_ds2",
+   "baseline": "odasc_W30_ds2",
+   "n_projects": 10,
+   "mean_diff": -0.0077,
+   "ci95": [
+    -0.0171,
+    0.0017
+   ],
+   "wins": 2,
+   "losses": 8,
+   "wilcoxon_p": 0.10546875,
+   "paired_t_p": 0.16288301182149056,
+   "rank_biserial": -0.6,
+   "holm_p": 0.2109375,
+   "G5_pass": false
+  },
+  {
+   "proposed": "law_lagakos_model_gmax_lat_ds2",
+   "baseline": "wait_W90_ds2",
+   "n_projects": 10,
+   "mean_diff": 0.0452,
+   "ci95": [
+    0.0281,
+    0.0645
+   ],
+   "wins": 10,
+   "losses": 0,
+   "wilcoxon_p": 0.001953125,
+   "paired_t_p": 0.0013121547272863928,
+   "rank_biserial": 1.0,
+   "holm_p": 0.005859375,
+   "G5_pass": true
+  },
+  {
+   "proposed": "law_lagakos_model_gmax_lat_ds2",
+   "baseline": "odasc_W15_gmax_lat_ds2",
+   "n_projects": 10,
+   "mean_diff": -0.005,
+   "ci95": [
+    -0.0154,
+    0.0033
+   ],
+   "wins": 5,
+   "losses": 5,
+   "wilcoxon_p": 0.625,
+   "paired_t_p": 0.35076497200861445,
+   "rank_biserial": -0.2,
+   "holm_p": 0.625,
    "G5_pass": false
   }
  ],
@@ -578,4 +640,4 @@ Jobs: {'done': 2249, 'running': 4, 'pending': 309}
 }
 ```
 
-Compute used: 22.38 CPU-h (summed worker seconds). Variants logged: 77.
+Compute used: 26.91 CPU-h (summed worker seconds). Variants logged: 77.

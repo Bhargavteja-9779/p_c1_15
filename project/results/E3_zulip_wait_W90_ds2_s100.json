@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E3",
+    "project": "zulip",
+    "method": "wait",
+    "variant": "wait_W90_ds2",
+    "seed": 100,
+    "split": "test",
+    "W": 90,
+    "delay_scale": 2.0,
+    "gmean": 0.6453569670671102,
+    "r0": 0.6973349010386047,
+    "r1": 0.5972533632286996,
+    "rdiff": 0.10008153780990514,
+    "auc": 0.7028033469057593,
+    "mcc": 0.2660331592655114,
+    "n_eval": 13774,
+    "seconds": 35.36,
+    "n_inspected": 0,
+    "job_id": "E3_zulip_wait_W90_ds2_s100",
+    "written": "2026-11-28T19:12:31+00:00",
+    "cycle": 2
+  }
+]
