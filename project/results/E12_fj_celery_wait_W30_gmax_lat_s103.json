@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E12",
+    "project": "fj_celery",
+    "method": "wait",
+    "variant": "wait_W30_gmax_lat",
+    "seed": 103,
+    "split": "freshjit",
+    "shuffle_xy": false,
+    "W": 30,
+    "thr_policy": "gmax_lat",
+    "gmean": 0.6995668277190638,
+    "r0": 0.7122362869198312,
+    "r1": 0.6871227364185111,
+    "rdiff": 0.025113550501320137,
+    "auc": 0.7655033311684453,
+    "mcc": 0.3155370598330529,
+    "n_eval": 11468,
+    "seconds": 20.85,
+    "n_inspected": 0,
+    "job_id": "E12_fj_celery_wait_W30_gmax_lat_s103",
+    "written": "2026-11-28T23:27:27+00:00",
+    "cycle": 3
+  }
+]

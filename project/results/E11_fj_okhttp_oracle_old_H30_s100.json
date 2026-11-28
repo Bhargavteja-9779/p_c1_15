@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E11",
+    "project": "fj_okhttp",
+    "method": "oracle_old",
+    "variant": "oracle_old_H30",
+    "seed": 100,
+    "split": "freshjit",
+    "shuffle_xy": false,
+    "oracle_H": 30,
+    "gmean": 0.6108396603713219,
+    "r0": 0.8879254977520874,
+    "r1": 0.42022116903633494,
+    "rdiff": 0.46770432871575246,
+    "auc": 0.808298861280808,
+    "mcc": 0.31172397019633874,
+    "n_eval": 3747,
+    "seconds": 4.04,
+    "n_inspected": 0,
+    "job_id": "E11_fj_okhttp_oracle_old_H30_s100",
+    "written": "2026-11-28T23:22:43+00:00",
+    "cycle": 3
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "experiment": "E12",
+    "project": "fj_flask",
+    "method": "law",
+    "variant": "law_lagakos_model_gmax_lat",
+    "seed": 101,
+    "split": "freshjit",
+    "shuffle_xy": false,
+    "delay_est": "lagakos",
+    "prior": "model",
+    "thr_policy": "gmax_lat",
+    "gmean": 0.6854740992464473,
+    "r0": 0.672683923705722,
+    "r1": 0.6985074626865672,
+    "rdiff": 0.025823538980845107,
+    "auc": 0.7851081784537801,
+    "mcc": 0.23372259071839754,
+    "n_eval": 3271,
+    "seconds": 6.08,
+    "n_inspected": 0,
+    "job_id": "E12_fj_flask_law_lagakos_model_gmax_lat_s101",
+    "written": "2026-11-28T23:28:58+00:00",
+    "cycle": 3
+  }
+]

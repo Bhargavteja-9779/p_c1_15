@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E12",
+    "project": "fj_express",
+    "method": "wait",
+    "variant": "wait_W30_gmax_lat",
+    "seed": 102,
+    "split": "freshjit",
+    "shuffle_xy": false,
+    "W": 30,
+    "thr_policy": "gmax_lat",
+    "gmean": 0.6288201446401926,
+    "r0": 0.7703770602844886,
+    "r1": 0.5132743362831859,
+    "rdiff": 0.25710272400130274,
+    "auc": 0.721573951783332,
+    "mcc": 0.21748754750198265,
+    "n_eval": 5107,
+    "seconds": 6.11,
+    "n_inspected": 0,
+    "job_id": "E12_fj_express_wait_W30_gmax_lat_s102",
+    "written": "2026-11-28T23:28:45+00:00",
+    "cycle": 3
+  }
+]
