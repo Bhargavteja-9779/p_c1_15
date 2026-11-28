@@ -91,3 +91,6 @@ Every decision with reason and UTC timestamp. Append-only.
 
 - **2026-11-28T23:12:53+00:00** — Cycle 3 opened (honest-exit status reverted) on owner directive: continue until novelty >= 20/25, any number of rounds
   - Reason: Owner instruction 2026-11-28. Ceilings in Section 0 still apply (120 CPU-h, 12 cycles). Path: untouched mined benchmark + pre-registered H10/H11 (plan_v6) to strengthen C3, plus a released protocol/dataset (Type D).
+
+- **2026-11-28T23:16:39+00:00** — FreshJIT included projects fixed by plan_v6 rule: flask, requests, tornado, celery, okhttp, express, mocha, jekyll; E11 (240 runs) and E12 (320 runs) enqueued
+  - Reason: Pre-registered rule applied mechanically; mined CSVs committed as a released dataset (derived from public repositories)

@@ -93,4 +93,21 @@ def load_apachejit(name, cache=True):
     return d
 
 def load_any(name):
+    if name.startswith("fj_"):
+        return load_freshjit(name[3:])
     return load_apachejit(name[3:]) if name.startswith("aj_") else load_project(name)
+
+# ---------------------------------------------------------------- FreshJIT (third benchmark, mined in cycle 3; plan_v6)
+FJ_PROJECTS = ["flask", "requests", "tornado", "celery", "okhttp", "express", "mocha", "jekyll"]
+
+def load_freshjit(name, cache=True):
+    """Mined by scripts/mine_freshjit.py (Commit Guru-style keywords + SZZ). Columns FEATS, t, y, t_found."""
+    cp = DATA / f"fj_{name}.pkl"
+    if cache and cp.exists():
+        return pd.read_pickle(cp)
+    d = pd.read_csv(ROOT / "data" / "freshjit" / f"{name}.csv")
+    d["_row"] = np.arange(len(d)); d["project"] = name
+    d = d.dropna(subset=FEATS + ["t"]).sort_values(["t", "_row"]).reset_index(drop=True)
+    if cache:
+        d.to_pickle(cp)
+    return d
