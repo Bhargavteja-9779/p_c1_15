@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "aj_groovy",
+    "method": "oracle",
+    "variant": "oracle_lr",
+    "seed": 100,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.7138608750144759,
+    "r0": 0.6900521676560533,
+    "r1": 0.7384910485933504,
+    "rdiff": 0.04843888093729709,
+    "auc": 0.7904583429373533,
+    "mcc": 0.36151564280887716,
+    "n_eval": 7123,
+    "seconds": 0.83,
+    "n_inspected": 0,
+    "job_id": "E14_aj_groovy_oracle_lr_s100",
+    "written": "2026-11-28T23:58:44+00:00",
+    "cycle": 3
+  }
+]

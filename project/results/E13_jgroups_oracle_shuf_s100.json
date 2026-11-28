@@ -1,0 +1,23 @@
+[
+  {
+    "experiment": "E13",
+    "project": "jgroups",
+    "method": "oracle",
+    "variant": "oracle_shuf",
+    "seed": 100,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "gmean": 0.7311465546391629,
+    "r0": 0.8120606478290834,
+    "r1": 0.6582947785855915,
+    "rdiff": 0.1537658692434919,
+    "auc": 0.8152175403338765,
+    "mcc": 0.4007524130106529,
+    "n_eval": 17536,
+    "seconds": 38.37,
+    "n_inspected": 0,
+    "job_id": "E13_jgroups_oracle_shuf_s100",
+    "written": "2026-11-28T23:51:09+00:00",
+    "cycle": 3
+  }
+]

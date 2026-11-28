@@ -1,0 +1,23 @@
+[
+  {
+    "experiment": "E13",
+    "project": "wagtail",
+    "method": "oracle",
+    "variant": "oracle_shuf",
+    "seed": 100,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "gmean": 0.6923321112321078,
+    "r0": 0.8640039610496781,
+    "r1": 0.5547703180212014,
+    "rdiff": 0.3092336430284768,
+    "auc": 0.8228726902381782,
+    "mcc": 0.352291297970654,
+    "n_eval": 6908,
+    "seconds": 10.01,
+    "n_inspected": 0,
+    "job_id": "E13_wagtail_oracle_shuf_s100",
+    "written": "2026-11-28T23:56:46+00:00",
+    "cycle": 3
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "experiment": "E13",
+    "project": "aj_kafka",
+    "method": "nowait",
+    "variant": "nowait_shuf",
+    "seed": 100,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "gmean": 0.7636088606148475,
+    "r0": 0.8515950069348127,
+    "r1": 0.6847133757961783,
+    "rdiff": 0.1668816311386344,
+    "auc": 0.839717483678896,
+    "mcc": 0.5465084508497325,
+    "n_eval": 1349,
+    "seconds": 1.11,
+    "n_inspected": 0,
+    "job_id": "E13_aj_kafka_nowait_shuf_s100",
+    "written": "2026-11-28T23:39:34+00:00",
+    "cycle": 3
+  }
+]

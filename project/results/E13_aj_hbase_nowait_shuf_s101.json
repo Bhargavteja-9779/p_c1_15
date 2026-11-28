@@ -1,0 +1,23 @@
+[
+  {
+    "experiment": "E13",
+    "project": "aj_hbase",
+    "method": "nowait",
+    "variant": "nowait_shuf",
+    "seed": 101,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "gmean": 0.7712601378136579,
+    "r0": 0.84,
+    "r1": 0.7081454764051698,
+    "rdiff": 0.1318545235948302,
+    "auc": 0.8487386033463581,
+    "mcc": 0.5550329040055031,
+    "n_eval": 7677,
+    "seconds": 11.2,
+    "n_inspected": 0,
+    "job_id": "E13_aj_hbase_nowait_shuf_s101",
+    "written": "2026-11-28T23:37:58+00:00",
+    "cycle": 3
+  }
+]

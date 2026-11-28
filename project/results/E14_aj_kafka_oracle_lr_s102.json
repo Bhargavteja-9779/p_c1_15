@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "aj_kafka",
+    "method": "oracle",
+    "variant": "oracle_lr",
+    "seed": 102,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.7998951436762064,
+    "r0": 0.7492625368731564,
+    "r1": 0.8539493293591655,
+    "rdiff": 0.1046867924860091,
+    "auc": 0.8924930430080582,
+    "mcc": 0.6063386665729615,
+    "n_eval": 1349,
+    "seconds": 0.13,
+    "n_inspected": 0,
+    "job_id": "E14_aj_kafka_oracle_lr_s102",
+    "written": "2026-11-28T23:58:58+00:00",
+    "cycle": 3
+  }
+]

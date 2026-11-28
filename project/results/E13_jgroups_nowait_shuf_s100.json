@@ -1,0 +1,23 @@
+[
+  {
+    "experiment": "E13",
+    "project": "jgroups",
+    "method": "nowait",
+    "variant": "nowait_shuf",
+    "seed": 100,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "gmean": 0.6880941554656557,
+    "r0": 0.8523087525844245,
+    "r1": 0.5555188367481824,
+    "rdiff": 0.29678991583624215,
+    "auc": 0.7785526243268197,
+    "mcc": 0.37319466460844314,
+    "n_eval": 17536,
+    "seconds": 39.83,
+    "n_inspected": 0,
+    "job_id": "E13_jgroups_nowait_shuf_s100",
+    "written": "2026-11-28T23:50:28+00:00",
+    "cycle": 3
+  }
+]

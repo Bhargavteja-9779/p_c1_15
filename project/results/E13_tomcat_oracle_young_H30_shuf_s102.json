@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E13",
+    "project": "tomcat",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_shuf",
+    "seed": 102,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "oracle_H": 30,
+    "gmean": 0.7013286455818988,
+    "r0": 0.8089833373581261,
+    "r1": 0.608,
+    "rdiff": 0.20098333735812612,
+    "auc": 0.7910724843986324,
+    "mcc": 0.40462457391152434,
+    "n_eval": 17173,
+    "seconds": 36.42,
+    "n_inspected": 0,
+    "job_id": "E13_tomcat_oracle_young_H30_shuf_s102",
+    "written": "2026-11-28T23:56:29+00:00",
+    "cycle": 3
+  }
+]

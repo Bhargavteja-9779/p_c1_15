@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E13",
+    "project": "fj_flask",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_shuf",
+    "seed": 100,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "oracle_H": 30,
+    "gmean": 0.6285740719952377,
+    "r0": 0.946360153256705,
+    "r1": 0.4175,
+    "rdiff": 0.528860153256705,
+    "auc": 0.8261389759665622,
+    "mcc": 0.40069836082217886,
+    "n_eval": 3271,
+    "seconds": 3.1,
+    "n_inspected": 0,
+    "job_id": "E13_fj_flask_oracle_young_H30_shuf_s100",
+    "written": "2026-11-28T23:48:19+00:00",
+    "cycle": 3
+  }
+]

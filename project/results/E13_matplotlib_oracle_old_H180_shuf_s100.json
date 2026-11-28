@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E13",
+    "project": "matplotlib",
+    "method": "oracle_old",
+    "variant": "oracle_old_H180_shuf",
+    "seed": 100,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "oracle_H": 180,
+    "gmean": 0.7365007604996054,
+    "r0": 0.8195160650535501,
+    "r1": 0.6618947368421053,
+    "rdiff": 0.1576213282114448,
+    "auc": 0.8462293409048206,
+    "mcc": 0.40248700692494277,
+    "n_eval": 14980,
+    "seconds": 35.79,
+    "n_inspected": 0,
+    "job_id": "E13_matplotlib_oracle_old_H180_shuf_s100",
+    "written": "2026-11-28T23:52:23+00:00",
+    "cycle": 3
+  }
+]

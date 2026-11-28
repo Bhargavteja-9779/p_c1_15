@@ -1,0 +1,23 @@
+[
+  {
+    "experiment": "E13",
+    "project": "tomcat",
+    "method": "nowait",
+    "variant": "nowait_shuf",
+    "seed": 101,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "gmean": 0.6898521653549127,
+    "r0": 0.8115604148243428,
+    "r1": 0.5863962822137727,
+    "rdiff": 0.2251641326105701,
+    "auc": 0.7790418594664227,
+    "mcc": 0.38874079598267836,
+    "n_eval": 17173,
+    "seconds": 37.92,
+    "n_inspected": 0,
+    "job_id": "E13_tomcat_nowait_shuf_s101",
+    "written": "2026-11-28T23:55:13+00:00",
+    "cycle": 3
+  }
+]

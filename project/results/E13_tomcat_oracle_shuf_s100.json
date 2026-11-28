@@ -1,0 +1,23 @@
+[
+  {
+    "experiment": "E13",
+    "project": "tomcat",
+    "method": "oracle",
+    "variant": "oracle_shuf",
+    "seed": 100,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "gmean": 0.7359365934876003,
+    "r0": 0.7690822810263009,
+    "r1": 0.7042194092827004,
+    "rdiff": 0.0648628717436005,
+    "auc": 0.8182698759019229,
+    "mcc": 0.4403721543052952,
+    "n_eval": 17173,
+    "seconds": 33.23,
+    "n_inspected": 0,
+    "job_id": "E13_tomcat_oracle_shuf_s100",
+    "written": "2026-11-28T23:55:47+00:00",
+    "cycle": 3
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E13",
+    "project": "aj_hbase",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_shuf",
+    "seed": 101,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "oracle_H": 30,
+    "gmean": 0.7720080713592187,
+    "r0": 0.8370114942528736,
+    "r1": 0.7120529005109708,
+    "rdiff": 0.12495859374190277,
+    "auc": 0.8518049811883959,
+    "mcc": 0.5551729508549486,
+    "n_eval": 7677,
+    "seconds": 9.8,
+    "n_inspected": 0,
+    "job_id": "E13_aj_hbase_oracle_young_H30_shuf_s101",
+    "written": "2026-11-28T23:38:19+00:00",
+    "cycle": 3
+  }
+]

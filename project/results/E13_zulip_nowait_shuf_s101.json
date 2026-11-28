@@ -1,0 +1,23 @@
+[
+  {
+    "experiment": "E13",
+    "project": "zulip",
+    "method": "nowait",
+    "variant": "nowait_shuf",
+    "seed": 101,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "gmean": 0.6531305384507071,
+    "r0": 0.8219349086045474,
+    "r1": 0.5189942607269746,
+    "rdiff": 0.3029406478775728,
+    "auc": 0.7371038889688328,
+    "mcc": 0.3339442090287788,
+    "n_eval": 14874,
+    "seconds": 32.25,
+    "n_inspected": 0,
+    "job_id": "E13_zulip_nowait_shuf_s101",
+    "written": "2026-11-28T23:57:26+00:00",
+    "cycle": 3
+  }
+]

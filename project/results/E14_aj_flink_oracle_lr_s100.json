@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "aj_flink",
+    "method": "oracle",
+    "variant": "oracle_lr",
+    "seed": 100,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.7519107301510123,
+    "r0": 0.6909750866193698,
+    "r1": 0.8182201602699283,
+    "rdiff": 0.12724507365055848,
+    "auc": 0.8443440653371449,
+    "mcc": 0.45995450436464336,
+    "n_eval": 8432,
+    "seconds": 1.51,
+    "n_inspected": 0,
+    "job_id": "E14_aj_flink_oracle_lr_s100",
+    "written": "2026-11-28T23:58:40+00:00",
+    "cycle": 3
+  }
+]

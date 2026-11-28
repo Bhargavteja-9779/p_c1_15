@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E13",
+    "project": "fj_okhttp",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_shuf",
+    "seed": 100,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "oracle_H": 30,
+    "gmean": 0.6957095685858966,
+    "r0": 0.8896082874716736,
+    "r1": 0.5440729483282675,
+    "rdiff": 0.3455353391434062,
+    "auc": 0.8451850423258922,
+    "mcc": 0.4235907458766292,
+    "n_eval": 3747,
+    "seconds": 4.14,
+    "n_inspected": 0,
+    "job_id": "E13_fj_okhttp_oracle_young_H30_shuf_s100",
+    "written": "2026-11-28T23:49:24+00:00",
+    "cycle": 3
+  }
+]
