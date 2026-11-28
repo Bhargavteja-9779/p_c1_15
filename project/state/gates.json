@@ -36,11 +36,11 @@
     "evidence": "results/reproduce_check_fresh_clone.json: fresh clone + Zenodo download + README; 97/97 re-run jobs identical; tests pass"
   },
   "G10": {
-    "status": "pending",
-    "evidence": "review/round_1.md"
+    "status": "fail",
+    "evidence": "review/round_1.md: R1 5/10 major, R2 5/10 major, R3 6/10 major; writing concerns addressed in manuscript, evidence concerns partly answered from existing results (results/round1_analyses.json), 3 experiment groups deferred"
   },
   "G11": {
     "status": "pass",
-    "evidence": "scripts/audit_numbers.py -> results/audit_report.md: 623 numbers checked, 0 unmatched"
+    "evidence": "scripts/audit_numbers.py after round-1 revision: 732 numbers, 0 unmatched (results/audit_report.md)"
   }
 }
