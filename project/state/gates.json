@@ -4,43 +4,43 @@
     "evidence": "journal_selection/selected_journal.md \u2014 median 71 d (12 m) / 74 d (24 m); 2025 quartile UNVERIFIED"
   },
   "G2": {
-    "status": "unknown",
-    "evidence": ""
+    "status": "pass",
+    "evidence": "state/novelty_ledger.json: 48 papers opened, 100 queries; claim table C1-C4 in paper/manuscript.md Sec. 2; closest work (ODaSC, HumLa/Liu 2025, Csaba 2024, Zenodo 24527309) addressed"
   },
   "G3": {
-    "status": "unknown",
-    "evidence": ""
+    "status": "fail",
+    "evidence": "state/novelty_ledger.json scores: self 12/25, blind reviewer 13/25 -> 12 (dimensions below 3: mechanism 2, significance 2, differentiation 2 self)"
   },
   "G4": {
-    "status": "unknown",
-    "evidence": ""
+    "status": "pass (caveat)",
+    "evidence": "All baselines run under the same prequential protocol with equal dev tuning budget (44 configs, state/frozen_config.json). Published ORB mean G-mean 63.02% (Cabral et al. 2019 table, Hoeffding-tree OOB base) vs our ORB-W90 0.6584 on 10 test projects (LightGBM base); ODaSC is a kNN re-implementation, not compared with published per-project numbers"
   },
   "G5": {
     "status": "fail",
-    "evidence": "results/statistics.json E1: LAW vs ODaSC-W30 +0.0009, CI [-0.0086,0.0114], Holm p=1.0 (wins vs waiting-time family pass)"
+    "evidence": "E1 LAW vs ODaSC-W30 +0.0009 CI [-0.0086,0.0114]; E8 (ApacheJIT) +0.0052 CI [-0.0208,0.0295]; results/statistics.json"
   },
   "G6": {
-    "status": "fail (partial)",
-    "evidence": "E2 partial: Lagakos vs naive +0.0001 (no effect); threshold +0.0687; model prior +0.016"
+    "status": "fail (borderline)",
+    "evidence": "E2 complete: threshold 0.0798, model prior 0.023, weighting 0.019, Lagakos estimator only 0.0026 (Holm p=0.0195) - detectable but practically negligible"
   },
   "G7": {
-    "status": "unknown",
-    "evidence": ""
+    "status": "pass (limitation stated)",
+    "evidence": "C2 holds on Cabral-test and ApacheJIT; C3 (H5) holds on Cabral-test only, failure on ApacheJIT stated in paper Sec. 6.3 and 8; E3 delay x2 robustness reported"
   },
   "G8": {
     "status": "pass",
     "evidence": "tests/test_no_future.py (future discoveries do not change past predictions); dev/test split by project; features commit-time"
   },
   "G9": {
-    "status": "unknown",
-    "evidence": ""
+    "status": "pass",
+    "evidence": "results/reproduce_check_fresh_clone.json: fresh clone + Zenodo download + README; 97/97 re-run jobs identical; tests pass"
   },
   "G10": {
-    "status": "unknown",
-    "evidence": ""
+    "status": "pending",
+    "evidence": "review/round_1.md"
   },
   "G11": {
-    "status": "unknown",
-    "evidence": ""
+    "status": "pass",
+    "evidence": "scripts/audit_numbers.py -> results/audit_report.md: 623 numbers checked, 0 unmatched"
   }
 }

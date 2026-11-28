@@ -42,3 +42,6 @@ None of these 13 papers uses the Cabral et al. 14-project artifact under a prequ
 
 ## Novelty check within JKSU-CIS
 No paper here re-weights provisionally-clean examples by the probability of being undiscovered defects or uses a right-truncation-aware delay estimator. Outside JKSU-CIS the closest prior work is ODaSC (Song et al., IJCNN 2022) and possibly Liu et al. 2024a (PU learning for JIT-SDP, not yet opened) — see state/novelty_ledger.json.
+
+## Cabral et al. ICSE 2019 (literature/pdfs/CabralICSE2019.txt, results table, opened 2026-11-28)
+ORB average over their datasets: R0 65.12, R1 67.35, |R0-R1| 23.00, G-mean 63.02 (%), std 8.70 (Hoeffding-tree OOB base learner, W=90). Our ORB-W90 re-implementation (LightGBM base, retrain every 100 commits) on the 10 Cabral test projects: mean G-mean 0.6584 (results/metrics.json E1). Used for gate G4.
