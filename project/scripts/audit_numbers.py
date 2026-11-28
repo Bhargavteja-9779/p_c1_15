@@ -9,6 +9,7 @@ paper = open(os.path.join(ROOT, "paper", "manuscript.md")).read()
 # drop references section and DOIs/URLs
 body = paper.split("## References")[0]
 body = re.sub(r"https?://\S+|10\.\d{4,}/\S+|`[^`]*`", " ", body)
+body = re.sub(r"Zenodo(?: record)? \d+", " ", body)   # dataset/record identifiers, not measurements
 pool = set()
 for pat in ["results/**/*.json", "results/*.csv", "results/*.md", "tables/*", "journal_selection/*.csv", "journal_selection/*.md",
             "journal_selection/turnaround/*.json", "state/frozen_config.json", "literature/*.csv", "literature/*.md"]:

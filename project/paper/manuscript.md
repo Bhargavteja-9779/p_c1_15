@@ -9,7 +9,7 @@
 **Problem.** Online just-in-time software defect prediction (JIT-SDP) retrains a model as labels arrive. A commit's label is not known when it is made: a defect it introduced is only found later, when a fix points back at it. Every recent "clean" commit is therefore only provisionally clean, and the standard remedy is to wait W days before trusting a clean label.
 **What existing approaches miss.** Methods for this problem propose new label policies (waiting, class re-weighting, confidence-based relabelling), but no study has measured where the cost of latency actually lies: in the decision threshold, in the label policy, or in the ranking learned from missing labels.
 **What we did.** We started by proposing a latency-aware weighting (LAW) of provisionally clean commits, borrowed from delayed-feedback conversion modelling and fitted with a truncation-corrected discovery-delay estimator. We tuned it and six baselines on four development projects with equal budgets, froze it, and tested it on 10 held-out projects of the Cabral et al. benchmark and on 8 projects of ApacheJIT that no part of the study had touched, with five pre-fixed seeds.
-**Key numbers.** LAW beat the waiting-time baselines on the Cabral test projects (+0.0417 G-mean over Wait-90, Holm p = 0.0195) but tied the strongest baseline, ODaSC (+0.0009, 95% CI [-0.0086, 0.0114]), and tied every baseline on ApacheJIT (+0.0052 vs ODaSC-W30, CI [-0.0208, 0.0295]). Its new component, the truncation-corrected delay estimator, had no measurable effect. Once the newest provisional negatives were handled by any reasonable mechanism, label policies fell within about 0.02 G-mean of each other, while an oracle with immediate labels stayed 0.05–0.06 ROC-AUC above. Revealing only the labels of commits younger than 30 days recovered a median 76% of that ranking gap on the Cabral test projects (labels older than 180 days: 6%), but only 34% on ApacheJIT, where commits are sparser and defects are found later.
+**Key numbers.** LAW beat the waiting-time baselines on the Cabral test projects (+0.0417 G-mean over Wait-90, Holm p = 0.0195) but tied the strongest baseline, ODaSC (+0.0009, 95% CI [-0.0086, 0.0114]), and tied every baseline on ApacheJIT (+0.0052 vs ODaSC-W30, CI [-0.0208, 0.0295]). Its new component, the truncation-corrected delay estimator, added only 0.0026 G-mean. Once the newest provisional negatives were handled by any reasonable mechanism, label policies fell within about 0.02 G-mean of each other, while an oracle with immediate labels stayed 0.05–0.06 ROC-AUC above. Revealing only the labels of commits younger than 30 days recovered a median 76% of that ranking gap on the Cabral test projects (labels older than 180 days: 6%), but only 34% on ApacheJIT, where commits are sparser and defects are found later.
 **Implication.** The choice among existing label policies matters less than the literature's focus suggests; the remaining cost of latency is the missing labels of recent commits, and how much they matter depends on commit density and discovery speed. We report the failed method openly and release all code, configurations and per-run results.
 
 ## 1 Introduction
@@ -26,7 +26,7 @@ This suggested an idea from the delayed-feedback literature in online advertisin
 
 ### 1.3 It did not work
 
-We tuned LAW and all baselines on four development projects with equal budgets (44 configurations), froze the best LAW variant, and ran a confirmation on 10 held-out projects with five seeds fixed in advance. LAW beat the waiting-time family but tied ODaSC, the strongest baseline. The ablation showed that the truncation-corrected estimator, the one component we thought was new, changed nothing. A no-re-tuning replication on 8 ApacheJIT projects, which no part of the study had touched before, produced a tie with every baseline. Section 5 reports these failures in full.
+We tuned LAW and all baselines on four development projects with equal budgets (44 configurations), froze the best LAW variant, and ran a confirmation on 10 held-out projects with five seeds fixed in advance. LAW beat the waiting-time family but tied ODaSC, the strongest baseline. The ablation showed that the truncation-corrected estimator, the one component we thought was new, added only 0.0026 G-mean. A no-re-tuning replication on 8 ApacheJIT projects, which no part of the study had touched before, produced a tie with every baseline. Section 5 reports these failures in full.
 
 ### 1.4 What the failure taught us
 
@@ -34,7 +34,7 @@ Two observations from the failed method changed the question. First, most of LAW
 
 ### 1.5 Contributions
 
-1. A pre-registered negative result: a latency-aware weighting method adapted from delayed-feedback modelling, with a truncation-corrected delay estimator, does not beat the strongest existing baseline on two benchmarks (Tables 3 and 4). The estimator component has no measurable effect (Table 5).
+1. A pre-registered negative result: a latency-aware weighting method adapted from delayed-feedback modelling, with a truncation-corrected delay estimator, does not beat the strongest existing baseline on two benchmarks (Tables 3 and 4). The estimator component adds only 0.0026 G-mean (Table 5).
 2. Evidence that, once the newest provisional negatives are handled, the choice among existing label policies changes G-mean by about 0.02 or less on both benchmarks (Tables 3, 4 and 7).
 3. A decomposition of the ranking cost of latency by label age (Table 6): on the Cabral test projects, the labels of the last 30 days recover a median 76% of the oracle gap and labels older than 180 days 6%; on ApacheJIT the pre-registered hypothesis fails, and an exploratory analysis links the difference to commit density and discovery speed (Table 8).
 4. A model-free characterisation of waiting-time labelling on 14 projects (Table 1) and a full, re-runnable evaluation harness with every run's result file.
@@ -128,7 +128,16 @@ H6 fails: on fresh data LAW is indistinguishable from every baseline, including 
 
 ### 5.4 Ablation
 
-{{E2_TABLE}}
+**Table 5. Ablation on the 10 Cabral test projects (seeds 100–104): frozen LAW minus LAW with one component removed.**
+
+| Component removed | Variant G-mean | Loss vs frozen LAW | 95% CI | Wins / 10 | Holm p |
+|---|---|---|---|---|---|
+| Latency-corrected threshold (fixed 0.5) | 0.6163 | 0.0798 | [0.0504, 0.1168] | 10 | 0.0078 |
+| Model prior (base rate instead) | 0.6731 | 0.023 | [0.0161, 0.0306] | 10 | 0.0078 |
+| Weighting altogether (nowait + same threshold) | 0.6771 | 0.019 | [0.015, 0.0228] | 10 | 0.0078 |
+| Truncation-corrected estimator (naive CDF instead) | 0.6935 | 0.0026 | [0.0006, 0.0055] | 9 | 0.0195 |
+
+Every component has a detectable effect, but they are very unequal. The threshold dominates. The truncation-corrected estimator, the part we had considered new, is consistent in sign but an order of magnitude below our 0.02 margin: statistically detectable, practically negligible.
 
 ## 6 What latency actually costs
 
@@ -205,7 +214,9 @@ Because the newest labels mattered on development data, we tested whether a smal
 
 ## 7 Robustness
 
-{{E3_TEXT}}
+To check whether slower defect discovery changes the picture, we stretched every discovery delay by a factor of two (E3; Cabral test projects, seeds 100–104). LAW reached 0.6902 G-mean, ODaSC-W30 0.6978, ODaSC-W15 with threshold 0.6952 and Wait-W90 0.645. LAW still beat Wait-W90 (0.0452, CI [0.0281, 0.0645], 10/10 projects, Holm p = 0.0059) and still did not differ from ODaSC-W30 (−0.0077, CI [−0.0171, 0.0017], Holm p = 0.2109). Slower discovery hurts waiting more than it hurts weighting or confidence-based relabelling, but it does not separate those two.
+
+Generalisation across benchmarks is reported in Sections 5.3 and 6.3. The convergence finding (C2) held on both benchmarks; the decomposition finding (C3) held on one.
 
 ## 8 Threats to validity and limitations
 
@@ -218,7 +229,7 @@ Because the newest labels mattered on development data, we tested whether a smal
 
 ## 9 Conclusion
 
-We set out to make online JIT-SDP cope better with verification latency by weighting provisionally clean commits, and it did not work: on two benchmarks the method tied the strongest existing baseline, and its new estimator did nothing. The failure pointed elsewhere. Once the newest provisional negatives are handled, the choice among existing label policies changes G-mean by about 0.02 at most, and what remains is a ranking cost from labels the model does not yet have. Where commits are dense and defects are found quickly, that cost lies almost entirely in the labels of the last month; where they are not, it does not. Methods for this problem should be judged against a policy that handles the newest negatives with a latency-aware threshold, and against the oracle's ranking gap, rather than against a fixed waiting time.
+We set out to make online JIT-SDP cope better with verification latency by weighting provisionally clean commits, and it did not work: on two benchmarks the method tied the strongest existing baseline, and its new estimator added almost nothing. The failure pointed elsewhere. Once the newest provisional negatives are handled, the choice among existing label policies changes G-mean by about 0.02 at most, and what remains is a ranking cost from labels the model does not yet have. Where commits are dense and defects are found quickly, that cost lies almost entirely in the labels of the last month; where they are not, it does not. Methods for this problem should be judged against a policy that handles the newest negatives with a latency-aware threshold, and against the oracle's ranking gap, rather than against a fixed waiting time.
 
 ## Declarations
 
