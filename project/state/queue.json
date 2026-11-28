@@ -57959,10 +57959,14 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:04+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T23:18:24+00:00",
+      "seconds": 20.4
     },
     {
       "id": "E11_fj_celery_nowait_s100",
@@ -57996,10 +58000,12 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:44+00:00",
+      "worker": 2
     },
     {
       "id": "E11_fj_celery_oracle_young_H180_s100",
@@ -58013,10 +58019,14 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:24+00:00",
+      "worker": 0,
+      "finished": "2026-11-28T23:18:43+00:00",
+      "seconds": 18.7
     },
     {
       "id": "E11_fj_celery_oracle_old_H30_s100",
@@ -58071,10 +58081,14 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:05+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T23:18:24+00:00",
+      "seconds": 19.3
     },
     {
       "id": "E11_fj_celery_nowait_s101",
@@ -58108,10 +58122,12 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:45+00:00",
+      "worker": 3
     },
     {
       "id": "E11_fj_celery_oracle_young_H180_s101",
@@ -58125,10 +58141,14 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:25+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T23:18:45+00:00",
+      "seconds": 20.3
     },
     {
       "id": "E11_fj_celery_oracle_old_H30_s101",
@@ -58142,7 +58162,7 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 3,
       "priority": 5,
@@ -58151,7 +58171,9 @@
       "resets": 1,
       "log": [
         "2026-11-28T23:17:44+00:00 reset running->pending on restart (attempt refunded)"
-      ]
+      ],
+      "finished": "2026-11-28T23:18:04+00:00",
+      "seconds": 20.0
     },
     {
       "id": "E11_fj_celery_oracle_old_H180_s101",
@@ -58185,10 +58207,14 @@
         "project": "fj_celery",
         "seed": 102
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:05+00:00",
+      "worker": 3,
+      "finished": "2026-11-28T23:18:25+00:00",
+      "seconds": 19.6
     },
     {
       "id": "E11_fj_celery_nowait_s102",
@@ -58239,10 +58265,14 @@
         "project": "fj_celery",
         "seed": 102
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:25+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T23:18:44+00:00",
+      "seconds": 19.7
     },
     {
       "id": "E11_fj_celery_oracle_old_H30_s102",
@@ -58256,7 +58286,7 @@
         "project": "fj_celery",
         "seed": 102
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 3,
       "priority": 5,
@@ -58265,7 +58295,9 @@
       "resets": 1,
       "log": [
         "2026-11-28T23:17:44+00:00 reset running->pending on restart (attempt refunded)"
-      ]
+      ],
+      "finished": "2026-11-28T23:18:05+00:00",
+      "seconds": 20.8
     },
     {
       "id": "E11_fj_celery_oracle_old_H180_s102",
@@ -58299,10 +58331,14 @@
         "project": "fj_celery",
         "seed": 103
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:06+00:00",
+      "worker": 2,
+      "finished": "2026-11-28T23:18:25+00:00",
+      "seconds": 18.5
     },
     {
       "id": "E11_fj_celery_nowait_s103",
@@ -58353,10 +58389,12 @@
         "project": "fj_celery",
         "seed": 103
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:42+00:00",
+      "worker": 1
     },
     {
       "id": "E11_fj_celery_oracle_old_H30_s103",
@@ -58370,7 +58408,7 @@
         "project": "fj_celery",
         "seed": 103
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 3,
       "priority": 5,
@@ -58379,7 +58417,9 @@
       "resets": 1,
       "log": [
         "2026-11-28T23:17:44+00:00 reset running->pending on restart (attempt refunded)"
-      ]
+      ],
+      "finished": "2026-11-28T23:18:06+00:00",
+      "seconds": 22.1
     },
     {
       "id": "E11_fj_celery_oracle_old_H180_s103",
@@ -58413,10 +58453,14 @@
         "project": "fj_celery",
         "seed": 104
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:24+00:00",
+      "worker": 1,
+      "finished": "2026-11-28T23:18:42+00:00",
+      "seconds": 18.2
     },
     {
       "id": "E11_fj_celery_nowait_s104",
@@ -58467,10 +58511,12 @@
         "project": "fj_celery",
         "seed": 104
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 3,
-      "priority": 5
+      "priority": 5,
+      "started": "2026-11-28T23:18:43+00:00",
+      "worker": 0
     },
     {
       "id": "E11_fj_celery_oracle_old_H30_s104",
@@ -58484,7 +58530,7 @@
         "project": "fj_celery",
         "seed": 104
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 3,
       "priority": 5,
@@ -58493,7 +58539,9 @@
       "resets": 1,
       "log": [
         "2026-11-28T23:17:44+00:00 reset running->pending on restart (attempt refunded)"
-      ]
+      ],
+      "finished": "2026-11-28T23:18:05+00:00",
+      "seconds": 20.9
     },
     {
       "id": "E11_fj_celery_oracle_old_H180_s104",
