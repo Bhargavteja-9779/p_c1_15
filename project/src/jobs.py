@@ -20,7 +20,7 @@ def jit_run(params, ctx):
     if params.get("shuffle_xy"):   # plan_v7 drift-destroying control
         from .data import shuffle_xy
         df = shuffle_xy(df, params["seed"])
-    kw = {k: params[k] for k in ["W", "delay_est", "prior", "delay_scale", "label_noise_log", "odasc_delta", "thr_policy", "oracle_H", "insp_policy", "insp_budget"] if k in params}
+    kw = {k: params[k] for k in ["W", "delay_est", "prior", "delay_scale", "label_noise_log", "odasc_delta", "thr_policy", "oracle_H", "insp_policy", "insp_budget", "learner"] if k in params}
     ctx.heartbeat(f"{params['project']} {params['method']}")
     out = simulate(df, params["method"], seed=params["seed"],
                    eval_end_gap_days=0 if params.get("quick") else 365, **kw)

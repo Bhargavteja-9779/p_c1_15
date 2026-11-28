@@ -64,7 +64,7 @@ def orb_factors(ma, th=0.4, m=1.5, l0=10, l1=12):
     return f0, f1
 
 # ------------------------------------------------------------------ core simulation
-def fit_lgb(X, y, w, seed, class_mult=(1.0, 1.0)):
+def fit_lgb(X, y, w, seed, class_mult=(1.0, 1.0), learner="lgb"):
     """Class-balanced weighted LightGBM. Returns (model, odds_correction) where multiplying the
     model's odds by odds_correction undoes the class re-weighting (for calibrated p)."""
     pos = np.sum(w * y); neg = np.sum(w * (1 - y))
@@ -72,14 +72,21 @@ def fit_lgb(X, y, w, seed, class_mult=(1.0, 1.0)):
         return None, 1.0
     cw1, cw0 = (pos + neg) / (2 * pos) * class_mult[1], (pos + neg) / (2 * neg) * class_mult[0]
     ww = w * np.where(y == 1, cw1, cw0)
-    m = lgb.LGBMClassifier(**LGB_PARAMS, random_state=seed)
-    m.fit(X, y, sample_weight=ww)
+    if learner == "lr":   # plan_v8 H13: second learner (standardised logistic regression)
+        from sklearn.pipeline import make_pipeline
+        from sklearn.preprocessing import StandardScaler
+        from sklearn.linear_model import LogisticRegression
+        m = make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000, C=1.0))
+        m.fit(X, y, logisticregression__sample_weight=ww)
+    else:
+        m = lgb.LGBMClassifier(**LGB_PARAMS, random_state=seed)
+        m.fit(X, y, sample_weight=ww)
     return m, cw0 / cw1
 
 def simulate(df, method, seed=0, W=90, update_every=100, warmup=500, delay_est="lagakos",
              prior="model", orb_params=None, eval_end_gap_days=365, delay_scale=1.0, return_preds=False,
              label_noise_log=False, odasc_delta=0.9, odasc_k=50, odasc_pool=5000, thr_policy="fixed", thr_window=2000, oracle_H=180,
-             insp_policy="none", insp_budget=0.0):
+             insp_policy="none", insp_budget=0.0, learner="lgb"):
     """df: one project's commits sorted by time (columns FEATS, t, y, t_found).
     delay_scale>1 stretches discovery delays (robustness: slower bug discovery)."""
     t0 = time.time()
@@ -170,7 +177,7 @@ def simulate(df, method, seed=0, W=90, update_every=100, warmup=500, delay_est="
         if label_noise_log and method in ("nowait", "wait", "orb"):
             truth = y[tr] if method == "nowait" else y[tr][found | (age >= W)]
             diag.append(dict(T=T, n_train=len(yi), frac_false_clean=float(np.mean((yi == 0) & (truth == 1)) / max(np.mean(yi == 0), 1e-9))))
-        m_new, oc_new = fit_lgb(Xi, yi, wi, seed, cmult)
+        m_new, oc_new = fit_lgb(Xi, yi, wi, seed, cmult, learner)
         if m_new is not None:
             model, oc = m_new, oc_new
         end = min(start + update_every, n)

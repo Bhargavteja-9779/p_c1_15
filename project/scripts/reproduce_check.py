@@ -18,7 +18,7 @@ for (exp, var), g in df.groupby(["experiment", "variant"]):
     g = g.assign(rank=g.project.map(lambda p: SMALL.index(p) if p in SMALL else 99)).sort_values(["rank", "seed"])
     picked.append(g.iloc[0])
 picked = picked[: a.max]
-KW = ["W", "delay_est", "prior", "delay_scale", "label_noise_log", "odasc_delta", "thr_policy", "oracle_H", "insp_policy", "insp_budget"]
+KW = ["W", "delay_est", "prior", "delay_scale", "label_noise_log", "odasc_delta", "thr_policy", "oracle_H", "insp_policy", "insp_budget", "learner"]
 rows, bad = [], 0
 for r in picked:
     p = q[r.job_id]["params"]; kw = {k: p[k] for k in KW if k in p}

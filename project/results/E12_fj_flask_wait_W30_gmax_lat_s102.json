@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E12",
+    "project": "fj_flask",
+    "method": "wait",
+    "variant": "wait_W30_gmax_lat",
+    "seed": 102,
+    "split": "freshjit",
+    "shuffle_xy": false,
+    "W": 30,
+    "thr_policy": "gmax_lat",
+    "gmean": 0.6905251646755131,
+    "r0": 0.6628065395095368,
+    "r1": 0.7194029850746269,
+    "rdiff": 0.056596445565090026,
+    "auc": 0.7737026719264712,
+    "mcc": 0.23919815436542463,
+    "n_eval": 3271,
+    "seconds": 3.45,
+    "n_inspected": 0,
+    "job_id": "E12_fj_flask_wait_W30_gmax_lat_s102",
+    "written": "2026-11-28T23:29:31+00:00",
+    "cycle": 3
+  }
+]
