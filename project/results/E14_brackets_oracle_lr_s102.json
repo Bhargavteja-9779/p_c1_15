@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "brackets",
+    "method": "oracle",
+    "variant": "oracle_lr",
+    "seed": 102,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.8009391293852353,
+    "r0": 0.7730836933909425,
+    "r1": 0.8297982410760476,
+    "rdiff": 0.05671454768510509,
+    "auc": 0.8792592329516645,
+    "mcc": 0.5306172675243702,
+    "n_eval": 16364,
+    "seconds": 3.47,
+    "n_inspected": 0,
+    "job_id": "E14_brackets_oracle_lr_s102",
+    "written": "2026-11-28T23:59:06+00:00",
+    "cycle": 3
+  }
+]

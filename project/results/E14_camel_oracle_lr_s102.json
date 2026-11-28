@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "camel",
+    "method": "oracle",
+    "variant": "oracle_lr",
+    "seed": 102,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.7248325284763941,
+    "r0": 0.7591043558094461,
+    "r1": 0.6921079958463136,
+    "rdiff": 0.06699635996313258,
+    "auc": 0.8132391480105465,
+    "mcc": 0.3983755181469323,
+    "n_eval": 25384,
+    "seconds": 9.22,
+    "n_inspected": 0,
+    "job_id": "E14_camel_oracle_lr_s102",
+    "written": "2026-11-28T23:59:38+00:00",
+    "cycle": 3
+  }
+]
