@@ -67083,11 +67083,11 @@
         "project": "fj_jekyll",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 3,
       "priority": 6,
-      "started": "2026-11-28T23:30:30+00:00",
+      "started": "2026-11-28T23:30:51+00:00",
       "worker": 0,
       "resets": 1,
       "log": [
@@ -67237,12 +67237,12 @@
         "project": "fj_jekyll",
         "seed": 102
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 3,
       "priority": 6,
-      "started": "2026-11-28T23:30:36+00:00",
-      "worker": 3,
+      "started": "2026-11-28T23:30:51+00:00",
+      "worker": 1,
       "resets": 1,
       "log": [
         "2026-11-28T23:30:51+00:00 reset running->pending on restart (attempt refunded)"
@@ -67395,8 +67395,12 @@
       "attempts": 1,
       "cycle": 3,
       "priority": 6,
-      "started": "2026-11-28T23:30:38+00:00",
-      "worker": 1
+      "started": "2026-11-28T23:30:51+00:00",
+      "worker": 3,
+      "resets": 1,
+      "log": [
+        "2026-11-28T23:30:51+00:00 reset running->pending on restart (attempt refunded)"
+      ]
     },
     {
       "id": "E12_fj_jekyll_oracle_s103",
@@ -67541,11 +67545,11 @@
         "project": "fj_jekyll",
         "seed": 104
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 3,
       "priority": 6,
-      "started": "2026-11-28T23:30:43+00:00",
+      "started": "2026-11-28T23:30:51+00:00",
       "worker": 2,
       "resets": 1,
       "log": [

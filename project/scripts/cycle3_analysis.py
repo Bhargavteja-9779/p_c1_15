@@ -26,7 +26,7 @@ def decomposition(rows, shuffled, seeds):
     res = []
     for p, g in rows.groupby("project"):
         g = g[g.seed.isin(seeds)]
-        a = g.groupby("variant").auc.mean().rename(lambda v: v.replace("_shuf", ""))
+        a = g.groupby("variant").auc.mean().rename(lambda v: v.replace("_shuf", "").replace("_lr", ""))
         if not {"oracle", "nowait", "oracle_young_H30", "oracle_old_H180"} <= set(a.index): continue
         gap = a.oracle - a.nowait
         ry, ro = (a.oracle_young_H30 - a.nowait) / gap, (a.oracle_old_H180 - a.nowait) / gap
@@ -101,4 +101,13 @@ if len(e13) and len(e7):
                             "median_rec_young30_unshuf": round(float(J.rec_young30_unshuf.median()), 4), "median_rec_young30_shuf": round(float(J.rec_young30_shuf.median()), 4)}
     out["H12b_gap"] = {"median_gap_unshuf": round(float(J.gap_unshuf.median()), 4), "median_gap_shuf": round(float(J.gap_shuf.median()), 4),
                        "wilcoxon_one_sided_p": float(w2.pvalue), "supported": bool(w2.pvalue < 0.05)}
+# ---------------- H13 second learner (E14, LR, seeds 100-102)
+e14 = df[df.experiment == "E14"]
+if len(e14):
+    L = decomposition(e14, False, [100, 101, 102]); L.round(4).to_csv(T / "cycle3_E14_lr_decomposition.csv")
+    keep = L[L.gap > 0.005]; w = stats.wilcoxon(keep.v_young, keep.v_old, alternative="greater")
+    out["H13_lr"] = {"n_total": int(len(L)), "n_gap_gt_0.005": int(len(keep)), "median_gap": round(float(L.gap.median()), 4),
+                     "projects_v_young_gt_v_old": int((keep.v_young > keep.v_old).sum()), "median_v_young": round(float(keep.v_young.median()), 4),
+                     "median_v_old": round(float(keep.v_old.median()), 4), "wilcoxon_one_sided_p": float(w.pvalue),
+                     "supported": bool((keep.v_young > keep.v_old).sum() >= 20 and w.pvalue < 0.05)}
 json.dump(out, open(R / "cycle3_stats.json", "w"), indent=1); print(json.dumps(out, indent=1)[:4000])
