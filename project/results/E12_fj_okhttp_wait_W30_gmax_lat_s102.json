@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E12",
+    "project": "fj_okhttp",
+    "method": "wait",
+    "variant": "wait_W30_gmax_lat",
+    "seed": 102,
+    "split": "freshjit",
+    "shuffle_xy": false,
+    "W": 30,
+    "thr_policy": "gmax_lat",
+    "gmean": 0.6892547164090679,
+    "r0": 0.6865767501605652,
+    "r1": 0.6919431279620853,
+    "rdiff": 0.005366377801520161,
+    "auc": 0.7826698160780292,
+    "mcc": 0.292595590287928,
+    "n_eval": 3747,
+    "seconds": 4.46,
+    "n_inspected": 0,
+    "job_id": "E12_fj_okhttp_wait_W30_gmax_lat_s102",
+    "written": "2026-11-28T23:33:57+00:00",
+    "cycle": 3
+  }
+]

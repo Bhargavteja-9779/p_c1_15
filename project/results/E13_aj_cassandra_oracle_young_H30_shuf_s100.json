@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E13",
+    "project": "aj_cassandra",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_shuf",
+    "seed": 100,
+    "split": "mechanism",
+    "shuffle_xy": true,
+    "oracle_H": 30,
+    "gmean": 0.7628214502982921,
+    "r0": 0.8621350948220754,
+    "r1": 0.6749482401656315,
+    "rdiff": 0.1871868546564439,
+    "auc": 0.8463516357048815,
+    "mcc": 0.5496874709621972,
+    "n_eval": 7591,
+    "seconds": 11.28,
+    "n_inspected": 0,
+    "job_id": "E13_aj_cassandra_oracle_young_H30_shuf_s100",
+    "written": "2026-11-28T23:36:24+00:00",
+    "cycle": 3
+  }
+]

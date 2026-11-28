@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E12",
+    "project": "fj_jekyll",
+    "method": "wait",
+    "variant": "wait_W30_gmax_lat",
+    "seed": 100,
+    "split": "freshjit",
+    "shuffle_xy": false,
+    "W": 30,
+    "thr_policy": "gmax_lat",
+    "gmean": 0.6974351739740278,
+    "r0": 0.6223261250730567,
+    "r1": 0.7816091954022989,
+    "rdiff": 0.15928307032924216,
+    "auc": 0.7766131253484888,
+    "mcc": 0.2275011924164166,
+    "n_eval": 9338,
+    "seconds": 12.07,
+    "n_inspected": 0,
+    "job_id": "E12_fj_jekyll_wait_W30_gmax_lat_s100",
+    "written": "2026-11-28T23:32:09+00:00",
+    "cycle": 3
+  }
+]
