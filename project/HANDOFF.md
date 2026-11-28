@@ -1,49 +1,40 @@
 # HANDOFF — read this first
-*Auto-generated 2026-11-28T19:07:12+00:00 by scripts/write_handoff.py*
+*Auto-generated 2026-11-28T22:39:04+00:00 by scripts/write_handoff.py*
 
 ## Where we are
-- **Status:** RUNNING   **Cycle:** 2 / 12   **Phase:** PHASE5_RUN   **Pivots:** 0 / 3
-- **Step:** cycle 2 closing: E2/E3 finishing; honest exit decided (see decisions.md)
-- **Last action:** E7/E8/E10 analysed; G9 fresh-clone 97/97; blind novelty 13/25 (self 12); manuscript draft paper/manuscript.md
-- **NEXT ACTION:** Relaunch runner (bash scripts/launch_runner.sh 4) until E2/E3 done; python scripts/final_report.py && python scripts/paper_numbers.py; fill {{E2_TABLE}}/{{E3_TEXT}} in paper/manuscript.md; run 3-reviewer panel; scripts/audit_numbers.py; write FINAL_REPORT.md (honest exit); set status FINISHED
+- **Status:** FINISHED   **Cycle:** 2 / 12   **Phase:** HONEST_EXIT   **Pivots:** 0 / 3
+- **Step:** cycle 2 complete; honest exit
+- **Last action:** Review round 1 (3x major), round-1 analyses, manuscript revised, audit 0 unmatched, FINAL_REPORT.md written
+- **NEXT ACTION:** None automatically. Human: see FINAL_REPORT.md 'What a human needs to do' (fresh data for cycle 3, deferred baselines, remove third-party full texts before release, declarations). To resume the loop set state/agent_state.json status=RUNNING.
 
 - **Selected journal:** JKSU-CIS (Springer Nature, ISSN 1319-1578, IF 6.4 2025; turnaround median 71–74 d, marginal)
 - **Topic:** Verification-latency-aware online JIT-SDP: latency-aware weighting (LAW) of provisionally-clean commits
 - **Hypothesis:** LAW beats the best tuned waiting-time baseline by >=0.02 G-mean on 10 held-out projects (Holm p<0.05)
 
 ## Running right now
-- Queue (full): {'done': 2518, 'running': 4, 'pending': 40}; running jobs: ['E3_tomcat_wait_W90_ds2_s101', 'E3_tomcat_wait_W90_ds2_s102', 'E3_tomcat_wait_W90_ds2_s103', 'E3_tomcat_wait_W90_ds2_s104']
-- Processes: `893 tmux new-session -d -s research_w0 python3 run_all.py --mode full --resume --worker 0 >> logs/runner_w0.log 2>&1
-894 bash -c python3 run_all.py --mode full --resume --worker 0 >> logs/runner_w0.log 2>&1
-896 python3 run_all.py --mode full --resume --worker 0
-900 bash -c python3 run_all.py --mode full --resume --worker 1 >> logs/runner_w1.log 2>&1
-903 python3 run_all.py --mode full --resume --worker 1
-906 bash -c python3 run_all.py --mode full --resume --worker 2 >> logs/runner_w2.log 2>&1
-908 python3 run_all.py --mode full --resume --worker 2
-1021 bash -c python3 run_all.py --mode full --resume --worker 3 >> logs/runner_w3.log 2>&1
-1023 python3 run_all.py --mode full --resume --worker 3`
-- Heartbeat age: 0s
+- Queue (full): {'done': 2562}; running jobs: none
+- Processes: `none`
+- Heartbeat age: 12383s
 
 ## Compute
-- Cycle 2: 11.48 h / 15 h   Global: 26.51 h / 120 h (CPU-hours; machine has no GPU)
+- Cycle 2: 11.87 h / 15 h   Global: 26.91 h / 120 h (CPU-hours; machine has no GPU)
 
 ## Gate status (Section 7)
 | Gate | Status | Evidence |
 |---|---|---|
 | G1 | pass (marginal; caveat stated) | journal_selection/selected_journal.md — median 71 d (12 m) / 74 d (24 m); 2025 quartile UNVERIFIED |
-| G2 | unknown |  |
-| G3 | unknown |  |
-| G4 | unknown |  |
-| G5 | fail | results/statistics.json E1: LAW vs ODaSC-W30 +0.0009, CI [-0.0086,0.0114], Holm p=1.0 (wins vs waiting-time family pass) |
-| G6 | fail (partial) | E2 partial: Lagakos vs naive +0.0001 (no effect); threshold +0.0687; model prior +0.016 |
-| G7 | unknown |  |
+| G2 | pass | state/novelty_ledger.json: 48 papers opened, 100 queries; claim table C1-C4 in paper/manuscript.md Sec. 2; closest work (ODaSC, HumLa/Liu 2025, Csaba 2024, Zenodo 24527309) addressed |
+| G3 | fail | state/novelty_ledger.json scores: self 12/25, blind reviewer 13/25 -> 12 (dimensions below 3: mechanism 2, significance 2, differentiation 2 self) |
+| G4 | pass (caveat) | All baselines run under the same prequential protocol with equal dev tuning budget (44 configs, state/frozen_config.json). Published ORB mean G-mean 63.02% (Cabral et al. 2019 table, Hoeffding-tree OOB base) vs our ORB-W90 0.6584 on 10 test projects (LightGBM base); ODaSC is a kNN re-implementation, not compared with published per-project numbers |
+| G5 | fail | E1 LAW vs ODaSC-W30 +0.0009 CI [-0.0086,0.0114]; E8 (ApacheJIT) +0.0052 CI [-0.0208,0.0295]; results/statistics.json |
+| G6 | fail (borderline) | E2 complete: threshold 0.0798, model prior 0.023, weighting 0.019, Lagakos estimator only 0.0026 (Holm p=0.0195) - detectable but practically negligible |
+| G7 | pass (limitation stated) | C2 holds on Cabral-test and ApacheJIT; C3 (H5) holds on Cabral-test only, failure on ApacheJIT stated in paper Sec. 6.3 and 8; E3 delay x2 robustness reported |
 | G8 | pass | tests/test_no_future.py (future discoveries do not change past predictions); dev/test split by project; features commit-time |
-| G9 | unknown |  |
-| G10 | unknown |  |
-| G11 | unknown |  |
+| G9 | pass | results/reproduce_check_fresh_clone.json: fresh clone + Zenodo download + README; 97/97 re-run jobs identical; tests pass |
+| G10 | fail | review/round_1.md: R1 5/10 major, R2 5/10 major, R3 6/10 major; writing concerns addressed in manuscript, evidence concerns partly answered from existing results (results/round1_analyses.json), 3 experiment groups deferred |
+| G11 | pass | scripts/audit_numbers.py after round-1 revision: 732 numbers, 0 unmatched (results/audit_report.md) |
 
 ## Last 10 decisions
-- 2026-11-25T10:19:45+00:00: Cycle 2 starts (cycle-1 budget of 15 CPU-h exhausted at 15.04 h). Finish frozen plan_v3 E2/E3 (332 skipped_budget jobs) first
 - 2026-11-25T10:19:45+00:00: Consolidated on lineage claude/zealous-lamport-bjc4um (latest, 73 commits: E0 done, plan_v3 frozen, E1 done). Fast-forwarded working branch claude/dreamy-fermat-7983nm to it. Branches zen-cray (cycle-2 JKSU benchmark, owner directive), keen-edison and magical-bardeen were parallel forks from the same handoff and are NOT merged; useful items will be ported explicitly
 - 2026-11-25T10:25:36+00:00: Prior art: Recalibration-vs-Retraining JIT-SDP study (Zenodo 24527309, 2026-11-25) logged as HIGH threat to an operating-point claim
 - 2026-11-25T10:26:41+00:00: plan_v4: E7 latency-cost decomposition (H5) on 18 non-dev projects and E8 frozen replication (H6) on 8 fresh ApacheJIT projects
@@ -53,6 +44,7 @@
 - 2026-11-28T17:53:28+00:00: H5 reported as heterogeneous (supported on Cabral-test, refuted on ApacheJIT); no post-hoc redefinition of the window is tested on these data as confirmation
 - 2026-11-28T18:18:12+00:00: End of cycle 2: take the HONEST EXIT (Section 11.7) after finishing E2/E3, the manuscript, one review round, audit and reproducibility check, instead of starting cycle 3 / pivot 1
 - 2026-11-28T18:18:17+00:00: Correction to the previous entry: compute used at that time was 23.35 CPU-h global (cycle 2: 8.32 h), not about 21
+- 2026-11-28T22:39:04+00:00: State set to FINISHED (honest exit, Section 11.7 / Rule 11) after cycle 2; FINAL_REPORT.md written
 
 ## Last failures (journal entries)
 - journal/ENTRIES/20261125T101945_FAILURE_the_primary_hypothesis_fails_on_held_out_data__and.md

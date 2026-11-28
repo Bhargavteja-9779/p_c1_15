@@ -85,3 +85,6 @@ Every decision with reason and UTC timestamp. Append-only.
 
 - **2026-11-28T18:18:17+00:00** — Correction to the previous entry: compute used at that time was 23.35 CPU-h global (cycle 2: 8.32 h), not about 21
   - Reason: status.py read after writing the entry
+
+- **2026-11-28T22:39:04+00:00** — State set to FINISHED (honest exit, Section 11.7 / Rule 11) after cycle 2; FINAL_REPORT.md written
+  - Reason: Gates G3, G5, G6, G10 unmet; no untouched confirmation data available; see FINAL_REPORT.md section 'What a human needs to do'. To resume, set status back to RUNNING and start cycle 3 with fresh mined data.

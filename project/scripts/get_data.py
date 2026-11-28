@@ -7,7 +7,8 @@ if len([f for f in os.listdir(dst) if f.endswith(".arff")]) >= 14:
     print("data present"); sys.exit(0)
 url = "https://zenodo.org/api/records/2591761/files/geocabral/spdisc-icse19-V1.02.zip/content"
 raw = urllib.request.urlopen(url, timeout=300).read()
-print("sha256", hashlib.sha256(raw).hexdigest())
+h = hashlib.sha256(raw).hexdigest(); print("sha256", h)
+if h != "209bbf3856deb1348ab9964b73aef8f7d5e3a5863b8cc30de4bdc885ef965017": sys.exit("sha256 mismatch: the Zenodo file differs from the one used in the study")
 with zipfile.ZipFile(io.BytesIO(raw)) as z:
     for n in z.namelist():
         if "/datasets/" in n and n.endswith(".arff"):
