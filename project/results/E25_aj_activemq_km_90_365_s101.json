@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "aj_activemq",
+    "method": "oracle_kmatch",
+    "variant": "km_90_365",
+    "seed": 101,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 90,
+    "oracle_hi": 365,
+    "gmean": 0.513788673168306,
+    "r0": 0.9188212399221574,
+    "r1": 0.2873015873015873,
+    "rdiff": 0.6315196526205701,
+    "auc": 0.6461462594490117,
+    "mcc": 0.2646750556142852,
+    "n_eval": 4857,
+    "seconds": 6.38,
+    "n_inspected": 0,
+    "job_id": "E25_aj_activemq_km_90_365_s101",
+    "written": "2026-11-29T10:33:45+00:00",
+    "cycle": 6
+  }
+]
