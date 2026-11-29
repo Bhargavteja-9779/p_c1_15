@@ -235,6 +235,10 @@ def simulate(df, method, seed=0, W=90, update_every=100, warmup=500, delay_est="
     if eval_start_frac:   # plan_v10 E19: score only the later part of the stream
         ev &= np.arange(n) >= int(eval_start_frac * n)
     res = evaluate(y[ev], pred[ev], prob[ev])
+    if "la" in df.columns and "ld" in df.columns:   # plan_v13: effort-aware recall at 20% of changed lines
+        eff = (df["la"].to_numpy(float) + df["ld"].to_numpy(float))[ev] + 1.0
+        o = np.argsort(-prob[ev], kind="stable"); ce = np.cumsum(eff[o]); yy = y[ev][o]
+        res["recall20_loc"] = float(yy[ce <= 0.2 * ce[-1]].sum() / max(yy.sum(), 1))
     res.update(n_eval=int(ev.sum()), seconds=round(time.time() - t0, 2), n_inspected=int(n_inspected))
     out = {"metrics": res}
     if return_preds: out.update(pred=pred, prob=prob, eval_mask=ev)
