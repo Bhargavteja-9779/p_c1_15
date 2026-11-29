@@ -93,6 +93,8 @@ def load_apachejit(name, cache=True):
     return d
 
 def load_any(name):
+    if name.startswith("cr_"):
+        return load_criteo(name[3:])
     if name.startswith("fj_"):
         return load_freshjit(name[3:])
     return load_apachejit(name[3:]) if name.startswith("aj_") else load_project(name)
@@ -120,3 +122,39 @@ def shuffle_xy(df, seed):
     delay = src["t_found"].values - src["t"].values
     out = src.copy(); out["t"] = df["t"].values; out["t_found"] = df["t"].values + delay
     return out
+
+# ---------------------------------------------------------------- plan_v9 label/drift transforms
+def block_shuffle_xy(df, seed, block):
+    """Permute (X, y) only within contiguous blocks of `block` commits; keep the time grid and each commit's delay."""
+    rng = np.random.default_rng(seed + 7 * block + 104729)
+    perm = np.concatenate([s + rng.permutation(min(block, len(df) - s)) for s in range(0, len(df), block)])
+    src = df.iloc[perm].reset_index(drop=True)
+    delay = src["t_found"].values - src["t"].values
+    out = src.copy(); out["t"] = df["t"].values; out["t_found"] = df["t"].values + delay
+    return out
+
+def reveal_long_dormant(df, min_delay_days, at_age_days):
+    """Same-commit timing contrast: defects whose natural delay > min_delay_days are revealed at age at_age_days."""
+    out = df.copy(); d = (out.t_found - out.t) / 86400.0
+    S = (out.y == 1) & np.isfinite(out.t_found) & (d > min_delay_days)
+    out.loc[S, "t_found"] = out.loc[S, "t"] + at_age_days * 86400.0
+    return out
+
+def fast_feedback(df, seed, frac, within_days=7.0):
+    """A seeded random fraction of all defect-inducing commits is discovered by age `within_days`."""
+    out = df.copy(); rng = np.random.default_rng(seed + 15485863)
+    S = (out.y == 1).values & (rng.random(len(out)) < frac)
+    out.loc[S, "t_found"] = np.minimum(out.loc[S, "t_found"], out.loc[S, "t"] + within_days * 86400.0)
+    return out
+
+# ---------------------------------------------------------------- Criteo (non-software; plan_v9 E18)
+def load_criteo(campaign, cache=True):
+    cp = DATA / f"cr_{campaign}.pkl"
+    if cache and cp.exists():
+        return pd.read_pickle(cp)
+    d = pd.read_csv(ROOT / "data" / "criteo" / f"{campaign}.csv")
+    d["_row"] = np.arange(len(d)); d["project"] = f"cr_{campaign}"
+    d = d.sort_values(["t", "_row"]).reset_index(drop=True)
+    if cache:
+        d.to_pickle(cp)
+    return d

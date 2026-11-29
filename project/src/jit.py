@@ -91,7 +91,8 @@ def simulate(df, method, seed=0, W=90, update_every=100, warmup=500, delay_est="
     delay_scale>1 stretches discovery delays (robustness: slower bug discovery)."""
     t0 = time.time()
     df = df.reset_index(drop=True)
-    X = np.log1p(np.clip(df[FEATS].to_numpy(float), 0, None))
+    feats = FEATS if all(c in df.columns for c in FEATS) else [c for c in df.columns if c.startswith("f_")]
+    X = np.log1p(np.clip(df[feats].to_numpy(float), 0, None))
     t = df["t"].to_numpy(float); y = df["y"].to_numpy(int)
     tf = df["t_found"].to_numpy(float).copy()
     known_clean = np.zeros(len(df), bool)   # inspected and confirmed clean (inspection = true label at commit time)
