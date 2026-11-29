@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "brackets",
+    "method": "oracle_band",
+    "variant": "band_30_90",
+    "seed": 100,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.5839476511034271,
+    "r0": 0.9389502320371259,
+    "r1": 0.3631660631143301,
+    "rdiff": 0.5757841689227958,
+    "auc": 0.8117534397847164,
+    "mcc": 0.3786148017645267,
+    "n_eval": 16364,
+    "seconds": 27.42,
+    "n_inspected": 0,
+    "job_id": "E22_brackets_band_30_90_s100",
+    "written": "2026-11-29T02:17:43+00:00",
+    "cycle": 5
+  }
+]

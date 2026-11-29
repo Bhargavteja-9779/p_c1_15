@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "aj_cassandra",
+    "method": "oracle_band",
+    "variant": "band_180_365",
+    "seed": 101,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 180,
+    "oracle_hi": 365,
+    "gmean": 0.5870141469146085,
+    "r0": 0.9455555555555556,
+    "r1": 0.3644266131728519,
+    "rdiff": 0.5811289423827037,
+    "auc": 0.7570964374605298,
+    "mcc": 0.396699120267643,
+    "n_eval": 7491,
+    "seconds": 7.61,
+    "n_inspected": 0,
+    "job_id": "E22_aj_cassandra_band_180_365_s101",
+    "written": "2026-11-29T02:13:51+00:00",
+    "cycle": 5
+  }
+]

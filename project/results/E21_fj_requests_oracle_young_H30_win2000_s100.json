@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E21",
+    "project": "fj_requests",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_win2000",
+    "seed": 100,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "oracle_H": 30,
+    "train_window": 2000,
+    "gmean": 0.5239703296399946,
+    "r0": 0.9097664543524416,
+    "r1": 0.30177514792899407,
+    "rdiff": 0.6079913064234476,
+    "auc": 0.7795324061860074,
+    "mcc": 0.2141267840126427,
+    "n_eval": 4275,
+    "seconds": 3.32,
+    "n_inspected": 0,
+    "job_id": "E21_fj_requests_oracle_young_H30_win2000_s100",
+    "written": "2026-11-29T02:10:58+00:00",
+    "cycle": 5
+  }
+]

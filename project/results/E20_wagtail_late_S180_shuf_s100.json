@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "wagtail",
+    "method": "nowait",
+    "variant": "late_S180_shuf",
+    "seed": 100,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 180,
+    "gmean": 0.623214815329217,
+    "r0": 0.8984981019970292,
+    "r1": 0.43227326266195526,
+    "rdiff": 0.4662248393350739,
+    "auc": 0.7880525441715552,
+    "mcc": 0.31098945189822724,
+    "n_eval": 6908,
+    "seconds": 8.95,
+    "n_inspected": 0,
+    "job_id": "E20_wagtail_late_S180_shuf_s100",
+    "written": "2026-11-29T02:06:22+00:00",
+    "cycle": 5
+  }
+]

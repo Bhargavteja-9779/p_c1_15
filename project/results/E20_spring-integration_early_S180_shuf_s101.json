@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "spring-integration",
+    "method": "nowait",
+    "variant": "early_S180_shuf",
+    "seed": 101,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 0,
+    "gmean": 0.7591885363608525,
+    "r0": 0.811297440423654,
+    "r1": 0.7104265402843601,
+    "rdiff": 0.1008709001392939,
+    "auc": 0.8441391599703842,
+    "mcc": 0.49327679481755515,
+    "n_eval": 7775,
+    "seconds": 10.12,
+    "n_inspected": 0,
+    "job_id": "E20_spring-integration_early_S180_shuf_s101",
+    "written": "2026-11-29T02:05:41+00:00",
+    "cycle": 5
+  }
+]

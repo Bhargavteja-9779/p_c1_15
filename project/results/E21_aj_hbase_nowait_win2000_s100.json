@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E21",
+    "project": "aj_hbase",
+    "method": "nowait",
+    "variant": "nowait_win2000",
+    "seed": 100,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "train_window": 2000,
+    "gmean": 0.6330085416087923,
+    "r0": 0.8927453769559033,
+    "r1": 0.4488399762046401,
+    "rdiff": 0.44390540075126317,
+    "auc": 0.788026330598108,
+    "mcc": 0.38273319460791394,
+    "n_eval": 6877,
+    "seconds": 5.79,
+    "n_inspected": 0,
+    "job_id": "E21_aj_hbase_nowait_win2000_s100",
+    "written": "2026-11-29T02:07:41+00:00",
+    "cycle": 5
+  }
+]

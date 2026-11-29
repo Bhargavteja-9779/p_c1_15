@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E21",
+    "project": "fj_flask",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_win2000",
+    "seed": 100,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "oracle_H": 30,
+    "train_window": 2000,
+    "gmean": 0.5485822587464998,
+    "r0": 0.9601498637602179,
+    "r1": 0.31343283582089554,
+    "rdiff": 0.6467170279393224,
+    "auc": 0.802423339704746,
+    "mcc": 0.32978724933681736,
+    "n_eval": 3271,
+    "seconds": 2.54,
+    "n_inspected": 0,
+    "job_id": "E21_fj_flask_oracle_young_H30_win2000_s100",
+    "written": "2026-11-29T02:10:25+00:00",
+    "cycle": 5
+  }
+]

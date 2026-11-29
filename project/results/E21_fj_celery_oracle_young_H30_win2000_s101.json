@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E21",
+    "project": "fj_celery",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_win2000",
+    "seed": 101,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "oracle_H": 30,
+    "train_window": 2000,
+    "gmean": 0.5929894212745775,
+    "r0": 0.9020042194092827,
+    "r1": 0.38983903420523136,
+    "rdiff": 0.5121651852040513,
+    "auc": 0.7814596439395869,
+    "mcc": 0.31060850015595104,
+    "n_eval": 11468,
+    "seconds": 9.6,
+    "n_inspected": 0,
+    "job_id": "E21_fj_celery_oracle_young_H30_win2000_s101",
+    "written": "2026-11-29T02:10:14+00:00",
+    "cycle": 5
+  }
+]

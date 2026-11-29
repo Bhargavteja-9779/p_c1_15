@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E21",
+    "project": "fj_jekyll",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_win2000",
+    "seed": 100,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "oracle_H": 30,
+    "train_window": 2000,
+    "gmean": 0.4779695601345741,
+    "r0": 0.9669199298655757,
+    "r1": 0.23627075351213284,
+    "rdiff": 0.7306491763534428,
+    "auc": 0.8496819094835983,
+    "mcc": 0.2581130379817019,
+    "n_eval": 9338,
+    "seconds": 7.37,
+    "n_inspected": 0,
+    "job_id": "E21_fj_jekyll_oracle_young_H30_win2000_s100",
+    "written": "2026-11-29T02:10:39+00:00",
+    "cycle": 5
+  }
+]

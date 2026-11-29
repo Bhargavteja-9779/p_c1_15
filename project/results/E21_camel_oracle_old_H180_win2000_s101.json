@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E21",
+    "project": "camel",
+    "method": "oracle_old",
+    "variant": "oracle_old_H180_win2000",
+    "seed": 101,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "oracle_H": 180,
+    "train_window": 2000,
+    "gmean": 0.45278962112240856,
+    "r0": 0.9553198000612058,
+    "r1": 0.21460713049498095,
+    "rdiff": 0.7407126695662248,
+    "auc": 0.7628885664058237,
+    "mcc": 0.2577556070038996,
+    "n_eval": 25384,
+    "seconds": 23.83,
+    "n_inspected": 0,
+    "job_id": "E21_camel_oracle_old_H180_win2000_s101",
+    "written": "2026-11-29T02:09:32+00:00",
+    "cycle": 5
+  }
+]

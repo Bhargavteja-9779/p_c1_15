@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E21",
+    "project": "spring-integration",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_win2000",
+    "seed": 101,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "oracle_H": 30,
+    "train_window": 2000,
+    "gmean": 0.6206818038571328,
+    "r0": 0.875,
+    "r1": 0.44028103044496486,
+    "rdiff": 0.43471896955503514,
+    "auc": 0.7649954324248011,
+    "mcc": 0.34452690642795625,
+    "n_eval": 7775,
+    "seconds": 6.48,
+    "n_inspected": 0,
+    "job_id": "E21_spring-integration_oracle_young_H30_win2000_s101",
+    "written": "2026-11-29T02:12:22+00:00",
+    "cycle": 5
+  }
+]

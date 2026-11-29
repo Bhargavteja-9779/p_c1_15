@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E21",
+    "project": "zulip",
+    "method": "nowait",
+    "variant": "nowait_win2000",
+    "seed": 101,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "train_window": 2000,
+    "gmean": 0.3489944733371128,
+    "r0": 0.9633934291205272,
+    "r1": 0.12642513301241448,
+    "rdiff": 0.8369682961081126,
+    "auc": 0.6969188665717155,
+    "mcc": 0.16641573173308657,
+    "n_eval": 14874,
+    "seconds": 13.29,
+    "n_inspected": 0,
+    "job_id": "E21_zulip_nowait_win2000_s101",
+    "written": "2026-11-29T02:13:13+00:00",
+    "cycle": 5
+  }
+]

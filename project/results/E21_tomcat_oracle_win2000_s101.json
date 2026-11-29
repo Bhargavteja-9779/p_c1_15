@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E21",
+    "project": "tomcat",
+    "method": "oracle",
+    "variant": "oracle_win2000",
+    "seed": 101,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "train_window": 2000,
+    "gmean": 0.6850982176480779,
+    "r0": 0.807272134355128,
+    "r1": 0.581414306093336,
+    "rdiff": 0.22585782826179202,
+    "auc": 0.7895364541934407,
+    "mcc": 0.38181723465801837,
+    "n_eval": 17173,
+    "seconds": 14.48,
+    "n_inspected": 0,
+    "job_id": "E21_tomcat_oracle_win2000_s101",
+    "written": "2026-11-29T02:12:48+00:00",
+    "cycle": 5
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E21",
+    "project": "fj_tornado",
+    "method": "oracle_old",
+    "variant": "oracle_old_H180_win2000",
+    "seed": 101,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "oracle_H": 180,
+    "train_window": 2000,
+    "gmean": 0.42216528479251786,
+    "r0": 0.9429090909090909,
+    "r1": 0.1890145395799677,
+    "rdiff": 0.7538945513291232,
+    "auc": 0.6787146423850786,
+    "mcc": 0.18690833026525513,
+    "n_eval": 3369,
+    "seconds": 2.4,
+    "n_inspected": 0,
+    "job_id": "E21_fj_tornado_oracle_old_H180_win2000_s101",
+    "written": "2026-11-29T02:11:01+00:00",
+    "cycle": 5
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "aj_flink",
+    "method": "oracle_band",
+    "variant": "band_0_7",
+    "seed": 101,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 0,
+    "oracle_hi": 7,
+    "gmean": 0.7125904617688592,
+    "r0": 0.8986839356590767,
+    "r1": 0.5650319829424307,
+    "rdiff": 0.33365195271664594,
+    "auc": 0.8152868264841301,
+    "mcc": 0.5005856773254607,
+    "n_eval": 7132,
+    "seconds": 12.67,
+    "n_inspected": 0,
+    "job_id": "E22_aj_flink_band_0_7_s101",
+    "written": "2026-11-29T02:14:20+00:00",
+    "cycle": 5
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "fj_jekyll",
+    "method": "nowait",
+    "variant": "late_S180_shuf",
+    "seed": 101,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 180,
+    "gmean": 0.6887445805987261,
+    "r0": 0.9097345132743363,
+    "r1": 0.5214368482039398,
+    "rdiff": 0.38829766507039654,
+    "auc": 0.856270880546355,
+    "mcc": 0.3711750646845348,
+    "n_eval": 9338,
+    "seconds": 12.45,
+    "n_inspected": 0,
+    "job_id": "E20_fj_jekyll_late_S180_shuf_s101",
+    "written": "2026-11-29T02:04:01+00:00",
+    "cycle": 5
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E21",
+    "project": "matplotlib",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_win2000",
+    "seed": 101,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "oracle_H": 30,
+    "train_window": 2000,
+    "gmean": 0.5709604514769203,
+    "r0": 0.9225134299202344,
+    "r1": 0.35337787676317745,
+    "rdiff": 0.569135553157057,
+    "auc": 0.8226042769813868,
+    "mcc": 0.31810547161548036,
+    "n_eval": 14980,
+    "seconds": 12.77,
+    "n_inspected": 0,
+    "job_id": "E21_matplotlib_oracle_young_H30_win2000_s101",
+    "written": "2026-11-29T02:11:58+00:00",
+    "cycle": 5
+  }
+]

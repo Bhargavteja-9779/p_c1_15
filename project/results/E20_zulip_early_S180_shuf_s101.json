@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "zulip",
+    "method": "nowait",
+    "variant": "early_S180_shuf",
+    "seed": 101,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 0,
+    "gmean": 0.6812297975163131,
+    "r0": 0.7835934016941596,
+    "r1": 0.5922383164799125,
+    "rdiff": 0.19135508521424704,
+    "auc": 0.7640979795999507,
+    "mcc": 0.3503339456489328,
+    "n_eval": 14874,
+    "seconds": 30.16,
+    "n_inspected": 0,
+    "job_id": "E20_zulip_early_S180_shuf_s101",
+    "written": "2026-11-29T02:06:51+00:00",
+    "cycle": 5
+  }
+]

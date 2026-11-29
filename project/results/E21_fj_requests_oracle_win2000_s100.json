@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E21",
+    "project": "fj_requests",
+    "method": "oracle",
+    "variant": "oracle_win2000",
+    "seed": 100,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "train_window": 2000,
+    "gmean": 0.581780412265729,
+    "r0": 0.8845541401273885,
+    "r1": 0.3826429980276134,
+    "rdiff": 0.501911142099775,
+    "auc": 0.7887661905300317,
+    "mcc": 0.24386954843974926,
+    "n_eval": 4275,
+    "seconds": 3.41,
+    "n_inspected": 0,
+    "job_id": "E21_fj_requests_oracle_win2000_s100",
+    "written": "2026-11-29T02:10:57+00:00",
+    "cycle": 5
+  }
+]

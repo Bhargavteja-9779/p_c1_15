@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "fj_requests",
+    "method": "nowait",
+    "variant": "late_S180_shuf",
+    "seed": 100,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 180,
+    "gmean": 0.6094095101886807,
+    "r0": 0.8916622411046203,
+    "r1": 0.4165029469548134,
+    "rdiff": 0.47515929414980695,
+    "auc": 0.7712523488518406,
+    "mcc": 0.2834282208429176,
+    "n_eval": 4275,
+    "seconds": 4.31,
+    "n_inspected": 0,
+    "job_id": "E20_fj_requests_late_S180_shuf_s100",
+    "written": "2026-11-29T02:04:12+00:00",
+    "cycle": 5
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "aj_kafka",
+    "method": "oracle_band",
+    "variant": "band_0_7",
+    "seed": 100,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 0,
+    "oracle_hi": 7,
+    "gmean": 0.7777051323569418,
+    "r0": 0.8215339233038348,
+    "r1": 0.736214605067064,
+    "rdiff": 0.08531931823677075,
+    "auc": 0.8517512276398103,
+    "mcc": 0.5599238313570494,
+    "n_eval": 1349,
+    "seconds": 1.23,
+    "n_inspected": 0,
+    "job_id": "E22_aj_kafka_band_0_7_s100",
+    "written": "2026-11-29T02:16:46+00:00",
+    "cycle": 5
+  }
+]

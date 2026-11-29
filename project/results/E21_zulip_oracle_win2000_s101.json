@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E21",
+    "project": "zulip",
+    "method": "oracle",
+    "variant": "oracle_win2000",
+    "seed": 101,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "train_window": 2000,
+    "gmean": 0.6729966666163439,
+    "r0": 0.8074494371739728,
+    "r1": 0.5609323536863441,
+    "rdiff": 0.24651708348762869,
+    "auc": 0.7688418284281928,
+    "mcc": 0.3583366091963724,
+    "n_eval": 14874,
+    "seconds": 13.52,
+    "n_inspected": 0,
+    "job_id": "E21_zulip_oracle_win2000_s101",
+    "written": "2026-11-29T02:13:26+00:00",
+    "cycle": 5
+  }
+]

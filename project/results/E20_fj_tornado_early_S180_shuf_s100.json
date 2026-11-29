@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "fj_tornado",
+    "method": "nowait",
+    "variant": "early_S180_shuf",
+    "seed": 100,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 0,
+    "gmean": 0.6509097376922346,
+    "r0": 0.8487698986975398,
+    "r1": 0.4991735537190083,
+    "rdiff": 0.34959634497853154,
+    "auc": 0.7699303919340756,
+    "mcc": 0.325797800259688,
+    "n_eval": 3369,
+    "seconds": 3.14,
+    "n_inspected": 0,
+    "job_id": "E20_fj_tornado_early_S180_shuf_s100",
+    "written": "2026-11-29T02:04:14+00:00",
+    "cycle": 5
+  }
+]

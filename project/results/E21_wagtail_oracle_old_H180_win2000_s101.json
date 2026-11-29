@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E21",
+    "project": "wagtail",
+    "method": "oracle_old",
+    "variant": "oracle_old_H180_win2000",
+    "seed": 101,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "oracle_H": 180,
+    "train_window": 2000,
+    "gmean": 0.35477141652157235,
+    "r0": 0.9737802854298042,
+    "r1": 0.1292517006802721,
+    "rdiff": 0.8445285847495321,
+    "auc": 0.7539340108208346,
+    "mcc": 0.17680041788858497,
+    "n_eval": 6908,
+    "seconds": 5.97,
+    "n_inspected": 0,
+    "job_id": "E21_wagtail_oracle_old_H180_win2000_s101",
+    "written": "2026-11-29T02:12:57+00:00",
+    "cycle": 5
+  }
+]

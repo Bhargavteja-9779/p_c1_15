@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E21",
+    "project": "aj_cassandra",
+    "method": "oracle",
+    "variant": "oracle_win2000",
+    "seed": 100,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "train_window": 2000,
+    "gmean": 0.7805992387019328,
+    "r0": 0.8179632867132867,
+    "r1": 0.7449419568822554,
+    "rdiff": 0.07302132983103127,
+    "auc": 0.8589514910876852,
+    "mcc": 0.5609608731777694,
+    "n_eval": 7591,
+    "seconds": 4.95,
+    "n_inspected": 0,
+    "job_id": "E21_aj_cassandra_oracle_win2000_s100",
+    "written": "2026-11-29T02:07:08+00:00",
+    "cycle": 5
+  }
+]

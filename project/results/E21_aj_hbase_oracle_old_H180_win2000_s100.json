@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E21",
+    "project": "aj_hbase",
+    "method": "oracle_old",
+    "variant": "oracle_old_H180_win2000",
+    "seed": 100,
+    "split": "forgetting",
+    "shuffle_xy": false,
+    "oracle_H": 180,
+    "train_window": 2000,
+    "gmean": 0.6603404309423518,
+    "r0": 0.8920650566781666,
+    "r1": 0.4888090632771484,
+    "rdiff": 0.4032559934010182,
+    "auc": 0.7817756103778986,
+    "mcc": 0.42008477991811616,
+    "n_eval": 7677,
+    "seconds": 6.28,
+    "n_inspected": 0,
+    "job_id": "E21_aj_hbase_oracle_old_H180_win2000_s100",
+    "written": "2026-11-29T02:07:47+00:00",
+    "cycle": 5
+  }
+]
