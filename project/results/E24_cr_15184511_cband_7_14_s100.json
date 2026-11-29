@@ -1,0 +1,27 @@
+[
+  {
+    "experiment": "E24",
+    "project": "cr_15184511",
+    "method": "oracle_band",
+    "variant": "cband_7_14",
+    "seed": 100,
+    "split": "criteo_age",
+    "shuffle_xy": false,
+    "update_every": 1863,
+    "warmup": 4658,
+    "oracle_lo": 7,
+    "oracle_hi": 14,
+    "gmean": 0.6779407600853852,
+    "r0": 0.8092208667015942,
+    "r1": 0.5679582584894364,
+    "rdiff": 0.24126260821215784,
+    "auc": 0.7665685672015019,
+    "mcc": 0.389381037667194,
+    "n_eval": 88517,
+    "seconds": 39.73,
+    "n_inspected": 0,
+    "job_id": "E24_cr_15184511_cband_7_14_s100",
+    "written": "2026-11-29T10:08:55+00:00",
+    "cycle": 5
+  }
+]
