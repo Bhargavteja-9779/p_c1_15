@@ -1953,7 +1953,24 @@
    },
    "total": 19,
    "note": "After plan_v9 (H14-H17 all supported, Holm). Recorded BEFORE blind reviewer.",
-   "blind": null
+   "blind": {
+    "differentiation": 3,
+    "mechanism": 3,
+    "evidence": 4,
+    "breadth": 4,
+    "significance": 3,
+    "total": 17,
+    "fixes": [
+     "timing x drift: H14 on shuffled streams; proximity-by-construction concern",
+     "explain the non-drift residual (stationary null)",
+     "forgetting/sliding-window learner + full age curve"
+    ],
+    "extra_prior": [
+     "Temporal-decay data valuation arXiv 2605.08153",
+     "recency-based data selection arXiv 2610.17018"
+    ]
+   },
+   "final_total": 17
   }
  ]
 }

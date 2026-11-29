@@ -1,13 +1,13 @@
 {
   "status": "RUNNING",
-  "cycle": 4,
+  "cycle": 5,
   "phase": "PHASE5_RUN",
-  "step": "cycle 4: same-commit timing (H14), graded drift (H15), fast feedback (H16), Criteo generality (H17)",
+  "step": "cycle 5 (plan_v10): late-window scoring, timing x drift, forgetting learner, age curve",
   "pivots": 0,
   "topic_id": null,
   "journal": "JKSU-CIS (Springer Nature, ISSN 1319-1578, IF 6.4 2025; turnaround median 71\u201374 d, marginal)",
-  "last_action": "plan_v9 pre-registered",
-  "next_action": "implement E15-E18; run; analyse; rewrite; blind re-score",
+  "last_action": "plan_v10 pre-registered",
+  "next_action": "run E19-E22; analyse; update paper; blind re-score",
   "config": {
     "TARGET_TIER": "Q1 journal (JCR), reputable publisher",
     "MAX_DAYS_SUBMIT_TO_ACCEPT": 72,
@@ -29,7 +29,7 @@
     ]
   },
   "seeds_confirm_fixed_at": "2026-11-24 (project start; never change)",
-  "updated": "2026-11-29T00:08:10+00:00",
+  "updated": "2026-11-29T01:33:27+00:00",
   "topic": "Verification-latency-aware online JIT-SDP: latency-aware weighting (LAW) of provisionally-clean commits",
   "hypothesis": "LAW beats the best tuned waiting-time baseline by >=0.02 G-mean on 10 held-out projects (Holm p<0.05)"
 }

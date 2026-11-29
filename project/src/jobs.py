@@ -31,7 +31,7 @@ def jit_run(params, ctx):
         df = fast_feedback(df, params["seed"], params["fast_frac"])
     if params.get("update_frac"):   # plan_v9 Criteo: retrain every 2% of the stream, warm-up 5%
         params = dict(params, update_every=max(100, int(len(df) * params["update_frac"])), warmup=int(len(df) * params.get("warmup_frac", 0.05)))
-    kw = {k: params[k] for k in ["W", "delay_est", "prior", "delay_scale", "label_noise_log", "odasc_delta", "thr_policy", "oracle_H", "insp_policy", "insp_budget", "learner", "update_every", "warmup"] if k in params}
+    kw = {k: params[k] for k in ["W", "delay_est", "prior", "delay_scale", "label_noise_log", "odasc_delta", "thr_policy", "oracle_H", "insp_policy", "insp_budget", "learner", "update_every", "warmup", "eval_start_frac", "train_window", "oracle_lo", "oracle_hi"] if k in params}
     ctx.heartbeat(f"{params['project']} {params['method']}")
     out = simulate(df, params["method"], seed=params["seed"],
                    eval_end_gap_days=0 if params.get("quick") else params.get("eval_gap_days", 365), **kw)

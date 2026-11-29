@@ -86,7 +86,7 @@ def fit_lgb(X, y, w, seed, class_mult=(1.0, 1.0), learner="lgb"):
 def simulate(df, method, seed=0, W=90, update_every=100, warmup=500, delay_est="lagakos",
              prior="model", orb_params=None, eval_end_gap_days=365, delay_scale=1.0, return_preds=False,
              label_noise_log=False, odasc_delta=0.9, odasc_k=50, odasc_pool=5000, thr_policy="fixed", thr_window=2000, oracle_H=180,
-             insp_policy="none", insp_budget=0.0, learner="lgb"):
+             insp_policy="none", insp_budget=0.0, learner="lgb", eval_start_frac=0.0, train_window=0, oracle_lo=0.0, oracle_hi=0.0):
     """df: one project's commits sorted by time (columns FEATS, t, y, t_found).
     delay_scale>1 stretches discovery delays (robustness: slower bug discovery)."""
     t0 = time.time()
@@ -108,6 +108,8 @@ def simulate(df, method, seed=0, W=90, update_every=100, warmup=500, delay_est="
     for start in range(warmup, n, update_every):
         T = t[start]; cmult = (1.0, 1.0)
         tr = np.where(t < T)[0]
+        if train_window:   # plan_v10 E21: sliding-window learner (forgetting)
+            tr = tr[-train_window:]
         found = tf[tr] <= T
         kc = known_clean[tr]
         age = (T - t[tr]) / DAY
@@ -118,6 +120,9 @@ def simulate(df, method, seed=0, W=90, update_every=100, warmup=500, delay_est="
             H = oracle_H
             young = age < H
             reveal = young if method == "oracle_young" else ~young
+            Xi, yi, wi = X[tr], np.where(reveal, y[tr], found.astype(int)), np.ones(len(tr))
+        elif method == "oracle_band":   # plan_v10 E22: true labels only for commits with age in [lo, hi) days
+            reveal = (age >= oracle_lo) & (age < oracle_hi)
             Xi, yi, wi = X[tr], np.where(reveal, y[tr], found.astype(int)), np.ones(len(tr))
         elif method == "nowait":
             Xi, yi, wi = X[tr], found.astype(int), np.ones(len(tr))
@@ -207,6 +212,8 @@ def simulate(df, method, seed=0, W=90, update_every=100, warmup=500, delay_est="
                     known_clean[idx[~bug]] = True
     # evaluation window
     ev = (pred >= 0) & (t <= t.max() - eval_end_gap_days * DAY)
+    if eval_start_frac:   # plan_v10 E19: score only the later part of the stream
+        ev &= np.arange(n) >= int(eval_start_frac * n)
     res = evaluate(y[ev], pred[ev], prob[ev])
     res.update(n_eval=int(ev.sum()), seconds=round(time.time() - t0, 2), n_inspected=int(n_inspected))
     out = {"metrics": res}

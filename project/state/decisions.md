@@ -97,3 +97,6 @@ Every decision with reason and UTC timestamp. Append-only.
 
 - **2026-11-29T00:08:10+00:00** — Cycle 4 (plan_v9): address the three blind-review weaknesses with pre-registered experiments; add a non-software dataset (Criteo attribution, CC BY-NC-SA)
   - Reason: Blind novelty 16/25; owner directive to reach 20/25 honestly. Original Criteo conversion-log links are dead (404), so the attribution dataset (impression + conversion timestamps, 700 campaigns) is used.
+
+- **2026-11-29T01:33:27+00:00** — Cycle 5 (plan_v10) opened: tests of the structural/learning-curve explanation, timing x drift, a forgetting learner and a full age curve
+  - Reason: Blind novelty 17/25; objections are specific and testable

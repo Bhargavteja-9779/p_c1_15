@@ -1,0 +1,21 @@
+# plan_v10 — cycle 5 — written 2026-11-29 after blind novelty review 17/25, BEFORE any run below.
+# Objections: (1) recency effect may be structural (proximity / protocol), (2) drift-free residual unexplained,
+# (3) one cumulative learner, two horizons only.
+# Candidate explanation for the residual (journal, written before testing): learning-curve artefact — early in a stream
+# data are scarce so each label matters more, and only young labels exist then (old labels need >= 180 days of history).
+version: 10
+cycle: 5
+projects: "26 held-out software projects (Cabral test 10, ApacheJIT 8, FreshJIT 8)"
+seeds: [100, 101]
+experiments:
+  E19_late_window: "oracle, nowait, oracle_young_H30, oracle_old_H180; real order and full shuffle; scoring only commits in the second half of each stream (eval_start_frac = 0.5); shares of corrected labels computed over the same update times"
+  E20_timing_x_drift: "E15 (early_S180 / late_S180) on fully shuffled streams"
+  E21_forgetting: "sliding-window learner: train only on the most recent 2000 commits at each update; oracle, nowait, oracle_young_H30, oracle_old_H180"
+  E22_age_curve: "band oracles revealing true labels only for commits with age in [0,7), [7,30), [30,90), [90,180), [180,365), [365,inf) days"
+hypotheses:
+  H18a: "Real order, second-half scoring: median v_young30 > v_old180 and one-sided Wilcoxon p < 0.05 (drift part survives when data are not scarce)."
+  H18b: "Shuffled, second-half scoring: the per-label advantage (v_young30 - v_old180) is smaller than with full-stream scoring on the same shuffled data (one-sided paired Wilcoxon p < 0.05) — the learning-curve explanation of the residual."
+  H19: "The early-minus-late gain difference of H14 is smaller on shuffled than on real-order streams (one-sided paired Wilcoxon p < 0.05)."
+  H20: "Sliding-window learner: median v_young30 > 1 (a recent label is worth more than its number) and v_young30 > v_old180 on the median project, one-sided Wilcoxon p < 0.05."
+  H21: "Age curve: value per corrected label decreases with age band; median per-project Spearman(band index, v_band) < 0, one-sided Wilcoxon p < 0.05 (bands with no corrected labels skipped)."
+holm: "over H18a, H18b, H19, H20, H21"
