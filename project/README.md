@@ -76,3 +76,7 @@ The code licence is to be chosen by the authors. The data keep their sources' li
 - ApacheJIT: Zenodo record.
 - Criteo: CC BY-NC-SA 4.0; not redistributed here.
 - FreshJIT: derived from public repositories under their own licences; no author identities.
+
+## Reproducibility evidence
+
+A fresh clone of this repository, with all three datasets downloaded and checked by sha256, re-ran one stored job per experiment × variant: 195 jobs covering D1 and E0–E28, with 0 mismatches (`results/reproduce_check_fresh_clone_v2.json`, `logs/fresh_clone_test_v2.log`). Re-mining `pallets/flask` at the commit recorded in `data/freshjit/flask.meta.json` (`python scripts/mine_freshjit.py pallets/flask --rev <head>`) reproduces the committed CSV byte-for-byte.

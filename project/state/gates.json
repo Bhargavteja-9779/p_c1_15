@@ -32,8 +32,8 @@
     "evidence": "tests/test_no_future.py (future discoveries do not change past predictions); dev/test split by project; features commit-time"
   },
   "G9": {
-    "status": "pass (E0-E10); partial for cycles 3-7",
-    "evidence": "results/reproduce_check_fresh_clone.json 97/97 (E0-E10, D1); cycle 3-7 jobs not yet in the fresh-clone check (review round 2, R3.2)"
+    "status": "pass",
+    "evidence": "results/reproduce_check_fresh_clone_v2.json: fresh clone + 3 dataset downloads (sha256) + Criteo prep + tests; 195/195 stored jobs (one per experiment x variant, E0-E28 incl. FreshJIT, FreshJIT-2, Criteo) re-run with 0 mismatches; flask re-mined at recorded HEAD byte-identical"
   },
   "G10": {
     "status": "fail",
