@@ -2033,7 +2033,25 @@
    },
    "total": 20,
    "note": "After plan_v12: count-matched oracles (H25) and equal-budget inspection (H26) supported; half-life estimator sensitivity reported (NLS 18.27 d software, 1.61 d Criteo). Recorded BEFORE blind reviewer.",
-   "blind": null
+   "blind": {
+    "differentiation": 3,
+    "mechanism": 3,
+    "evidence": 4,
+    "breadth": 4,
+    "significance": 3,
+    "total": 17,
+    "fixes": [
+     "one pre-specified hierarchical exponential half-life with CI",
+     "measure drift directly and show it predicts recency advantage/half-life",
+     "budget sweep with effort-aware metrics vs HumLa"
+    ],
+    "extra_prior": [
+     "Pham, Kottke, Krempl, Sick 2021 MLJ 10.1007/s10994-021-06099-z",
+     "Jain & Shenoy AAAI 2024 arXiv 2212.05908",
+     "Zliobaite 2014 controlled permutations KAIS 10.1007/s10115-013-0629-7"
+    ]
+   },
+   "final_total": 17
   }
  ]
 }

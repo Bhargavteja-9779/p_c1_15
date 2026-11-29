@@ -1,0 +1,23 @@
+# plan_v13 — cycle 7 — written 2026-11-29 after blind novelty review 17/25, BEFORE any computation below.
+version: 13
+cycle: 7
+measures:
+  drift_D: >
+    Per stream, a label-free-of-latency measure of how fast old labelled data lose relevance: at each update T in the
+    second half of the stream, train two LightGBM models of equal size n (n = min of the two pools, capped at 2000,
+    random subsample, seed 0) with TRUE final labels, one on commits aged [30, 180) days ('recent') and one on commits
+    aged >= 365 days ('old') (Criteo: [1, 7) and >= 14 days); score both on the next update batch with true labels.
+    D = mean over updates of AUC(recent model) - AUC(old model). Updates where either pool has < 200 examples or a
+    single class are skipped.
+  covariate_C: "domain-classifier AUC separating features of the last 30 days from those older than 365 days (Criteo: 1 vs 14 days), 5-fold CV, mean over the same updates."
+hypotheses:
+  H27: "Across the 34 software projects, Spearman(D, per-label advantage adv = v_young30 - v_old180 from E7/E11/E23-style runs; seeds 100-101) > 0, one-sided p < 0.05 (permutation within benchmark, 10000 permutations)."
+  H28: "Across the 34 software projects, Spearman(D, count-matched young-minus-old recovery = km_0_30 - km_365_inf, E25) > 0, one-sided p < 0.05 (within-benchmark permutation)."
+  H29: "Criteo vs software: median D is larger per day of age for Criteo — reported descriptively only."
+  note: "adv for FreshJIT-2 projects needs young/old oracle runs: E27 adds oracle_young_H30 and oracle_old_H180 on FreshJIT-2 (seeds 100-101)."
+budget_sweep:
+  E28: "ODaSC-kNN-W30 + inspection of recent (top-risk at commit time) vs old (top-risk, age >= 180 d) at budgets 1%, 10%, 20% (5% exists: E26); 34 projects, seeds 100-101; metrics ROC-AUC, G-mean and effort-aware recall at 20% of changed lines (Recall@20%LOC, effort = la + ld)."
+  H30: "At 20% budget, recent beats old on Recall@20%LOC (one-sided Wilcoxon p < 0.05) and recent improves G-mean over no inspection by >= 0.02 on the median project."
+half_life_pooled:
+  S2: "Pooled exponential: for each software project, normalise its six band values by its first-band value; fit value = exp(-ln2 * age / h) by NLS to all points pooled; 95% CI by 2000 bootstrap resamples of projects. Same for Criteo. Analysis of already-seen data (sensitivity), not confirmatory."
+holm: "over H27, H28, H30 (two parts counted separately)"

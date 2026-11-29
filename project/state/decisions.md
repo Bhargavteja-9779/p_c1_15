@@ -106,3 +106,6 @@ Every decision with reason and UTC timestamp. Append-only.
 
 - **2026-11-29T10:33:29+00:00** — Cycle 6 (plan_v12): test the diminishing-returns confound with count-matched oracles; equal-budget inspection of recent vs old commits on ODaSC
   - Reason: Blind novelty 18/25; the count-matching objection could invalidate the per-label values, so it is tested before anything else
+
+- **2026-11-29T11:22:16+00:00** — Cycle 7 (plan_v13) opened
+  - Reason: Blind novelty 17/25 (plateau 16-18). The reviewers' remaining levers: an explanatory drift measure, a stable pooled half-life, and a practically meaningful budget analysis.
