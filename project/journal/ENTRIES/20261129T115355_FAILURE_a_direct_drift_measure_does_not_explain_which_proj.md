@@ -1,0 +1,5 @@
+# FAILURE: A direct drift measure does not explain which projects show the strongest recency effect (H27, H28)
+
+*Written 2026-11-29T11:53:55+00:00*
+
+Pre-registered in plan_v13. D (AUC of a model trained on recently aged data minus one trained on data older than a year, true labels, equal sizes) does not predict, across 31 software projects with complete data, the per-label advantage of young labels (Spearman -0.179, within-benchmark permutation p = 0.77) or the count-matched young-minus-old recovery (-0.035, p = 0.55). Both refuted. Descriptively D is small (medians 0.0044-0.047 AUC by benchmark), and a domain classifier separates new from old features almost perfectly in software (median AUC 0.94-0.99), so neither quantity varies usefully between projects. The shuffle and dose-response controls still show that temporal structure drives most of the effect on average, but I have no measured drift quantity that explains the differences between projects. The mechanism remains established by ablation only, as the last reviewer said.

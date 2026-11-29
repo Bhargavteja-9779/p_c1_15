@@ -151951,10 +151951,14 @@
         "insp_budget": 0.01,
         "variant": "odasc_W30_recent1"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:01+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T11:53:32+00:00",
+      "seconds": 30.4
     },
     {
       "id": "E28_fj_aiohttp_odasc_W30_old1_s100",
@@ -151995,12 +151999,14 @@
         "insp_budget": 0.1,
         "variant": "odasc_W30_recent10"
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 7,
       "priority": 3,
       "started": "2026-11-29T11:52:33+00:00",
-      "worker": 0
+      "worker": 0,
+      "finished": "2026-11-29T11:53:03+00:00",
+      "seconds": 30.1
     },
     {
       "id": "E28_fj_aiohttp_odasc_W30_old10_s100",
@@ -152041,10 +152047,14 @@
         "insp_budget": 0.2,
         "variant": "odasc_W30_recent20"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:21+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T11:53:52+00:00",
+      "seconds": 30.9
     },
     {
       "id": "E28_fj_aiohttp_odasc_W30_old20_s100",
@@ -152061,12 +152071,14 @@
         "insp_budget": 0.2,
         "variant": "odasc_W30_old20"
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 7,
       "priority": 3,
       "started": "2026-11-29T11:52:13+00:00",
-      "worker": 1
+      "worker": 1,
+      "finished": "2026-11-29T11:52:50+00:00",
+      "seconds": 36.5
     },
     {
       "id": "E28_fj_aiohttp_odasc_W30_none_s100",
@@ -152105,10 +152117,14 @@
         "insp_budget": 0.01,
         "variant": "odasc_W30_recent1"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:03+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:53:33+00:00",
+      "seconds": 30.6
     },
     {
       "id": "E28_fj_aiohttp_odasc_W30_old1_s101",
@@ -152149,10 +152165,14 @@
         "insp_budget": 0.1,
         "variant": "odasc_W30_recent10"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:52:50+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T11:53:21+00:00",
+      "seconds": 30.7
     },
     {
       "id": "E28_fj_aiohttp_odasc_W30_old10_s101",
@@ -152193,10 +152213,12 @@
         "insp_budget": 0.2,
         "variant": "odasc_W30_recent20"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:32+00:00",
+      "worker": 2
     },
     {
       "id": "E28_fj_aiohttp_odasc_W30_old20_s101",
@@ -152213,12 +152235,14 @@
         "insp_budget": 0.2,
         "variant": "odasc_W30_old20"
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 7,
       "priority": 3,
       "started": "2026-11-29T11:52:25+00:00",
-      "worker": 2
+      "worker": 2,
+      "finished": "2026-11-29T11:53:01+00:00",
+      "seconds": 36.5
     },
     {
       "id": "E28_fj_aiohttp_odasc_W30_none_s101",
@@ -152829,10 +152853,14 @@
         "insp_budget": 0.01,
         "variant": "odasc_W30_old1"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:45+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:53:47+00:00",
+      "seconds": 2.6
     },
     {
       "id": "E28_fj_black_odasc_W30_recent10_s100",
@@ -152849,10 +152877,12 @@
         "insp_budget": 0.1,
         "variant": "odasc_W30_recent10"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:53+00:00",
+      "worker": 0
     },
     {
       "id": "E28_fj_black_odasc_W30_old10_s100",
@@ -152869,10 +152899,14 @@
         "insp_budget": 0.1,
         "variant": "odasc_W30_old10"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:39+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:53:42+00:00",
+      "seconds": 2.9
     },
     {
       "id": "E28_fj_black_odasc_W30_recent20_s100",
@@ -152909,10 +152943,14 @@
         "insp_budget": 0.2,
         "variant": "odasc_W30_old20"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:50+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:53:53+00:00",
+      "seconds": 2.6
     },
     {
       "id": "E28_fj_black_odasc_W30_none_s100",
@@ -152927,10 +152965,14 @@
         "seed": 100,
         "variant": "odasc_W30_none"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:33+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:53:36+00:00",
+      "seconds": 2.5
     },
     {
       "id": "E28_fj_black_odasc_W30_recent1_s101",
@@ -152967,10 +153009,14 @@
         "insp_budget": 0.01,
         "variant": "odasc_W30_old1"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:47+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:53:50+00:00",
+      "seconds": 2.7
     },
     {
       "id": "E28_fj_black_odasc_W30_recent10_s101",
@@ -153007,10 +153053,14 @@
         "insp_budget": 0.1,
         "variant": "odasc_W30_old10"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:42+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:53:45+00:00",
+      "seconds": 2.8
     },
     {
       "id": "E28_fj_black_odasc_W30_recent20_s101",
@@ -153047,10 +153097,14 @@
         "insp_budget": 0.2,
         "variant": "odasc_W30_old20"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:52+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T11:53:55+00:00",
+      "seconds": 2.8
     },
     {
       "id": "E28_fj_black_odasc_W30_none_s101",
@@ -153065,10 +153119,14 @@
         "seed": 101,
         "variant": "odasc_W30_none"
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T11:53:36+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:53:39+00:00",
+      "seconds": 2.6
     },
     {
       "id": "E28_fj_junit5_odasc_W30_recent1_s100",
