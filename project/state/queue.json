@@ -112735,12 +112735,18 @@
         "project": "brackets",
         "seed": 100
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 5,
       "priority": 3,
-      "started": "2026-11-29T02:17:43+00:00",
-      "worker": 2
+      "started": "2026-11-29T09:29:27+00:00",
+      "worker": 2,
+      "resets": 1,
+      "log": [
+        "2026-11-29T09:29:27+00:00 reset running->pending on restart (attempt refunded)"
+      ],
+      "finished": "2026-11-29T09:30:06+00:00",
+      "seconds": 38.9
     },
     {
       "id": "E22_brackets_band_30_90_s100",
@@ -112777,10 +112783,14 @@
         "project": "brackets",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:30:06+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:30:41+00:00",
+      "seconds": 34.8
     },
     {
       "id": "E22_brackets_band_180_365_s100",
@@ -112817,16 +112827,18 @@
         "project": "brackets",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
       "priority": 3,
-      "started": "2026-11-29T02:17:16+00:00",
-      "worker": 3,
+      "started": "2026-11-29T09:29:27+00:00",
+      "worker": 0,
       "resets": 1,
       "log": [
         "2026-11-29T09:29:27+00:00 reset running->pending on restart (attempt refunded)"
-      ]
+      ],
+      "finished": "2026-11-29T09:30:07+00:00",
+      "seconds": 39.8
     },
     {
       "id": "E22_brackets_band_0_7_s101",
@@ -112863,16 +112875,18 @@
         "project": "brackets",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
       "priority": 3,
-      "started": "2026-11-29T02:17:44+00:00",
-      "worker": 0,
+      "started": "2026-11-29T09:29:27+00:00",
+      "worker": 3,
       "resets": 1,
       "log": [
         "2026-11-29T09:29:27+00:00 reset running->pending on restart (attempt refunded)"
-      ]
+      ],
+      "finished": "2026-11-29T09:30:06+00:00",
+      "seconds": 38.7
     },
     {
       "id": "E22_brackets_band_30_90_s101",
@@ -112909,10 +112923,14 @@
         "project": "brackets",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:30:06+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:30:44+00:00",
+      "seconds": 37.3
     },
     {
       "id": "E22_brackets_band_180_365_s101",
@@ -112949,12 +112967,18 @@
         "project": "brackets",
         "seed": 101
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 5,
       "priority": 3,
-      "started": "2026-11-29T02:17:19+00:00",
-      "worker": 1
+      "started": "2026-11-29T09:29:27+00:00",
+      "worker": 1,
+      "resets": 1,
+      "log": [
+        "2026-11-29T09:29:27+00:00 reset running->pending on restart (attempt refunded)"
+      ],
+      "finished": "2026-11-29T09:30:07+00:00",
+      "seconds": 39.4
     },
     {
       "id": "E22_broadleaf_band_0_7_s100",
@@ -112969,10 +112993,14 @@
         "project": "broadleaf",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:30:07+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:30:38+00:00",
+      "seconds": 31.4
     },
     {
       "id": "E22_broadleaf_band_7_30_s100",
@@ -112987,10 +113015,14 @@
         "project": "broadleaf",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:31:13+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:31:44+00:00",
+      "seconds": 31.1
     },
     {
       "id": "E22_broadleaf_band_30_90_s100",
@@ -113005,10 +113037,14 @@
         "project": "broadleaf",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:30:41+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:31:13+00:00",
+      "seconds": 32.0
     },
     {
       "id": "E22_broadleaf_band_90_180_s100",
@@ -113023,10 +113059,14 @@
         "project": "broadleaf",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:31:40+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:32:11+00:00",
+      "seconds": 30.6
     },
     {
       "id": "E22_broadleaf_band_180_365_s100",
@@ -113041,10 +113081,14 @@
         "project": "broadleaf",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:30:37+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:31:09+00:00",
+      "seconds": 31.5
     },
     {
       "id": "E22_broadleaf_band_365_inf_s100",
@@ -113059,10 +113103,14 @@
         "project": "broadleaf",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:31:09+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:31:40+00:00",
+      "seconds": 31.3
     },
     {
       "id": "E22_broadleaf_band_0_7_s101",
@@ -113077,10 +113125,14 @@
         "project": "broadleaf",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:30:07+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:30:37+00:00",
+      "seconds": 30.0
     },
     {
       "id": "E22_broadleaf_band_7_30_s101",
@@ -113095,10 +113147,14 @@
         "project": "broadleaf",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:31:16+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:31:48+00:00",
+      "seconds": 31.3
     },
     {
       "id": "E22_broadleaf_band_30_90_s101",
@@ -113113,10 +113169,14 @@
         "project": "broadleaf",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:30:44+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:31:16+00:00",
+      "seconds": 32.5
     },
     {
       "id": "E22_broadleaf_band_90_180_s101",
@@ -113131,10 +113191,14 @@
         "project": "broadleaf",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:31:41+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:32:12+00:00",
+      "seconds": 30.8
     },
     {
       "id": "E22_broadleaf_band_180_365_s101",
@@ -113149,10 +113213,14 @@
         "project": "broadleaf",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:30:38+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:31:09+00:00",
+      "seconds": 31.2
     },
     {
       "id": "E22_broadleaf_band_365_inf_s101",
@@ -113167,10 +113235,14 @@
         "project": "broadleaf",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:31:10+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:31:41+00:00",
+      "seconds": 31.2
     },
     {
       "id": "E22_camel_band_0_7_s100",
@@ -113185,10 +113257,14 @@
         "project": "camel",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:31:44+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:33:22+00:00",
+      "seconds": 97.7
     },
     {
       "id": "E22_camel_band_7_30_s100",
@@ -113203,10 +113279,14 @@
         "project": "camel",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:34:54+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:36:27+00:00",
+      "seconds": 92.5
     },
     {
       "id": "E22_camel_band_30_90_s100",
@@ -113221,10 +113301,14 @@
         "project": "camel",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:33:21+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:34:54+00:00",
+      "seconds": 92.9
     },
     {
       "id": "E22_camel_band_90_180_s100",
@@ -113239,10 +113323,14 @@
         "project": "camel",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:35:19+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:36:51+00:00",
+      "seconds": 92.2
     },
     {
       "id": "E22_camel_band_180_365_s100",
@@ -113257,10 +113345,14 @@
         "project": "camel",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:32:11+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:33:45+00:00",
+      "seconds": 94.5
     },
     {
       "id": "E22_camel_band_365_inf_s100",
@@ -113275,10 +113367,14 @@
         "project": "camel",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:33:46+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:35:19+00:00",
+      "seconds": 93.1
     },
     {
       "id": "E22_camel_band_0_7_s101",
@@ -113293,10 +113389,14 @@
         "project": "camel",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:31:48+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:33:21+00:00",
+      "seconds": 93.2
     },
     {
       "id": "E22_camel_band_7_30_s101",
@@ -113311,10 +113411,14 @@
         "project": "camel",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:34:57+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:36:29+00:00",
+      "seconds": 92.5
     },
     {
       "id": "E22_camel_band_30_90_s101",
@@ -113329,10 +113433,14 @@
         "project": "camel",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:33:22+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:34:57+00:00",
+      "seconds": 94.3
     },
     {
       "id": "E22_camel_band_90_180_s101",
@@ -113347,10 +113455,14 @@
         "project": "camel",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:35:19+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:36:52+00:00",
+      "seconds": 93.2
     },
     {
       "id": "E22_camel_band_180_365_s101",
@@ -113365,10 +113477,14 @@
         "project": "camel",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:32:12+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:33:47+00:00",
+      "seconds": 95.0
     },
     {
       "id": "E22_camel_band_365_inf_s101",
@@ -113383,10 +113499,14 @@
         "project": "camel",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:33:47+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:35:19+00:00",
+      "seconds": 92.1
     },
     {
       "id": "E22_jgroups_band_0_7_s100",
@@ -113401,10 +113521,14 @@
         "project": "jgroups",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:51+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:40:31+00:00",
+      "seconds": 39.2
     },
     {
       "id": "E22_jgroups_band_7_30_s100",
@@ -113419,10 +113543,14 @@
         "project": "jgroups",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:41:10+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:41:49+00:00",
+      "seconds": 39.4
     },
     {
       "id": "E22_jgroups_band_30_90_s100",
@@ -113437,10 +113565,14 @@
         "project": "jgroups",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:40:31+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:41:10+00:00",
+      "seconds": 39.5
     },
     {
       "id": "E22_jgroups_band_90_180_s100",
@@ -113455,10 +113587,14 @@
         "project": "jgroups",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:41:14+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:41:53+00:00",
+      "seconds": 39.2
     },
     {
       "id": "E22_jgroups_band_180_365_s100",
@@ -113473,10 +113609,14 @@
         "project": "jgroups",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:54+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:40:34+00:00",
+      "seconds": 39.5
     },
     {
       "id": "E22_jgroups_band_365_inf_s100",
@@ -113491,10 +113631,14 @@
         "project": "jgroups",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:40:34+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:41:14+00:00",
+      "seconds": 40.2
     },
     {
       "id": "E22_jgroups_band_0_7_s101",
@@ -113509,10 +113653,14 @@
         "project": "jgroups",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:54+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:40:33+00:00",
+      "seconds": 39.2
     },
     {
       "id": "E22_jgroups_band_7_30_s101",
@@ -113527,10 +113675,14 @@
         "project": "jgroups",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:41:12+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:41:51+00:00",
+      "seconds": 38.6
     },
     {
       "id": "E22_jgroups_band_30_90_s101",
@@ -113545,10 +113697,14 @@
         "project": "jgroups",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:40:33+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:41:12+00:00",
+      "seconds": 39.0
     },
     {
       "id": "E22_jgroups_band_90_180_s101",
@@ -113563,10 +113719,14 @@
         "project": "jgroups",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:41:14+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:41:54+00:00",
+      "seconds": 39.5
     },
     {
       "id": "E22_jgroups_band_180_365_s101",
@@ -113581,10 +113741,14 @@
         "project": "jgroups",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:55+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:40:34+00:00",
+      "seconds": 38.9
     },
     {
       "id": "E22_jgroups_band_365_inf_s101",
@@ -113599,10 +113763,14 @@
         "project": "jgroups",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:40:34+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:41:14+00:00",
+      "seconds": 39.4
     },
     {
       "id": "E22_matplotlib_band_0_7_s100",
@@ -113617,10 +113785,14 @@
         "project": "matplotlib",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:41:50+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:42:28+00:00",
+      "seconds": 38.6
     },
     {
       "id": "E22_matplotlib_band_7_30_s100",
@@ -113635,10 +113807,14 @@
         "project": "matplotlib",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:43:09+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:43:49+00:00",
+      "seconds": 40.7
     },
     {
       "id": "E22_matplotlib_band_30_90_s100",
@@ -113653,10 +113829,14 @@
         "project": "matplotlib",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:42:28+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:43:08+00:00",
+      "seconds": 40.2
     },
     {
       "id": "E22_matplotlib_band_90_180_s100",
@@ -113671,10 +113851,14 @@
         "project": "matplotlib",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:43:13+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:43:51+00:00",
+      "seconds": 38.6
     },
     {
       "id": "E22_matplotlib_band_180_365_s100",
@@ -113689,10 +113873,14 @@
         "project": "matplotlib",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:41:53+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:42:33+00:00",
+      "seconds": 39.9
     },
     {
       "id": "E22_matplotlib_band_365_inf_s100",
@@ -113707,10 +113895,14 @@
         "project": "matplotlib",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:42:33+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:43:13+00:00",
+      "seconds": 40.1
     },
     {
       "id": "E22_matplotlib_band_0_7_s101",
@@ -113725,10 +113917,14 @@
         "project": "matplotlib",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:41:51+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:42:30+00:00",
+      "seconds": 39.0
     },
     {
       "id": "E22_matplotlib_band_7_30_s101",
@@ -113743,10 +113939,14 @@
         "project": "matplotlib",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:43:09+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:43:48+00:00",
+      "seconds": 38.9
     },
     {
       "id": "E22_matplotlib_band_30_90_s101",
@@ -113761,10 +113961,14 @@
         "project": "matplotlib",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:42:30+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:43:09+00:00",
+      "seconds": 39.8
     },
     {
       "id": "E22_matplotlib_band_90_180_s101",
@@ -113779,10 +113983,14 @@
         "project": "matplotlib",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:43:13+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:43:53+00:00",
+      "seconds": 39.7
     },
     {
       "id": "E22_matplotlib_band_180_365_s101",
@@ -113797,10 +114005,14 @@
         "project": "matplotlib",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:41:54+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:42:33+00:00",
+      "seconds": 39.7
     },
     {
       "id": "E22_matplotlib_band_365_inf_s101",
@@ -113815,10 +114027,14 @@
         "project": "matplotlib",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:42:33+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:43:13+00:00",
+      "seconds": 39.1
     },
     {
       "id": "E22_npm_band_0_7_s100",
@@ -113833,10 +114049,14 @@
         "project": "npm",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:43:48+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:43:59+00:00",
+      "seconds": 10.8
     },
     {
       "id": "E22_npm_band_7_30_s100",
@@ -113851,10 +114071,14 @@
         "project": "npm",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:10+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:44:20+00:00",
+      "seconds": 10.0
     },
     {
       "id": "E22_npm_band_30_90_s100",
@@ -113869,10 +114093,14 @@
         "project": "npm",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:43:59+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:44:10+00:00",
+      "seconds": 10.5
     },
     {
       "id": "E22_npm_band_90_180_s100",
@@ -113887,10 +114115,14 @@
         "project": "npm",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:13+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:44:23+00:00",
+      "seconds": 9.8
     },
     {
       "id": "E22_npm_band_180_365_s100",
@@ -113905,10 +114137,14 @@
         "project": "npm",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:43:51+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:44:02+00:00",
+      "seconds": 11.2
     },
     {
       "id": "E22_npm_band_365_inf_s100",
@@ -113923,10 +114159,14 @@
         "project": "npm",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:03+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:44:13+00:00",
+      "seconds": 10.3
     },
     {
       "id": "E22_npm_band_0_7_s101",
@@ -113941,10 +114181,14 @@
         "project": "npm",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:43:49+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:44:00+00:00",
+      "seconds": 10.5
     },
     {
       "id": "E22_npm_band_7_30_s101",
@@ -113959,10 +114203,14 @@
         "project": "npm",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:11+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:44:21+00:00",
+      "seconds": 10.2
     },
     {
       "id": "E22_npm_band_30_90_s101",
@@ -113977,10 +114225,14 @@
         "project": "npm",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:00+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:44:11+00:00",
+      "seconds": 10.6
     },
     {
       "id": "E22_npm_band_90_180_s101",
@@ -113995,10 +114247,14 @@
         "project": "npm",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:15+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:44:26+00:00",
+      "seconds": 10.6
     },
     {
       "id": "E22_npm_band_180_365_s101",
@@ -114013,10 +114269,14 @@
         "project": "npm",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:43:53+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:44:04+00:00",
+      "seconds": 11.2
     },
     {
       "id": "E22_npm_band_365_inf_s101",
@@ -114031,10 +114291,14 @@
         "project": "npm",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:04+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:44:15+00:00",
+      "seconds": 10.7
     },
     {
       "id": "E22_spring-integration_band_0_7_s100",
@@ -114049,10 +114313,14 @@
         "project": "spring-integration",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:20+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:44:33+00:00",
+      "seconds": 12.6
     },
     {
       "id": "E22_spring-integration_band_7_30_s100",
@@ -114067,10 +114335,14 @@
         "project": "spring-integration",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:45+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:44:58+00:00",
+      "seconds": 12.5
     },
     {
       "id": "E22_spring-integration_band_30_90_s100",
@@ -114085,10 +114357,14 @@
         "project": "spring-integration",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:33+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:44:45+00:00",
+      "seconds": 12.4
     },
     {
       "id": "E22_spring-integration_band_90_180_s100",
@@ -114103,10 +114379,14 @@
         "project": "spring-integration",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:47+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:44:59+00:00",
+      "seconds": 12.5
     },
     {
       "id": "E22_spring-integration_band_180_365_s100",
@@ -114121,10 +114401,14 @@
         "project": "spring-integration",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:23+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:44:34+00:00",
+      "seconds": 11.4
     },
     {
       "id": "E22_spring-integration_band_365_inf_s100",
@@ -114139,10 +114423,14 @@
         "project": "spring-integration",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:34+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:44:47+00:00",
+      "seconds": 12.2
     },
     {
       "id": "E22_spring-integration_band_0_7_s101",
@@ -114157,10 +114445,14 @@
         "project": "spring-integration",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:21+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:44:33+00:00",
+      "seconds": 11.7
     },
     {
       "id": "E22_spring-integration_band_7_30_s101",
@@ -114175,10 +114467,14 @@
         "project": "spring-integration",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:45+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:44:58+00:00",
+      "seconds": 12.9
     },
     {
       "id": "E22_spring-integration_band_30_90_s101",
@@ -114193,10 +114489,14 @@
         "project": "spring-integration",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:33+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:44:45+00:00",
+      "seconds": 12.4
     },
     {
       "id": "E22_spring-integration_band_90_180_s101",
@@ -114211,10 +114511,14 @@
         "project": "spring-integration",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:51+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:45:04+00:00",
+      "seconds": 12.5
     },
     {
       "id": "E22_spring-integration_band_180_365_s101",
@@ -114229,10 +114533,14 @@
         "project": "spring-integration",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:26+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:44:38+00:00",
+      "seconds": 12.7
     },
     {
       "id": "E22_spring-integration_band_365_inf_s101",
@@ -114247,10 +114555,14 @@
         "project": "spring-integration",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:38+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:44:51+00:00",
+      "seconds": 12.7
     },
     {
       "id": "E22_tomcat_band_0_7_s100",
@@ -114265,10 +114577,14 @@
         "project": "tomcat",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:58+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:45:38+00:00",
+      "seconds": 39.8
     },
     {
       "id": "E22_tomcat_band_7_30_s100",
@@ -114283,10 +114599,14 @@
         "project": "tomcat",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:46:21+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:47:04+00:00",
+      "seconds": 43.2
     },
     {
       "id": "E22_tomcat_band_30_90_s100",
@@ -114301,10 +114621,14 @@
         "project": "tomcat",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:45:38+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:46:21+00:00",
+      "seconds": 42.9
     },
     {
       "id": "E22_tomcat_band_90_180_s100",
@@ -114319,10 +114643,14 @@
         "project": "tomcat",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:46:26+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:47:07+00:00",
+      "seconds": 41.7
     },
     {
       "id": "E22_tomcat_band_180_365_s100",
@@ -114337,10 +114665,14 @@
         "project": "tomcat",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:59+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:45:40+00:00",
+      "seconds": 41.3
     },
     {
       "id": "E22_tomcat_band_365_inf_s100",
@@ -114355,10 +114687,14 @@
         "project": "tomcat",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:45:41+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:46:26+00:00",
+      "seconds": 45.0
     },
     {
       "id": "E22_tomcat_band_0_7_s101",
@@ -114373,10 +114709,14 @@
         "project": "tomcat",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:44:58+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:45:39+00:00",
+      "seconds": 40.6
     },
     {
       "id": "E22_tomcat_band_7_30_s101",
@@ -114391,10 +114731,14 @@
         "project": "tomcat",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:46:22+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:47:04+00:00",
+      "seconds": 41.6
     },
     {
       "id": "E22_tomcat_band_30_90_s101",
@@ -114409,10 +114753,14 @@
         "project": "tomcat",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:45:39+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:46:22+00:00",
+      "seconds": 43.3
     },
     {
       "id": "E22_tomcat_band_90_180_s101",
@@ -114427,10 +114775,14 @@
         "project": "tomcat",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:46:33+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:47:16+00:00",
+      "seconds": 43.0
     },
     {
       "id": "E22_tomcat_band_180_365_s101",
@@ -114445,10 +114797,14 @@
         "project": "tomcat",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:45:04+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:45:47+00:00",
+      "seconds": 42.9
     },
     {
       "id": "E22_tomcat_band_365_inf_s101",
@@ -114463,10 +114819,14 @@
         "project": "tomcat",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:45:47+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:46:33+00:00",
+      "seconds": 45.7
     },
     {
       "id": "E22_wagtail_band_0_7_s100",
@@ -114481,10 +114841,14 @@
         "project": "wagtail",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:04+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:47:15+00:00",
+      "seconds": 11.5
     },
     {
       "id": "E22_wagtail_band_7_30_s100",
@@ -114499,10 +114863,14 @@
         "project": "wagtail",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:27+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:47:38+00:00",
+      "seconds": 11.2
     },
     {
       "id": "E22_wagtail_band_30_90_s100",
@@ -114517,10 +114885,14 @@
         "project": "wagtail",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:15+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:47:27+00:00",
+      "seconds": 11.5
     },
     {
       "id": "E22_wagtail_band_90_180_s100",
@@ -114535,10 +114907,14 @@
         "project": "wagtail",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:29+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:47:40+00:00",
+      "seconds": 10.9
     },
     {
       "id": "E22_wagtail_band_180_365_s100",
@@ -114553,10 +114929,14 @@
         "project": "wagtail",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:07+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:47:18+00:00",
+      "seconds": 10.8
     },
     {
       "id": "E22_wagtail_band_365_inf_s100",
@@ -114571,10 +114951,14 @@
         "project": "wagtail",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:18+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:47:29+00:00",
+      "seconds": 10.4
     },
     {
       "id": "E22_wagtail_band_0_7_s101",
@@ -114589,10 +114973,14 @@
         "project": "wagtail",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:04+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:47:15+00:00",
+      "seconds": 11.1
     },
     {
       "id": "E22_wagtail_band_7_30_s101",
@@ -114607,10 +114995,14 @@
         "project": "wagtail",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:27+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:47:39+00:00",
+      "seconds": 11.7
     },
     {
       "id": "E22_wagtail_band_30_90_s101",
@@ -114625,10 +115017,14 @@
         "project": "wagtail",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:16+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:47:26+00:00",
+      "seconds": 10.8
     },
     {
       "id": "E22_wagtail_band_90_180_s101",
@@ -114643,10 +115039,14 @@
         "project": "wagtail",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:38+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:47:50+00:00",
+      "seconds": 11.6
     },
     {
       "id": "E22_wagtail_band_180_365_s101",
@@ -114661,10 +115061,14 @@
         "project": "wagtail",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:15+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:47:27+00:00",
+      "seconds": 11.4
     },
     {
       "id": "E22_wagtail_band_365_inf_s101",
@@ -114679,10 +115083,14 @@
         "project": "wagtail",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:27+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:47:38+00:00",
+      "seconds": 11.3
     },
     {
       "id": "E22_zulip_band_0_7_s100",
@@ -114697,10 +115105,14 @@
         "project": "zulip",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:38+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:48:15+00:00",
+      "seconds": 37.3
     },
     {
       "id": "E22_zulip_band_7_30_s100",
@@ -114715,10 +115127,14 @@
         "project": "zulip",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:48:54+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:49:32+00:00",
+      "seconds": 38.9
     },
     {
       "id": "E22_zulip_band_30_90_s100",
@@ -114733,10 +115149,14 @@
         "project": "zulip",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:48:15+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:48:54+00:00",
+      "seconds": 38.1
     },
     {
       "id": "E22_zulip_band_90_180_s100",
@@ -114751,10 +115171,14 @@
         "project": "zulip",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:48:57+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:49:37+00:00",
+      "seconds": 39.5
     },
     {
       "id": "E22_zulip_band_180_365_s100",
@@ -114769,10 +115193,14 @@
         "project": "zulip",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:40+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:48:19+00:00",
+      "seconds": 39.2
     },
     {
       "id": "E22_zulip_band_365_inf_s100",
@@ -114787,10 +115215,14 @@
         "project": "zulip",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:48:19+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:48:57+00:00",
+      "seconds": 38.3
     },
     {
       "id": "E22_zulip_band_0_7_s101",
@@ -114805,10 +115237,14 @@
         "project": "zulip",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:39+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:48:18+00:00",
+      "seconds": 39.0
     },
     {
       "id": "E22_zulip_band_7_30_s101",
@@ -114823,10 +115259,14 @@
         "project": "zulip",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:48:57+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:49:35+00:00",
+      "seconds": 37.6
     },
     {
       "id": "E22_zulip_band_30_90_s101",
@@ -114841,10 +115281,14 @@
         "project": "zulip",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:48:18+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:48:57+00:00",
+      "seconds": 39.2
     },
     {
       "id": "E22_zulip_band_90_180_s101",
@@ -114859,10 +115303,14 @@
         "project": "zulip",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:49:08+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:49:47+00:00",
+      "seconds": 38.6
     },
     {
       "id": "E22_zulip_band_180_365_s101",
@@ -114877,10 +115325,14 @@
         "project": "zulip",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:47:50+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:48:29+00:00",
+      "seconds": 39.0
     },
     {
       "id": "E22_zulip_band_365_inf_s101",
@@ -114895,10 +115347,14 @@
         "project": "zulip",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:48:29+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:49:08+00:00",
+      "seconds": 39.2
     },
     {
       "id": "E22_aj_activemq_band_0_7_s100",
@@ -117025,10 +117481,14 @@
         "project": "fj_flask",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:01+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:38:05+00:00",
+      "seconds": 3.7
     },
     {
       "id": "E22_fj_flask_band_7_30_s100",
@@ -117043,10 +117503,14 @@
         "project": "fj_flask",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:10+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:38:13+00:00",
+      "seconds": 3.8
     },
     {
       "id": "E22_fj_flask_band_30_90_s100",
@@ -117061,10 +117525,14 @@
         "project": "fj_flask",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:06+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:38:10+00:00",
+      "seconds": 4.0
     },
     {
       "id": "E22_fj_flask_band_90_180_s100",
@@ -117079,10 +117547,14 @@
         "project": "fj_flask",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:13+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:38:17+00:00",
+      "seconds": 3.8
     },
     {
       "id": "E22_fj_flask_band_180_365_s100",
@@ -117097,10 +117569,14 @@
         "project": "fj_flask",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:05+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:38:09+00:00",
+      "seconds": 3.8
     },
     {
       "id": "E22_fj_flask_band_365_inf_s100",
@@ -117115,10 +117591,14 @@
         "project": "fj_flask",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:09+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:38:13+00:00",
+      "seconds": 3.9
     },
     {
       "id": "E22_fj_flask_band_0_7_s101",
@@ -117133,10 +117613,14 @@
         "project": "fj_flask",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:02+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:38:05+00:00",
+      "seconds": 3.7
     },
     {
       "id": "E22_fj_flask_band_7_30_s101",
@@ -117151,10 +117635,14 @@
         "project": "fj_flask",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:10+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:38:13+00:00",
+      "seconds": 3.6
     },
     {
       "id": "E22_fj_flask_band_30_90_s101",
@@ -117169,10 +117657,14 @@
         "project": "fj_flask",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:06+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:38:10+00:00",
+      "seconds": 3.6
     },
     {
       "id": "E22_fj_flask_band_90_180_s101",
@@ -117187,10 +117679,14 @@
         "project": "fj_flask",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:13+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:38:17+00:00",
+      "seconds": 3.9
     },
     {
       "id": "E22_fj_flask_band_180_365_s101",
@@ -117205,10 +117701,14 @@
         "project": "fj_flask",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:05+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:38:09+00:00",
+      "seconds": 3.9
     },
     {
       "id": "E22_fj_flask_band_365_inf_s101",
@@ -117223,10 +117723,14 @@
         "project": "fj_flask",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:09+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:38:13+00:00",
+      "seconds": 3.7
     },
     {
       "id": "E22_fj_requests_band_0_7_s100",
@@ -117241,10 +117745,14 @@
         "project": "fj_requests",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:24+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:29+00:00",
+      "seconds": 5.0
     },
     {
       "id": "E22_fj_requests_band_7_30_s100",
@@ -117259,10 +117767,14 @@
         "project": "fj_requests",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:34+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:39+00:00",
+      "seconds": 5.0
     },
     {
       "id": "E22_fj_requests_band_30_90_s100",
@@ -117277,10 +117789,14 @@
         "project": "fj_requests",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:29+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:34+00:00",
+      "seconds": 4.9
     },
     {
       "id": "E22_fj_requests_band_90_180_s100",
@@ -117295,10 +117811,14 @@
         "project": "fj_requests",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:37+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:42+00:00",
+      "seconds": 4.9
     },
     {
       "id": "E22_fj_requests_band_180_365_s100",
@@ -117313,10 +117833,14 @@
         "project": "fj_requests",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:27+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:32+00:00",
+      "seconds": 4.9
     },
     {
       "id": "E22_fj_requests_band_365_inf_s100",
@@ -117331,10 +117855,14 @@
         "project": "fj_requests",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:32+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:37+00:00",
+      "seconds": 5.1
     },
     {
       "id": "E22_fj_requests_band_0_7_s101",
@@ -117349,10 +117877,14 @@
         "project": "fj_requests",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:25+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:31+00:00",
+      "seconds": 5.4
     },
     {
       "id": "E22_fj_requests_band_7_30_s101",
@@ -117367,10 +117899,14 @@
         "project": "fj_requests",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:36+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:41+00:00",
+      "seconds": 5.0
     },
     {
       "id": "E22_fj_requests_band_30_90_s101",
@@ -117385,10 +117921,14 @@
         "project": "fj_requests",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:31+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:36+00:00",
+      "seconds": 5.0
     },
     {
       "id": "E22_fj_requests_band_90_180_s101",
@@ -117403,10 +117943,14 @@
         "project": "fj_requests",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:38+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:43+00:00",
+      "seconds": 5.1
     },
     {
       "id": "E22_fj_requests_band_180_365_s101",
@@ -117421,10 +117965,14 @@
         "project": "fj_requests",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:28+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:33+00:00",
+      "seconds": 5.2
     },
     {
       "id": "E22_fj_requests_band_365_inf_s101",
@@ -117439,10 +117987,14 @@
         "project": "fj_requests",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:33+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:38+00:00",
+      "seconds": 5.1
     },
     {
       "id": "E22_fj_tornado_band_0_7_s100",
@@ -117457,10 +118009,14 @@
         "project": "fj_tornado",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:39+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:43+00:00",
+      "seconds": 3.9
     },
     {
       "id": "E22_fj_tornado_band_7_30_s100",
@@ -117475,10 +118031,14 @@
         "project": "fj_tornado",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:47+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:51+00:00",
+      "seconds": 3.8
     },
     {
       "id": "E22_fj_tornado_band_30_90_s100",
@@ -117493,10 +118053,14 @@
         "project": "fj_tornado",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:43+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:47+00:00",
+      "seconds": 3.9
     },
     {
       "id": "E22_fj_tornado_band_90_180_s100",
@@ -117511,10 +118075,14 @@
         "project": "fj_tornado",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:50+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:54+00:00",
+      "seconds": 4.0
     },
     {
       "id": "E22_fj_tornado_band_180_365_s100",
@@ -117529,10 +118097,14 @@
         "project": "fj_tornado",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:42+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:46+00:00",
+      "seconds": 4.0
     },
     {
       "id": "E22_fj_tornado_band_365_inf_s100",
@@ -117547,10 +118119,14 @@
         "project": "fj_tornado",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:46+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:50+00:00",
+      "seconds": 4.0
     },
     {
       "id": "E22_fj_tornado_band_0_7_s101",
@@ -117565,10 +118141,14 @@
         "project": "fj_tornado",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:41+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:45+00:00",
+      "seconds": 3.8
     },
     {
       "id": "E22_fj_tornado_band_7_30_s101",
@@ -117583,10 +118163,14 @@
         "project": "fj_tornado",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:49+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:54+00:00",
+      "seconds": 4.4
     },
     {
       "id": "E22_fj_tornado_band_30_90_s101",
@@ -117601,10 +118185,14 @@
         "project": "fj_tornado",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:45+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:49+00:00",
+      "seconds": 4.1
     },
     {
       "id": "E22_fj_tornado_band_90_180_s101",
@@ -117619,10 +118207,14 @@
         "project": "fj_tornado",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:51+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:55+00:00",
+      "seconds": 3.9
     },
     {
       "id": "E22_fj_tornado_band_180_365_s101",
@@ -117637,10 +118229,14 @@
         "project": "fj_tornado",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:43+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:47+00:00",
+      "seconds": 4.1
     },
     {
       "id": "E22_fj_tornado_band_365_inf_s101",
@@ -117655,10 +118251,14 @@
         "project": "fj_tornado",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:47+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:51+00:00",
+      "seconds": 3.8
     },
     {
       "id": "E22_fj_celery_band_0_7_s100",
@@ -117673,10 +118273,14 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:36:27+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:36:47+00:00",
+      "seconds": 20.4
     },
     {
       "id": "E22_fj_celery_band_7_30_s100",
@@ -117691,10 +118295,14 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:12+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:37:33+00:00",
+      "seconds": 20.6
     },
     {
       "id": "E22_fj_celery_band_30_90_s100",
@@ -117709,10 +118317,14 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:36:51+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:37:12+00:00",
+      "seconds": 21.0
     },
     {
       "id": "E22_fj_celery_band_90_180_s100",
@@ -117727,10 +118339,14 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:31+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:37:52+00:00",
+      "seconds": 21.7
     },
     {
       "id": "E22_fj_celery_band_180_365_s100",
@@ -117745,10 +118361,14 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:36:47+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:37:08+00:00",
+      "seconds": 21.2
     },
     {
       "id": "E22_fj_celery_band_365_inf_s100",
@@ -117763,10 +118383,14 @@
         "project": "fj_celery",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:08+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:37:31+00:00",
+      "seconds": 22.1
     },
     {
       "id": "E22_fj_celery_band_0_7_s101",
@@ -117781,10 +118405,14 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:36:29+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:36:49+00:00",
+      "seconds": 20.2
     },
     {
       "id": "E22_fj_celery_band_7_30_s101",
@@ -117799,10 +118427,14 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:14+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:37:36+00:00",
+      "seconds": 21.7
     },
     {
       "id": "E22_fj_celery_band_30_90_s101",
@@ -117817,10 +118449,14 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:36:52+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:37:14+00:00",
+      "seconds": 21.5
     },
     {
       "id": "E22_fj_celery_band_90_180_s101",
@@ -117835,10 +118471,14 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:33+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:37:55+00:00",
+      "seconds": 22.2
     },
     {
       "id": "E22_fj_celery_band_180_365_s101",
@@ -117853,10 +118493,14 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:36:49+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:37:12+00:00",
+      "seconds": 22.1
     },
     {
       "id": "E22_fj_celery_band_365_inf_s101",
@@ -117871,10 +118515,14 @@
         "project": "fj_celery",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:12+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:37:33+00:00",
+      "seconds": 21.8
     },
     {
       "id": "E22_fj_okhttp_band_0_7_s100",
@@ -117889,10 +118537,14 @@
         "project": "fj_okhttp",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:10+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:15+00:00",
+      "seconds": 4.8
     },
     {
       "id": "E22_fj_okhttp_band_7_30_s100",
@@ -117907,10 +118559,14 @@
         "project": "fj_okhttp",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:19+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:24+00:00",
+      "seconds": 4.7
     },
     {
       "id": "E22_fj_okhttp_band_30_90_s100",
@@ -117925,10 +118581,14 @@
         "project": "fj_okhttp",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:15+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:19+00:00",
+      "seconds": 4.4
     },
     {
       "id": "E22_fj_okhttp_band_90_180_s100",
@@ -117943,10 +118603,14 @@
         "project": "fj_okhttp",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:22+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:27+00:00",
+      "seconds": 4.5
     },
     {
       "id": "E22_fj_okhttp_band_180_365_s100",
@@ -117961,10 +118625,14 @@
         "project": "fj_okhttp",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:13+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:17+00:00",
+      "seconds": 4.6
     },
     {
       "id": "E22_fj_okhttp_band_365_inf_s100",
@@ -117979,10 +118647,14 @@
         "project": "fj_okhttp",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:18+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:22+00:00",
+      "seconds": 4.6
     },
     {
       "id": "E22_fj_okhttp_band_0_7_s101",
@@ -117997,10 +118669,14 @@
         "project": "fj_okhttp",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:10+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:15+00:00",
+      "seconds": 4.6
     },
     {
       "id": "E22_fj_okhttp_band_7_30_s101",
@@ -118015,10 +118691,14 @@
         "project": "fj_okhttp",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:20+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:25+00:00",
+      "seconds": 5.0
     },
     {
       "id": "E22_fj_okhttp_band_30_90_s101",
@@ -118033,10 +118713,14 @@
         "project": "fj_okhttp",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:15+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:20+00:00",
+      "seconds": 5.1
     },
     {
       "id": "E22_fj_okhttp_band_90_180_s101",
@@ -118051,10 +118735,14 @@
         "project": "fj_okhttp",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:23+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:28+00:00",
+      "seconds": 5.0
     },
     {
       "id": "E22_fj_okhttp_band_180_365_s101",
@@ -118069,10 +118757,14 @@
         "project": "fj_okhttp",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:13+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:18+00:00",
+      "seconds": 4.7
     },
     {
       "id": "E22_fj_okhttp_band_365_inf_s101",
@@ -118087,10 +118779,14 @@
         "project": "fj_okhttp",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:18+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:22+00:00",
+      "seconds": 4.5
     },
     {
       "id": "E22_fj_express_band_0_7_s100",
@@ -118105,10 +118801,14 @@
         "project": "fj_express",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:34+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:37:40+00:00",
+      "seconds": 6.4
     },
     {
       "id": "E22_fj_express_band_7_30_s100",
@@ -118123,10 +118823,14 @@
         "project": "fj_express",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:55+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:38:01+00:00",
+      "seconds": 6.6
     },
     {
       "id": "E22_fj_express_band_30_90_s100",
@@ -118141,10 +118845,14 @@
         "project": "fj_express",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:46+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:37:53+00:00",
+      "seconds": 6.8
     },
     {
       "id": "E22_fj_express_band_90_180_s100",
@@ -118159,10 +118867,14 @@
         "project": "fj_express",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:59+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:38:06+00:00",
+      "seconds": 6.3
     },
     {
       "id": "E22_fj_express_band_180_365_s100",
@@ -118177,10 +118889,14 @@
         "project": "fj_express",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:40+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:37:46+00:00",
+      "seconds": 6.2
     },
     {
       "id": "E22_fj_express_band_365_inf_s100",
@@ -118195,10 +118911,14 @@
         "project": "fj_express",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:52+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:37:59+00:00",
+      "seconds": 6.9
     },
     {
       "id": "E22_fj_express_band_0_7_s101",
@@ -118213,10 +118933,14 @@
         "project": "fj_express",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:36+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:37:42+00:00",
+      "seconds": 6.7
     },
     {
       "id": "E22_fj_express_band_7_30_s101",
@@ -118231,10 +118955,14 @@
         "project": "fj_express",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:55+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:38:02+00:00",
+      "seconds": 6.5
     },
     {
       "id": "E22_fj_express_band_30_90_s101",
@@ -118249,10 +118977,14 @@
         "project": "fj_express",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:48+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:37:55+00:00",
+      "seconds": 6.2
     },
     {
       "id": "E22_fj_express_band_90_180_s101",
@@ -118267,10 +118999,14 @@
         "project": "fj_express",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:00+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:38:06+00:00",
+      "seconds": 5.9
     },
     {
       "id": "E22_fj_express_band_180_365_s101",
@@ -118285,10 +119021,14 @@
         "project": "fj_express",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:42+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:37:48+00:00",
+      "seconds": 6.0
     },
     {
       "id": "E22_fj_express_band_365_inf_s101",
@@ -118303,10 +119043,14 @@
         "project": "fj_express",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:37:53+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:38:00+00:00",
+      "seconds": 6.6
     },
     {
       "id": "E22_fj_mocha_band_0_7_s100",
@@ -118321,10 +119065,14 @@
         "project": "fj_mocha",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:59+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:02+00:00",
+      "seconds": 3.6
     },
     {
       "id": "E22_fj_mocha_band_7_30_s100",
@@ -118339,10 +119087,14 @@
         "project": "fj_mocha",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:06+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:10+00:00",
+      "seconds": 3.4
     },
     {
       "id": "E22_fj_mocha_band_30_90_s100",
@@ -118357,10 +119109,14 @@
         "project": "fj_mocha",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:03+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:06+00:00",
+      "seconds": 3.3
     },
     {
       "id": "E22_fj_mocha_band_90_180_s100",
@@ -118375,10 +119131,14 @@
         "project": "fj_mocha",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:09+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:13+00:00",
+      "seconds": 3.7
     },
     {
       "id": "E22_fj_mocha_band_180_365_s100",
@@ -118393,10 +119153,14 @@
         "project": "fj_mocha",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:02+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:06+00:00",
+      "seconds": 3.4
     },
     {
       "id": "E22_fj_mocha_band_365_inf_s100",
@@ -118411,10 +119175,14 @@
         "project": "fj_mocha",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:06+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:39:09+00:00",
+      "seconds": 3.3
     },
     {
       "id": "E22_fj_mocha_band_0_7_s101",
@@ -118429,10 +119197,14 @@
         "project": "fj_mocha",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:00+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:03+00:00",
+      "seconds": 3.4
     },
     {
       "id": "E22_fj_mocha_band_7_30_s101",
@@ -118447,10 +119219,14 @@
         "project": "fj_mocha",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:07+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:10+00:00",
+      "seconds": 3.5
     },
     {
       "id": "E22_fj_mocha_band_30_90_s101",
@@ -118465,10 +119241,14 @@
         "project": "fj_mocha",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:03+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:07+00:00",
+      "seconds": 3.5
     },
     {
       "id": "E22_fj_mocha_band_90_180_s101",
@@ -118483,10 +119263,14 @@
         "project": "fj_mocha",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:10+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:13+00:00",
+      "seconds": 3.3
     },
     {
       "id": "E22_fj_mocha_band_180_365_s101",
@@ -118501,10 +119285,14 @@
         "project": "fj_mocha",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:03+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:06+00:00",
+      "seconds": 3.3
     },
     {
       "id": "E22_fj_mocha_band_365_inf_s101",
@@ -118519,10 +119307,14 @@
         "project": "fj_mocha",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:39:06+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:10+00:00",
+      "seconds": 3.4
     },
     {
       "id": "E22_fj_jekyll_band_0_7_s100",
@@ -118537,10 +119329,14 @@
         "project": "fj_jekyll",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:14+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:38:28+00:00",
+      "seconds": 14.7
     },
     {
       "id": "E22_fj_jekyll_band_7_30_s100",
@@ -118555,10 +119351,14 @@
         "project": "fj_jekyll",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:43+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:38:59+00:00",
+      "seconds": 15.2
     },
     {
       "id": "E22_fj_jekyll_band_30_90_s100",
@@ -118573,10 +119373,14 @@
         "project": "fj_jekyll",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:28+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T09:38:43+00:00",
+      "seconds": 14.9
     },
     {
       "id": "E22_fj_jekyll_band_90_180_s100",
@@ -118591,10 +119395,14 @@
         "project": "fj_jekyll",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:47+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:39:03+00:00",
+      "seconds": 16.0
     },
     {
       "id": "E22_fj_jekyll_band_180_365_s100",
@@ -118609,10 +119417,14 @@
         "project": "fj_jekyll",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:17+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:38:32+00:00",
+      "seconds": 15.5
     },
     {
       "id": "E22_fj_jekyll_band_365_inf_s100",
@@ -118627,10 +119439,14 @@
         "project": "fj_jekyll",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:32+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:38:47+00:00",
+      "seconds": 14.7
     },
     {
       "id": "E22_fj_jekyll_band_0_7_s101",
@@ -118645,10 +119461,14 @@
         "project": "fj_jekyll",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:14+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:38:29+00:00",
+      "seconds": 14.9
     },
     {
       "id": "E22_fj_jekyll_band_7_30_s101",
@@ -118663,10 +119483,14 @@
         "project": "fj_jekyll",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:44+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:39:00+00:00",
+      "seconds": 15.3
     },
     {
       "id": "E22_fj_jekyll_band_30_90_s101",
@@ -118681,10 +119505,14 @@
         "project": "fj_jekyll",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:29+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T09:38:44+00:00",
+      "seconds": 15.6
     },
     {
       "id": "E22_fj_jekyll_band_90_180_s101",
@@ -118699,10 +119527,14 @@
         "project": "fj_jekyll",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:47+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:39:03+00:00",
+      "seconds": 15.5
     },
     {
       "id": "E22_fj_jekyll_band_180_365_s101",
@@ -118717,10 +119549,14 @@
         "project": "fj_jekyll",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:17+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T09:38:32+00:00",
+      "seconds": 15.1
     },
     {
       "id": "E22_fj_jekyll_band_365_inf_s101",
@@ -118735,10 +119571,14 @@
         "project": "fj_jekyll",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 5,
-      "priority": 3
+      "priority": 3,
+      "started": "2026-11-29T09:38:32+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T09:38:47+00:00",
+      "seconds": 15.0
     },
     {
       "id": "E21_brackets_oracle_win2000_s100",

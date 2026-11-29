@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "matplotlib",
+    "method": "oracle_band",
+    "variant": "band_180_365",
+    "seed": 101,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 180,
+    "oracle_hi": 365,
+    "gmean": 0.6356897107793936,
+    "r0": 0.8667589125834283,
+    "r1": 0.4662212323682257,
+    "rdiff": 0.4005376802152026,
+    "auc": 0.7999579376505583,
+    "mcc": 0.32395815083560897,
+    "n_eval": 14980,
+    "seconds": 39.67,
+    "n_inspected": 0,
+    "job_id": "E22_matplotlib_band_180_365_s101",
+    "written": "2026-11-29T09:42:33+00:00",
+    "cycle": 5
+  }
+]

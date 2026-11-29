@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "tomcat",
+    "method": "oracle_band",
+    "variant": "band_30_90",
+    "seed": 100,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.45256969048901363,
+    "r0": 0.941056579161911,
+    "r1": 0.21764825759119624,
+    "rdiff": 0.7234083215707148,
+    "auc": 0.712502339703052,
+    "mcc": 0.23458242712007427,
+    "n_eval": 17173,
+    "seconds": 42.84,
+    "n_inspected": 0,
+    "job_id": "E22_tomcat_band_30_90_s100",
+    "written": "2026-11-29T09:46:20+00:00",
+    "cycle": 5
+  }
+]

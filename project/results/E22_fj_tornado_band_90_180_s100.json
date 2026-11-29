@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "fj_tornado",
+    "method": "oracle_band",
+    "variant": "band_90_180",
+    "seed": 100,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 90,
+    "oracle_hi": 180,
+    "gmean": 0.4084185332969499,
+    "r0": 0.9472727272727273,
+    "r1": 0.17609046849757673,
+    "rdiff": 0.7711822587751506,
+    "auc": 0.6846767513584961,
+    "mcc": 0.18094700495342966,
+    "n_eval": 3369,
+    "seconds": 3.98,
+    "n_inspected": 0,
+    "job_id": "E22_fj_tornado_band_90_180_s100",
+    "written": "2026-11-29T09:39:54+00:00",
+    "cycle": 5
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "fj_jekyll",
+    "method": "oracle_band",
+    "variant": "band_180_365",
+    "seed": 101,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 180,
+    "oracle_hi": 365,
+    "gmean": 0.5033224736450576,
+    "r0": 0.9312682641729982,
+    "r1": 0.2720306513409962,
+    "rdiff": 0.6592376128320021,
+    "auc": 0.7721119374074895,
+    "mcc": 0.20121347020770808,
+    "n_eval": 9338,
+    "seconds": 15.11,
+    "n_inspected": 0,
+    "job_id": "E22_fj_jekyll_band_180_365_s101",
+    "written": "2026-11-29T09:38:32+00:00",
+    "cycle": 5
+  }
+]

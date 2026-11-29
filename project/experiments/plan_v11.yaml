@@ -1,0 +1,19 @@
+# plan_v11 — cycle 5 — written 2026-11-29 after H21 and the exploratory label half-life (median 48.8 d, IQR 35.1-90.2,
+# median R2 0.88 over 26 projects), BEFORE any repository below was mined (except sinatra, scrapy, redis-py, whose
+# mining summaries — commit and defect counts only — were seen in cycle 3; no model was ever run on them) and before any
+# Criteo band run.
+version: 11
+cycle: 5
+freshjit2:
+  procedure: "identical to plan_v6 (scripts/mine_freshjit.py, unchanged)"
+  candidates_in_order: [sinatra/sinatra, scrapy/scrapy, redis/redis-py, pallets/click, aio-libs/aiohttp, pytest-dev/pytest,
+    fastify/fastify, axios/axios, psf/black, koajs/koa, square/retrofit, junit-team/junit5]
+  inclusion_rule: "first 8 that clone, are in no earlier benchmark, have >= 2500 non-merge commits, >= 5 years and >= 300 defect-inducing commits"
+experiments:
+  E23_age_curve_freshjit2: "oracle, nowait and the six band oracles of E22 on FreshJIT-2, seeds 100-101"
+  E24_age_curve_criteo: "oracle, nowait (from E18) and band oracles with bands [0,0.25), [0.25,1), [1,3), [3,7), [7,14), [14,inf) days on the 8 Criteo streams, seeds 100-102"
+hypotheses:
+  H22: "FreshJIT-2: value per corrected label decreases with age band; median per-project Spearman < 0; one-sided Wilcoxon p < 0.05."
+  H23: "FreshJIT-2: label half-life (scripts/label_halflife.py method: log-linear fit over the five finite bands) has median between 20 and 120 days, and median R2 >= 0.7."
+  H24: "Criteo: value per corrected label decreases with age band (median Spearman < 0, one-sided Wilcoxon p < 0.05) and the median half-life (fit over the five finite Criteo bands, midpoints 0.125, 0.625, 2, 5, 10.5 days) is below 7 days."
+holm: "over H22, H24 (H23 is an interval prediction, reported as pass/fail)"

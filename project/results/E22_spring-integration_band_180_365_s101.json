@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "spring-integration",
+    "method": "oracle_band",
+    "variant": "band_180_365",
+    "seed": 101,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 180,
+    "oracle_hi": 365,
+    "gmean": 0.3906209790598106,
+    "r0": 0.975354609929078,
+    "r1": 0.15644028103044497,
+    "rdiff": 0.818914328898633,
+    "auc": 0.728364725031973,
+    "mcc": 0.24608524922258593,
+    "n_eval": 7775,
+    "seconds": 12.67,
+    "n_inspected": 0,
+    "job_id": "E22_spring-integration_band_180_365_s101",
+    "written": "2026-11-29T09:44:38+00:00",
+    "cycle": 5
+  }
+]

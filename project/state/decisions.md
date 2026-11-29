@@ -100,3 +100,6 @@ Every decision with reason and UTC timestamp. Append-only.
 
 - **2026-11-29T01:33:27+00:00** — Cycle 5 (plan_v10) opened: tests of the structural/learning-curve explanation, timing x drift, a forgetting learner and a full age curve
   - Reason: Blind novelty 17/25; objections are specific and testable
+
+- **2026-11-29T09:50:38+00:00** — plan_v11: confirm the age curve and label half-life on FreshJIT-2 (newly mined, pre-registered list) and on Criteo
+  - Reason: The half-life is a post-hoc summary; it needs untouched data before it can be claimed

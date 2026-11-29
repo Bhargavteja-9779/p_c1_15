@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "broadleaf",
+    "method": "oracle_band",
+    "variant": "band_30_90",
+    "seed": 101,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.5888512783572496,
+    "r0": 0.9226695973623739,
+    "r1": 0.3758071459319845,
+    "rdiff": 0.5468624514303894,
+    "auc": 0.7880823100793445,
+    "mcc": 0.343080776319804,
+    "n_eval": 12332,
+    "seconds": 32.42,
+    "n_inspected": 0,
+    "job_id": "E22_broadleaf_band_30_90_s101",
+    "written": "2026-11-29T09:31:16+00:00",
+    "cycle": 5
+  }
+]

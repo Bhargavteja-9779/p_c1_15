@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "fj_requests",
+    "method": "oracle_band",
+    "variant": "band_30_90",
+    "seed": 100,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.480432404193887,
+    "r0": 0.921443736730361,
+    "r1": 0.2504930966469428,
+    "rdiff": 0.6709506400834182,
+    "auc": 0.7207476433958551,
+    "mcc": 0.18617228440049982,
+    "n_eval": 4275,
+    "seconds": 4.88,
+    "n_inspected": 0,
+    "job_id": "E22_fj_requests_band_30_90_s100",
+    "written": "2026-11-29T09:39:34+00:00",
+    "cycle": 5
+  }
+]

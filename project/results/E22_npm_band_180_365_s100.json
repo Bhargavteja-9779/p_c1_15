@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "npm",
+    "method": "oracle_band",
+    "variant": "band_180_365",
+    "seed": 100,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 180,
+    "oracle_hi": 365,
+    "gmean": 0.22902362190155487,
+    "r0": 0.9827002632568634,
+    "r1": 0.05337519623233909,
+    "rdiff": 0.9293250670245243,
+    "auc": 0.6738972760973514,
+    "mcc": 0.09256306838413261,
+    "n_eval": 6592,
+    "seconds": 11.12,
+    "n_inspected": 0,
+    "job_id": "E22_npm_band_180_365_s100",
+    "written": "2026-11-29T09:44:02+00:00",
+    "cycle": 5
+  }
+]

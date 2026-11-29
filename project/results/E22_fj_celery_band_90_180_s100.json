@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "fj_celery",
+    "method": "oracle_band",
+    "variant": "band_90_180",
+    "seed": 100,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 90,
+    "oracle_hi": 180,
+    "gmean": 0.5588388041947806,
+    "r0": 0.9350210970464135,
+    "r1": 0.33400402414486924,
+    "rdiff": 0.6010170729015443,
+    "auc": 0.7661946361714592,
+    "mcc": 0.3234117105754947,
+    "n_eval": 11468,
+    "seconds": 21.59,
+    "n_inspected": 0,
+    "job_id": "E22_fj_celery_band_90_180_s100",
+    "written": "2026-11-29T09:37:52+00:00",
+    "cycle": 5
+  }
+]

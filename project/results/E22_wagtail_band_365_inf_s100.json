@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "wagtail",
+    "method": "oracle_band",
+    "variant": "band_365_inf",
+    "seed": 100,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 365,
+    "oracle_hi": 1000000000.0,
+    "gmean": 0.4072857821779246,
+    "r0": 0.9500497842681712,
+    "r1": 0.1746031746031746,
+    "rdiff": 0.7754466096649966,
+    "auc": 0.7371623945518023,
+    "mcc": 0.16771230086030137,
+    "n_eval": 6908,
+    "seconds": 10.38,
+    "n_inspected": 0,
+    "job_id": "E22_wagtail_band_365_inf_s100",
+    "written": "2026-11-29T09:47:29+00:00",
+    "cycle": 5
+  }
+]

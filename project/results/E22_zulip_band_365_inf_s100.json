@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E22",
+    "project": "zulip",
+    "method": "oracle_band",
+    "variant": "band_365_inf",
+    "seed": 100,
+    "split": "age_curve",
+    "shuffle_xy": false,
+    "oracle_lo": 365,
+    "oracle_hi": 1000000000.0,
+    "gmean": 0.48248697082388536,
+    "r0": 0.8990573807998535,
+    "r1": 0.25893083354446417,
+    "rdiff": 0.6401265472553894,
+    "auc": 0.6631850930289871,
+    "mcc": 0.1993385053176993,
+    "n_eval": 14874,
+    "seconds": 38.29,
+    "n_inspected": 0,
+    "job_id": "E22_zulip_band_365_inf_s100",
+    "written": "2026-11-29T09:48:57+00:00",
+    "cycle": 5
+  }
+]
