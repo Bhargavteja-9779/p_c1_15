@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E16",
+    "project": "zulip",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_blk2000",
+    "seed": 101,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 2000,
+    "oracle_H": 30,
+    "gmean": 0.6426690309253943,
+    "r0": 0.844791381356706,
+    "r1": 0.4889058913542464,
+    "rdiff": 0.35588549000245956,
+    "auc": 0.7513390372855776,
+    "mcc": 0.3427141490457363,
+    "n_eval": 14874,
+    "seconds": 33.18,
+    "n_inspected": 0,
+    "job_id": "E16_zulip_oracle_young_H30_blk2000_s101",
+    "written": "2026-11-29T00:47:31+00:00",
+    "cycle": 4
+  }
+]

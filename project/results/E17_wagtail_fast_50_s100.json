@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E17",
+    "project": "wagtail",
+    "method": "nowait",
+    "variant": "fast_50",
+    "seed": 100,
+    "split": "fast_feedback",
+    "shuffle_xy": false,
+    "fast_frac": 0.5,
+    "gmean": 0.5075420852899953,
+    "r0": 0.9198473282442748,
+    "r1": 0.2800453514739229,
+    "rdiff": 0.639801976770352,
+    "auc": 0.7794322674307028,
+    "mcc": 0.2170003150005844,
+    "n_eval": 6908,
+    "seconds": 9.28,
+    "n_inspected": 0,
+    "job_id": "E17_wagtail_fast_50_s100",
+    "written": "2026-11-29T00:57:41+00:00",
+    "cycle": 4
+  }
+]

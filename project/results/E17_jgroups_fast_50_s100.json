@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E17",
+    "project": "jgroups",
+    "method": "nowait",
+    "variant": "fast_50",
+    "seed": 100,
+    "split": "fast_feedback",
+    "shuffle_xy": false,
+    "fast_frac": 0.5,
+    "gmean": 0.4566019887293238,
+    "r0": 0.9544135930377123,
+    "r1": 0.2184434270765206,
+    "rdiff": 0.7359701659611917,
+    "auc": 0.695720174792615,
+    "mcc": 0.2479112853638854,
+    "n_eval": 17536,
+    "seconds": 35.24,
+    "n_inspected": 0,
+    "job_id": "E17_jgroups_fast_50_s100",
+    "written": "2026-11-29T00:55:27+00:00",
+    "cycle": 4
+  }
+]

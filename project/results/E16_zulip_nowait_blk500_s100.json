@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "zulip",
+    "method": "nowait",
+    "variant": "nowait_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.5141494111232872,
+    "r0": 0.907293859247735,
+    "r1": 0.29136052698251835,
+    "rdiff": 0.6159333322652166,
+    "auc": 0.687481939301492,
+    "mcc": 0.24880784760848623,
+    "n_eval": 14874,
+    "seconds": 33.12,
+    "n_inspected": 0,
+    "job_id": "E16_zulip_nowait_blk500_s100",
+    "written": "2026-11-29T00:45:56+00:00",
+    "cycle": 4
+  }
+]

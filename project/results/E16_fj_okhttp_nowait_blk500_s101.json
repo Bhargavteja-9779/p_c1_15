@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "fj_okhttp",
+    "method": "nowait",
+    "variant": "nowait_blk500",
+    "seed": 101,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.5422166289778649,
+    "r0": 0.9185636421930106,
+    "r1": 0.3200636942675159,
+    "rdiff": 0.5984999479254947,
+    "auc": 0.7929821435500108,
+    "mcc": 0.27288024188096455,
+    "n_eval": 3747,
+    "seconds": 4.4,
+    "n_inspected": 0,
+    "job_id": "E16_fj_okhttp_nowait_blk500_s101",
+    "written": "2026-11-29T00:35:16+00:00",
+    "cycle": 4
+  }
+]

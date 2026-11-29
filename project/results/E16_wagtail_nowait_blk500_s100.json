@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "wagtail",
+    "method": "nowait",
+    "variant": "nowait_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.4215010084183979,
+    "r0": 0.9522308840603748,
+    "r1": 0.18657565415244595,
+    "rdiff": 0.7656552299079289,
+    "auc": 0.753599732502612,
+    "mcc": 0.18705788706314283,
+    "n_eval": 6908,
+    "seconds": 9.87,
+    "n_inspected": 0,
+    "job_id": "E16_wagtail_nowait_blk500_s100",
+    "written": "2026-11-29T00:44:54+00:00",
+    "cycle": 4
+  }
+]

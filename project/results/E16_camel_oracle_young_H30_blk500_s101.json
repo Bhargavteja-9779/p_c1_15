@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E16",
+    "project": "camel",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_blk500",
+    "seed": 101,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "oracle_H": 30,
+    "gmean": 0.6386546340182641,
+    "r0": 0.8931266571486844,
+    "r1": 0.4566874566874567,
+    "rdiff": 0.43643920046122775,
+    "auc": 0.8087503024722584,
+    "mcc": 0.3764939529376395,
+    "n_eval": 25384,
+    "seconds": 80.49,
+    "n_inspected": 0,
+    "job_id": "E16_camel_oracle_young_H30_blk500_s101",
+    "written": "2026-11-29T00:32:23+00:00",
+    "cycle": 4
+  }
+]

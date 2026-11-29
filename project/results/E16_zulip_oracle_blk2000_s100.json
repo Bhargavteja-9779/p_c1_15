@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "zulip",
+    "method": "oracle",
+    "variant": "oracle_blk2000",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 2000,
+    "gmean": 0.693243509479447,
+    "r0": 0.7717262176733986,
+    "r1": 0.6227423047570593,
+    "rdiff": 0.14898391291633928,
+    "auc": 0.7763538372203337,
+    "mcc": 0.36921057749530506,
+    "n_eval": 14874,
+    "seconds": 32.14,
+    "n_inspected": 0,
+    "job_id": "E16_zulip_oracle_blk2000_s100",
+    "written": "2026-11-29T00:46:23+00:00",
+    "cycle": 4
+  }
+]

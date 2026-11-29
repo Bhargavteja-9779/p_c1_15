@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E17",
+    "project": "aj_flink",
+    "method": "nowait",
+    "variant": "fast_50",
+    "seed": 100,
+    "split": "fast_feedback",
+    "shuffle_xy": false,
+    "fast_frac": 0.5,
+    "gmean": 0.7460829168947724,
+    "r0": 0.9064510806797558,
+    "r1": 0.6140868831716575,
+    "rdiff": 0.2923641975080983,
+    "auc": 0.8606361126383386,
+    "mcc": 0.54802106300077,
+    "n_eval": 8432,
+    "seconds": 15.55,
+    "n_inspected": 0,
+    "job_id": "E17_aj_flink_fast_50_s100",
+    "written": "2026-11-29T00:48:23+00:00",
+    "cycle": 4
+  }
+]

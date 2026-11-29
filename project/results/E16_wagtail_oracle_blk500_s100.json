@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "wagtail",
+    "method": "oracle",
+    "variant": "oracle_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.7057230341469383,
+    "r0": 0.853375352463095,
+    "r1": 0.5836177474402731,
+    "rdiff": 0.269757605022822,
+    "auc": 0.8219044055363053,
+    "mcc": 0.36255863277202155,
+    "n_eval": 6908,
+    "seconds": 9.6,
+    "n_inspected": 0,
+    "job_id": "E16_wagtail_oracle_blk500_s100",
+    "written": "2026-11-29T00:45:04+00:00",
+    "cycle": 4
+  }
+]

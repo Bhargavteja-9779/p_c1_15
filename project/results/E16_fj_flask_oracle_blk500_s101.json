@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "fj_flask",
+    "method": "oracle",
+    "variant": "oracle_blk500",
+    "seed": 101,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.6564509612729523,
+    "r0": 0.9257998638529612,
+    "r1": 0.46546546546546547,
+    "rdiff": 0.46033439838749574,
+    "auc": 0.8205823250071038,
+    "mcc": 0.3722337709924015,
+    "n_eval": 3271,
+    "seconds": 2.89,
+    "n_inspected": 0,
+    "job_id": "E16_fj_flask_oracle_blk500_s101",
+    "written": "2026-11-29T00:33:58+00:00",
+    "cycle": 4
+  }
+]

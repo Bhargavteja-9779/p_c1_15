@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "npm",
+    "method": "oracle",
+    "variant": "oracle_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.6991841002141425,
+    "r0": 0.822965607968427,
+    "r1": 0.5940204563335956,
+    "rdiff": 0.22894515163483142,
+    "auc": 0.8094380134470089,
+    "mcc": 0.3762475464933344,
+    "n_eval": 6592,
+    "seconds": 9.17,
+    "n_inspected": 0,
+    "job_id": "E16_npm_oracle_blk500_s100",
+    "written": "2026-11-29T00:41:14+00:00",
+    "cycle": 4
+  }
+]

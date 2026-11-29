@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E17",
+    "project": "aj_hbase",
+    "method": "nowait",
+    "variant": "fast_25",
+    "seed": 100,
+    "split": "fast_feedback",
+    "shuffle_xy": false,
+    "fast_frac": 0.25,
+    "gmean": 0.7020636156433987,
+    "r0": 0.8671759487432232,
+    "r1": 0.5683890577507599,
+    "rdiff": 0.29878689099246336,
+    "auc": 0.7996704254188813,
+    "mcc": 0.4595961187345102,
+    "n_eval": 7677,
+    "seconds": 10.81,
+    "n_inspected": 0,
+    "job_id": "E17_aj_hbase_fast_25_s100",
+    "written": "2026-11-29T00:48:44+00:00",
+    "cycle": 4
+  }
+]

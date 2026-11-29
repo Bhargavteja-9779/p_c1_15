@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "tomcat",
+    "method": "nowait",
+    "variant": "nowait_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.42898103150122174,
+    "r0": 0.9585678166544328,
+    "r1": 0.19197882736156352,
+    "rdiff": 0.7665889892928692,
+    "auc": 0.7185971342093398,
+    "mcc": 0.2446107852255358,
+    "n_eval": 17173,
+    "seconds": 35.48,
+    "n_inspected": 0,
+    "job_id": "E16_tomcat_nowait_blk500_s100",
+    "written": "2026-11-29T00:42:53+00:00",
+    "cycle": 4
+  }
+]

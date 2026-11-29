@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "fj_express",
+    "method": "oracle",
+    "variant": "oracle_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.6144183066915891,
+    "r0": 0.8825920072251072,
+    "r1": 0.4277286135693215,
+    "rdiff": 0.4548633936557857,
+    "auc": 0.8000367649262603,
+    "mcc": 0.2882392613567113,
+    "n_eval": 5107,
+    "seconds": 5.22,
+    "n_inspected": 0,
+    "job_id": "E16_fj_express_oracle_blk500_s100",
+    "written": "2026-11-29T00:33:41+00:00",
+    "cycle": 4
+  }
+]

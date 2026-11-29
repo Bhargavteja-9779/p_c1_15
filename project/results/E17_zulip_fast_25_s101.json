@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E17",
+    "project": "zulip",
+    "method": "nowait",
+    "variant": "fast_25",
+    "seed": 101,
+    "split": "fast_feedback",
+    "shuffle_xy": false,
+    "fast_frac": 0.25,
+    "gmean": 0.5394329210914451,
+    "r0": 0.8821268417680974,
+    "r1": 0.32987078794020774,
+    "rdiff": 0.5522560538278897,
+    "auc": 0.6926823423076548,
+    "mcc": 0.24682847161321142,
+    "n_eval": 14874,
+    "seconds": 33.74,
+    "n_inspected": 0,
+    "job_id": "E17_zulip_fast_25_s101",
+    "written": "2026-11-29T00:58:18+00:00",
+    "cycle": 4
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "fj_celery",
+    "method": "nowait",
+    "variant": "nowait_blk500",
+    "seed": 101,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.5609695545882039,
+    "r0": 0.9309290308973953,
+    "r1": 0.3380352644836272,
+    "rdiff": 0.5928937664137681,
+    "auc": 0.775806102448741,
+    "mcc": 0.3182102740213702,
+    "n_eval": 11468,
+    "seconds": 18.35,
+    "n_inspected": 0,
+    "job_id": "E16_fj_celery_nowait_blk500_s101",
+    "written": "2026-11-29T00:32:41+00:00",
+    "cycle": 4
+  }
+]

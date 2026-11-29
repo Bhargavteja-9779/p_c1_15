@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "tomcat",
+    "method": "oracle",
+    "variant": "oracle_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.7166212060908607,
+    "r0": 0.8098034418073566,
+    "r1": 0.6341612377850163,
+    "rdiff": 0.17564220402234032,
+    "auc": 0.8099501391690557,
+    "mcc": 0.4311088249758869,
+    "n_eval": 17173,
+    "seconds": 36.95,
+    "n_inspected": 0,
+    "job_id": "E16_tomcat_oracle_blk500_s100",
+    "written": "2026-11-29T00:43:30+00:00",
+    "cycle": 4
+  }
+]

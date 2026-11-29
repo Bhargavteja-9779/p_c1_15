@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "jgroups",
+    "method": "nowait",
+    "variant": "nowait_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.4502201237933632,
+    "r0": 0.9709844559585492,
+    "r1": 0.20875530872263967,
+    "rdiff": 0.7622291472359095,
+    "auc": 0.6975334575773322,
+    "mcc": 0.28641652340498147,
+    "n_eval": 17536,
+    "seconds": 36.1,
+    "n_inspected": 0,
+    "job_id": "E16_jgroups_nowait_blk500_s100",
+    "written": "2026-11-29T00:36:36+00:00",
+    "cycle": 4
+  }
+]

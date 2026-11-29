@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "fj_mocha",
+    "method": "oracle",
+    "variant": "oracle_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.7259861971917319,
+    "r0": 0.8379690949227373,
+    "r1": 0.628968253968254,
+    "rdiff": 0.20900084095448335,
+    "auc": 0.82619398016749,
+    "mcc": 0.41776004772259456,
+    "n_eval": 2769,
+    "seconds": 3.29,
+    "n_inspected": 0,
+    "job_id": "E16_fj_mocha_oracle_blk500_s100",
+    "written": "2026-11-29T00:35:05+00:00",
+    "cycle": 4
+  }
+]

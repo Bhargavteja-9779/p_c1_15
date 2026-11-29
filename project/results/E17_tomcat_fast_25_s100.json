@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E17",
+    "project": "tomcat",
+    "method": "nowait",
+    "variant": "fast_25",
+    "seed": 100,
+    "split": "fast_feedback",
+    "shuffle_xy": false,
+    "fast_frac": 0.25,
+    "gmean": 0.4681433484478064,
+    "r0": 0.9474971465840535,
+    "r1": 0.23130222131648664,
+    "rdiff": 0.7161949252675668,
+    "auc": 0.7356876796396008,
+    "mcc": 0.2650707293971054,
+    "n_eval": 17173,
+    "seconds": 35.02,
+    "n_inspected": 0,
+    "job_id": "E17_tomcat_fast_25_s100",
+    "written": "2026-11-29T00:57:12+00:00",
+    "cycle": 4
+  }
+]

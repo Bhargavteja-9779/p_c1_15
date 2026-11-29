@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "npm",
+    "method": "nowait",
+    "variant": "nowait_blk2000",
+    "seed": 101,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 2000,
+    "gmean": 0.5173910981432246,
+    "r0": 0.9365524985962942,
+    "r1": 0.28582866293034426,
+    "rdiff": 0.6507238356659499,
+    "auc": 0.7646043467751928,
+    "mcc": 0.28358838758483057,
+    "n_eval": 6592,
+    "seconds": 9.31,
+    "n_inspected": 0,
+    "job_id": "E16_npm_nowait_blk2000_s101",
+    "written": "2026-11-29T00:41:02+00:00",
+    "cycle": 4
+  }
+]
