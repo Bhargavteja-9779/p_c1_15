@@ -1822,6 +1822,42 @@
    "does": "Value of training data declines with age; 100MB of 7-year-old text ~ 50MB current for next-word prediction",
    "does_not": "No delayed labels / verification latency; no missing-label decomposition; no volume or drift control",
    "threat": "MEDIUM for the general 'value decays with age' framing"
+  },
+  {
+   "time": "2026-11-29T15:51:52+00:00",
+   "title": "Credit Card Fraud Detection: A Realistic Modeling and a Novel Learning Strategy (Dal Pozzolo, Boracchi, Caelen, Alippi, Bontempi; IEEE TNNLS 29(8), 2018)",
+   "link": "https://doi.org/10.1109/TNNLS.2017.2736643",
+   "opened": "full text (authors' preprint)",
+   "does": "Fraud detection with verification latency and drift; investigator feedbacks are the most recent supervised information; separate classifiers on feedbacks and delayed supervised samples, aggregated",
+   "does_not": "Does not measure label value by age with a volume control, no timing contrast or delay-preserving shuffle",
+   "threat": "MEDIUM-HIGH for the 'recent labels matter' framing"
+  },
+  {
+   "time": "2026-11-29T15:51:52+00:00",
+   "title": "Are Fix-Inducing Changes a Moving Target? (McIntosh & Kamei, IEEE TSE 44(5), 2018)",
+   "link": "https://doi.org/10.1109/TSE.2017.2693980",
+   "opened": "abstract (authors' lab page)",
+   "does": "Qt and OpenStack, 37,524 changes: JIT model AUC/Brier drop considerably one year after training; importance of change properties fluctuates; recommends retraining on recent data (within three months)",
+   "does_not": "No verification latency or missing-label decomposition",
+   "threat": "MEDIUM: JIT data lose relevance over time (supports drift reading)"
+  },
+  {
+   "time": "2026-11-29T15:51:52+00:00",
+   "title": "The importance of accounting for real-world labelling when predicting software vulnerabilities (Jimenez et al., ESEC/FSE 2019)",
+   "link": "https://doi.org/10.1145/3338906.3338941",
+   "opened": "Crossref metadata (title, authors)",
+   "does": "Realistic, time-available labelling in vulnerability prediction",
+   "does_not": "-",
+   "threat": "LOW"
+  },
+  {
+   "time": "2026-11-29T15:51:52+00:00",
+   "title": "A Survey on Semi-supervised Learning for Delayed Partially Labelled Data Streams (Gomes et al., ACM CSUR 55(4), 2022)",
+   "link": "https://doi.org/10.1145/3523055",
+   "opened": "Crossref metadata + arXiv abstract seen in cycle-2 search",
+   "does": "Survey of delayed partially labelled streams",
+   "does_not": "-",
+   "threat": "LOW"
   }
  ],
  "claims": [

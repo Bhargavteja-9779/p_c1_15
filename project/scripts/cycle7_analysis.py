@@ -22,11 +22,12 @@ def shares(d):
     a = max(np.mean(al), 1e-9); return np.mean(yc) / a, np.mean(oc) / a
 
 def perm_spearman(x, yv, groups, n=10000):
+    prng = np.random.default_rng(1)   # own stream: results do not depend on which sections ran
     rho = stats.spearmanr(x, yv)[0]; null = []
     for _ in range(n):
         xx = x.copy()
         for g in set(groups):
-            idx = np.where(groups == g)[0]; xx[idx] = rng.permutation(xx[idx])
+            idx = np.where(groups == g)[0]; xx[idx] = prng.permutation(xx[idx])
         null.append(stats.spearmanr(xx, yv)[0])
     return float(rho), float((np.sum(np.array(null) >= rho) + 1) / (n + 1))
 
@@ -78,9 +79,9 @@ def pooled(paths, mids):
                 if np.isfinite(v[k]): pts.append((p, mids[k], v[k] / v[0]))
     P_ = pd.DataFrame(pts, columns=["project", "x", "v"]); projs = P_.project.unique()
     fit = lambda Q: curve_fit(f, Q.x.values, Q.v.values, p0=[30.0], bounds=([1e-3], [1e5]))[0][0]
-    h = fit(P_); bs = []
+    h = fit(P_); bs = []; brng = np.random.default_rng(2)
     for _ in range(2000):
-        pick = rng.choice(projs, len(projs)); bs.append(fit(pd.concat([P_[P_.project == q] for q in pick])))
+        pick = brng.choice(projs, len(projs)); bs.append(fit(pd.concat([P_[P_.project == q] for q in pick])))
     return {"n_projects": int(len(projs)), "half_life_days": round(float(h), 2), "boot_ci95": [round(float(np.percentile(bs, 2.5)), 2), round(float(np.percentile(bs, 97.5)), 2)]}
 out["S2_pooled_half_life"] = {"software_34": pooled([T / "cycle5_E22_age_curve.csv", T / "cycle5b_E23_freshjit2_age_curve.csv"], [3.5, 18.5, 60, 135, 272.5, 730]),
                               "criteo_8": pooled([T / "cycle5b_E24_criteo_age_curve.csv"], [0.125, 0.625, 2, 5, 10.5, 28])}
