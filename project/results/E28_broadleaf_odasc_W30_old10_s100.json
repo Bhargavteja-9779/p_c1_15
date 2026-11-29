@@ -1,0 +1,28 @@
+[
+  {
+    "experiment": "E28",
+    "project": "broadleaf",
+    "method": "odasc",
+    "variant": "odasc_W30_old10",
+    "seed": 100,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top_old",
+    "insp_budget": 0.1,
+    "gmean": 0.7331834382954762,
+    "r0": 0.6808872015186332,
+    "r1": 0.7894963409384417,
+    "rdiff": 0.10860913941980843,
+    "auc": 0.8084598377172985,
+    "mcc": 0.3742777855017131,
+    "recall20_loc": 0.08006887645286268,
+    "n_eval": 12332,
+    "seconds": 45.95,
+    "n_inspected": 1383,
+    "job_id": "E28_broadleaf_odasc_W30_old10_s100",
+    "written": "2026-11-29T11:37:40+00:00",
+    "cycle": 7
+  }
+]

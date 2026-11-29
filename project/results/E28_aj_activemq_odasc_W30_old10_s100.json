@@ -1,0 +1,28 @@
+[
+  {
+    "experiment": "E28",
+    "project": "aj_activemq",
+    "method": "odasc",
+    "variant": "odasc_W30_old10",
+    "seed": 100,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top_old",
+    "insp_budget": 0.1,
+    "gmean": 0.6599862468470609,
+    "r0": 0.6885752095280105,
+    "r1": 0.6325842696629214,
+    "rdiff": 0.055990939865089184,
+    "auc": 0.7181866843772149,
+    "mcc": 0.29472006366109177,
+    "recall20_loc": 0.17303370786516853,
+    "n_eval": 3157,
+    "seconds": 6.73,
+    "n_inspected": 320,
+    "job_id": "E28_aj_activemq_odasc_W30_old10_s100",
+    "written": "2026-11-29T11:25:10+00:00",
+    "cycle": 7
+  }
+]

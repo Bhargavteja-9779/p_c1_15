@@ -1,0 +1,28 @@
+[
+  {
+    "experiment": "E28",
+    "project": "aj_kafka",
+    "method": "odasc",
+    "variant": "odasc_W30_recent1",
+    "seed": 101,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.01,
+    "gmean": 0.7462882963328141,
+    "r0": 0.6312684365781711,
+    "r1": 0.8822652757078987,
+    "rdiff": 0.2509968391297276,
+    "auc": 0.8547362497746946,
+    "mcc": 0.5301332461198747,
+    "recall20_loc": 0.09090909090909091,
+    "n_eval": 1349,
+    "seconds": 2.1,
+    "n_inspected": 19,
+    "job_id": "E28_aj_kafka_odasc_W30_recent1_s101",
+    "written": "2026-11-29T11:32:55+00:00",
+    "cycle": 7
+  }
+]

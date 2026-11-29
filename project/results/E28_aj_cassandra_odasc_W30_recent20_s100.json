@@ -1,0 +1,28 @@
+[
+  {
+    "experiment": "E28",
+    "project": "aj_cassandra",
+    "method": "odasc",
+    "variant": "odasc_W30_recent20",
+    "seed": 100,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.2,
+    "gmean": 0.7506625167488223,
+    "r0": 0.6891334250343879,
+    "r1": 0.8176852167975418,
+    "rdiff": 0.1285517917631539,
+    "auc": 0.8274288451944375,
+    "mcc": 0.4971414035771079,
+    "recall20_loc": 0.16182997610105837,
+    "n_eval": 7291,
+    "seconds": 12.97,
+    "n_inspected": 1472,
+    "job_id": "E28_aj_cassandra_odasc_W30_recent20_s100",
+    "written": "2026-11-29T11:26:37+00:00",
+    "cycle": 7
+  }
+]

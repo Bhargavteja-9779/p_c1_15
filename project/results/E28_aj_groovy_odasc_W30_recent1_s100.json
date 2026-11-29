@@ -1,0 +1,28 @@
+[
+  {
+    "experiment": "E28",
+    "project": "aj_groovy",
+    "method": "odasc",
+    "variant": "odasc_W30_recent1",
+    "seed": 100,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.01,
+    "gmean": 0.6499074457325336,
+    "r0": 0.7502608695652174,
+    "r1": 0.5629770992366412,
+    "rdiff": 0.18728377032857624,
+    "auc": 0.687983737139064,
+    "mcc": 0.2939911427490764,
+    "recall20_loc": 0.21374045801526717,
+    "n_eval": 3923,
+    "seconds": 8.79,
+    "n_inspected": 43,
+    "job_id": "E28_aj_groovy_odasc_W30_recent1_s100",
+    "written": "2026-11-29T11:28:55+00:00",
+    "cycle": 7
+  }
+]
