@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "aj_activemq",
+    "method": "nowait",
+    "variant": "nowait_shuf_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": true,
+    "eval_start_frac": 0.5,
+    "gmean": 0.6915317772638939,
+    "r0": 0.8942769768457842,
+    "r1": 0.5347517730496454,
+    "rdiff": 0.35952520379613884,
+    "auc": 0.8110934503282736,
+    "mcc": 0.44949691898017874,
+    "n_eval": 2994,
+    "seconds": 5.57,
+    "n_inspected": 0,
+    "job_id": "E19_aj_activemq_nowait_shuf_late_s101",
+    "written": "2026-11-29T01:33:36+00:00",
+    "cycle": 5
+  }
+]

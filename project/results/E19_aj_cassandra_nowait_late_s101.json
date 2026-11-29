@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "aj_cassandra",
+    "method": "nowait",
+    "variant": "nowait_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "eval_start_frac": 0.5,
+    "gmean": 0.640838556071811,
+    "r0": 0.9409681227863046,
+    "r1": 0.43643779741672334,
+    "rdiff": 0.5045303253695812,
+    "auc": 0.8304126399114349,
+    "mcc": 0.4569059890109009,
+    "n_eval": 4012,
+    "seconds": 8.02,
+    "n_inspected": 0,
+    "job_id": "E19_aj_cassandra_nowait_late_s101",
+    "written": "2026-11-29T01:33:58+00:00",
+    "cycle": 5
+  }
+]
