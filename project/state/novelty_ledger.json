@@ -1894,7 +1894,25 @@
    },
    "total": 18,
    "note": "After E11-E14: H10 confirmed on mined untouched FreshJIT (8/8, p=0.0039), drift mechanism (H12/H12b) supported, second learner H13 supported at boundary, H11 refuted. Paper rewritten around C1-C5. Recorded BEFORE blind reviewer.",
-   "blind": null
+   "blind": {
+    "differentiation": 3,
+    "mechanism": 3,
+    "evidence": 4,
+    "breadth": 3,
+    "significance": 3,
+    "total": 16,
+    "fixes": [
+     "same-commit age-shifted contrast (label timing vs defect type)",
+     "graded drift control with dose-response; explain residual",
+     "non-SE delayed-feedback dataset (e.g. Criteo) + more horizons"
+    ],
+    "extra_prior": [
+     "Castellani et al. 2022 arXiv 2204.06822",
+     "Zliobaite 2010 delayed labelling",
+     "Grzenda, Gomes, Bifet 2020"
+    ]
+   },
+   "final_total": 16
   }
  ]
 }

@@ -94,3 +94,6 @@ Every decision with reason and UTC timestamp. Append-only.
 
 - **2026-11-28T23:16:39+00:00** — FreshJIT included projects fixed by plan_v6 rule: flask, requests, tornado, celery, okhttp, express, mocha, jekyll; E11 (240 runs) and E12 (320 runs) enqueued
   - Reason: Pre-registered rule applied mechanically; mined CSVs committed as a released dataset (derived from public repositories)
+
+- **2026-11-29T00:08:10+00:00** — Cycle 4 (plan_v9): address the three blind-review weaknesses with pre-registered experiments; add a non-software dataset (Criteo attribution, CC BY-NC-SA)
+  - Reason: Blind novelty 16/25; owner directive to reach 20/25 honestly. Original Criteo conversion-log links are dead (404), so the attribution dataset (impression + conversion timestamps, 700 campaigns) is used.
