@@ -142860,10 +142860,14 @@
         "project": "fj_aiohttp",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:22:46+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T11:23:12+00:00",
+      "seconds": 26.2
     },
     {
       "id": "E27_fj_aiohttp_oracle_old_H180_s100",
@@ -142877,10 +142881,14 @@
         "project": "fj_aiohttp",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:22:46+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:23:13+00:00",
+      "seconds": 27.6
     },
     {
       "id": "E27_fj_aiohttp_oracle_young_H30_s101",
@@ -142894,10 +142902,12 @@
         "project": "fj_aiohttp",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:23:12+00:00",
+      "worker": 2
     },
     {
       "id": "E27_fj_aiohttp_oracle_old_H180_s101",
@@ -142911,10 +142921,14 @@
         "project": "fj_aiohttp",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:22:46+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T11:23:14+00:00",
+      "seconds": 28.2
     },
     {
       "id": "E27_fj_pytest_oracle_young_H30_s100",
@@ -142996,10 +143010,12 @@
         "project": "fj_fastify",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:23:24+00:00",
+      "worker": 0
     },
     {
       "id": "E27_fj_fastify_oracle_old_H180_s100",
@@ -143013,10 +143029,14 @@
         "project": "fj_fastify",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:23:18+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:23:23+00:00",
+      "seconds": 4.9
     },
     {
       "id": "E27_fj_fastify_oracle_young_H30_s101",
@@ -143030,10 +143050,12 @@
         "project": "fj_fastify",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:23:24+00:00",
+      "worker": 1
     },
     {
       "id": "E27_fj_fastify_oracle_old_H180_s101",
@@ -143047,10 +143069,14 @@
         "project": "fj_fastify",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:23:19+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T11:23:24+00:00",
+      "seconds": 4.6
     },
     {
       "id": "E27_fj_black_oracle_young_H30_s100",
@@ -143064,10 +143090,14 @@
         "project": "fj_black",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:23:16+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:23:18+00:00",
+      "seconds": 2.5
     },
     {
       "id": "E27_fj_black_oracle_old_H180_s100",
@@ -143081,10 +143111,14 @@
         "project": "fj_black",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:23:14+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T11:23:16+00:00",
+      "seconds": 2.1
     },
     {
       "id": "E27_fj_black_oracle_young_H30_s101",
@@ -143098,10 +143132,14 @@
         "project": "fj_black",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:23:17+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T11:23:19+00:00",
+      "seconds": 2.3
     },
     {
       "id": "E27_fj_black_oracle_old_H180_s101",
@@ -143115,10 +143153,14 @@
         "project": "fj_black",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 7,
-      "priority": 2
+      "priority": 2,
+      "started": "2026-11-29T11:23:14+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T11:23:17+00:00",
+      "seconds": 2.7
     },
     {
       "id": "E27_fj_junit5_oracle_young_H30_s100",
