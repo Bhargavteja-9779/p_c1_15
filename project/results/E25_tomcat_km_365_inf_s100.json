@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "tomcat",
+    "method": "oracle_kmatch",
+    "variant": "km_365_inf",
+    "seed": 100,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 365,
+    "oracle_hi": 1000000000.0,
+    "gmean": 0.35759124208248527,
+    "r0": 0.966818848850481,
+    "r1": 0.1322600366822906,
+    "rdiff": 0.8345588121681904,
+    "auc": 0.6989852940878392,
+    "mcc": 0.1863230393828237,
+    "n_eval": 17173,
+    "seconds": 40.11,
+    "n_inspected": 0,
+    "job_id": "E25_tomcat_km_365_inf_s100",
+    "written": "2026-11-29T10:56:06+00:00",
+    "cycle": 6
+  }
+]

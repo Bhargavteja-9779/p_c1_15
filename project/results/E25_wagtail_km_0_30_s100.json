@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "wagtail",
+    "method": "oracle_kmatch",
+    "variant": "km_0_30",
+    "seed": 100,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 0,
+    "oracle_hi": 30,
+    "gmean": 0.47937294929332425,
+    "r0": 0.925489545303684,
+    "r1": 0.24829931972789115,
+    "rdiff": 0.6771902255757929,
+    "auc": 0.7325469074674897,
+    "mcc": 0.19624123896802367,
+    "n_eval": 6908,
+    "seconds": 10.81,
+    "n_inspected": 0,
+    "job_id": "E25_wagtail_km_0_30_s100",
+    "written": "2026-11-29T10:56:25+00:00",
+    "cycle": 6
+  }
+]

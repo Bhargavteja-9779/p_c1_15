@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "zulip",
+    "method": "oracle_kmatch",
+    "variant": "km_90_365",
+    "seed": 100,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 90,
+    "oracle_hi": 365,
+    "gmean": 0.500140738578874,
+    "r0": 0.8942985265855221,
+    "r1": 0.27970610590321765,
+    "rdiff": 0.6145924206823045,
+    "auc": 0.667715388038578,
+    "mcc": 0.2140637368026055,
+    "n_eval": 14874,
+    "seconds": 36.68,
+    "n_inspected": 0,
+    "job_id": "E25_zulip_km_90_365_s100",
+    "written": "2026-11-29T10:58:13+00:00",
+    "cycle": 6
+  }
+]

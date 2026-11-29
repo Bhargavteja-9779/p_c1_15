@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "spring-integration",
+    "method": "oracle_kmatch",
+    "variant": "km_any",
+    "seed": 101,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 0,
+    "oracle_hi": -1,
+    "gmean": 0.3879571341708495,
+    "r0": 0.973758865248227,
+    "r1": 0.15456674473067916,
+    "rdiff": 0.8191921205175479,
+    "auc": 0.7314323085355524,
+    "mcc": 0.2384326400485964,
+    "n_eval": 7775,
+    "seconds": 12.33,
+    "n_inspected": 0,
+    "job_id": "E25_spring-integration_km_any_s101",
+    "written": "2026-11-29T10:54:54+00:00",
+    "cycle": 6
+  }
+]

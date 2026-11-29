@@ -1,5 +1,32 @@
 {
- "generated": "2026-11-29T10:34:04+00:00",
+ "generated": "2026-11-29T10:59:22+00:00",
+ "H25a": {
+  "n": 34,
+  "median_rho": -1.0,
+  "median_recovery_by_band": {
+   "km_0_30": 0.2825,
+   "km_30_90": 0.1277,
+   "km_90_365": 0.028,
+   "km_365_inf": 0.0129
+  },
+  "wilcoxon_one_sided_p": 8.345563757609609e-08,
+  "supported": true,
+  "by_benchmark_median_rho": {
+   "apachejit": -1.0,
+   "cabral_test": -1.0,
+   "freshjit": -1.0,
+   "freshjit2": -1.0
+  },
+  "holm_p": 0.0
+ },
+ "H25b": {
+  "median_recovery_young": 0.2825,
+  "median_recovery_random_age": 0.1023,
+  "projects_young_gt_random": 32,
+  "wilcoxon_one_sided_p": 1.9208528101444244e-09,
+  "supported": true,
+  "holm_p": 0.0
+ },
  "S1_half_life_nls": {
   "apachejit": {
    "n": 8,

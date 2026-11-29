@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "matplotlib",
+    "method": "oracle_kmatch",
+    "variant": "km_365_inf",
+    "seed": 100,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 365,
+    "oracle_hi": 1000000000.0,
+    "gmean": 0.6072616474545264,
+    "r0": 0.879944652449943,
+    "r1": 0.419079435783222,
+    "rdiff": 0.46086521666672103,
+    "auc": 0.7908569316951193,
+    "mcc": 0.30303974070609035,
+    "n_eval": 14980,
+    "seconds": 40.23,
+    "n_inspected": 0,
+    "job_id": "E25_matplotlib_km_365_inf_s100",
+    "written": "2026-11-29T10:53:15+00:00",
+    "cycle": 6
+  }
+]

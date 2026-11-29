@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "npm",
+    "method": "oracle_kmatch",
+    "variant": "km_365_inf",
+    "seed": 101,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 365,
+    "oracle_hi": 1000000000.0,
+    "gmean": 0.2255873130373376,
+    "r0": 0.9823241820233171,
+    "r1": 0.05180533751962323,
+    "rdiff": 0.9305188445036938,
+    "auc": 0.6777868682115714,
+    "mcc": 0.08757014036969656,
+    "n_eval": 6592,
+    "seconds": 10.43,
+    "n_inspected": 0,
+    "job_id": "E25_npm_km_365_inf_s101",
+    "written": "2026-11-29T10:54:15+00:00",
+    "cycle": 6
+  }
+]
