@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "aj_activemq",
+    "method": "nowait",
+    "variant": "early_S180_shuf",
+    "seed": 101,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 0,
+    "gmean": 0.7105979898953328,
+    "r0": 0.848421052631579,
+    "r1": 0.5951638065522621,
+    "rdiff": 0.2532572460793169,
+    "auc": 0.8073091204349929,
+    "mcc": 0.42934917268204237,
+    "n_eval": 5557,
+    "seconds": 4.92,
+    "n_inspected": 0,
+    "job_id": "E20_aj_activemq_early_S180_shuf_s101",
+    "written": "2026-11-29T01:59:58+00:00",
+    "cycle": 5
+  }
+]

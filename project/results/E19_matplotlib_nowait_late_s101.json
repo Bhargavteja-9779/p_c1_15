@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "matplotlib",
+    "method": "nowait",
+    "variant": "nowait_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "eval_start_frac": 0.5,
+    "gmean": 0.691044330684425,
+    "r0": 0.8407912425580949,
+    "r1": 0.5679676985195155,
+    "rdiff": 0.27282354403857945,
+    "auc": 0.8293237362169831,
+    "mcc": 0.33160730093831087,
+    "n_eval": 5950,
+    "seconds": 32.18,
+    "n_inspected": 0,
+    "job_id": "E19_matplotlib_nowait_late_s101",
+    "written": "2026-11-29T01:52:29+00:00",
+    "cycle": 5
+  }
+]

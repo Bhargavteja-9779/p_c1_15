@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "zulip",
+    "method": "oracle",
+    "variant": "oracle_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "eval_start_frac": 0.5,
+    "gmean": 0.7065627008176014,
+    "r0": 0.7536350604136801,
+    "r1": 0.6624305003971406,
+    "rdiff": 0.09120456001653954,
+    "auc": 0.7853592979614968,
+    "mcc": 0.35675157669090096,
+    "n_eval": 6142,
+    "seconds": 26.87,
+    "n_inspected": 0,
+    "job_id": "E19_zulip_oracle_late_s101",
+    "written": "2026-11-29T01:58:56+00:00",
+    "cycle": 5
+  }
+]

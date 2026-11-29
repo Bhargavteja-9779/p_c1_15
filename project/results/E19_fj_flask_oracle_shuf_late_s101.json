@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "fj_flask",
+    "method": "oracle",
+    "variant": "oracle_shuf_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": true,
+    "eval_start_frac": 0.5,
+    "gmean": 0.711033197860921,
+    "r0": 0.9150366748166259,
+    "r1": 0.5525114155251142,
+    "rdiff": 0.3625252592915117,
+    "auc": 0.8508808654586865,
+    "mcc": 0.43458324346365323,
+    "n_eval": 1855,
+    "seconds": 2.7,
+    "n_inspected": 0,
+    "job_id": "E19_fj_flask_oracle_shuf_late_s101",
+    "written": "2026-11-29T01:48:04+00:00",
+    "cycle": 5
+  }
+]

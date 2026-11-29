@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "fj_express",
+    "method": "nowait",
+    "variant": "nowait_late",
+    "seed": 100,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "eval_start_frac": 0.5,
+    "gmean": 0.32833864805451674,
+    "r0": 0.98005698005698,
+    "r1": 0.11,
+    "rdiff": 0.8700569800569801,
+    "auc": 0.7663817663817664,
+    "mcc": 0.16508657809873334,
+    "n_eval": 2757,
+    "seconds": 4.56,
+    "n_inspected": 0,
+    "job_id": "E19_fj_express_nowait_late_s100",
+    "written": "2026-11-29T01:47:32+00:00",
+    "cycle": 5
+  }
+]

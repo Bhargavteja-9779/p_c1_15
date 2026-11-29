@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "camel",
+    "method": "nowait",
+    "variant": "late_S180_shuf",
+    "seed": 101,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 180,
+    "gmean": 0.7404922368214119,
+    "r0": 0.7886042140666732,
+    "r1": 0.6953155245838173,
+    "rdiff": 0.09328868948285596,
+    "auc": 0.8291295274462291,
+    "mcc": 0.42130867531921307,
+    "n_eval": 25384,
+    "seconds": 77.12,
+    "n_inspected": 0,
+    "job_id": "E20_camel_late_S180_shuf_s101",
+    "written": "2026-11-29T02:03:23+00:00",
+    "cycle": 5
+  }
+]

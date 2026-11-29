@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "fj_requests",
+    "method": "oracle",
+    "variant": "oracle_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "eval_start_frac": 0.5,
+    "gmean": 0.6339085932493889,
+    "r0": 0.8813084112149533,
+    "r1": 0.45595854922279794,
+    "rdiff": 0.42534986199215535,
+    "auc": 0.8046026826788049,
+    "mcc": 0.2626701104939449,
+    "n_eval": 2333,
+    "seconds": 4.33,
+    "n_inspected": 0,
+    "job_id": "E19_fj_requests_oracle_late_s101",
+    "written": "2026-11-29T01:49:29+00:00",
+    "cycle": 5
+  }
+]

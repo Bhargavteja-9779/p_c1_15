@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "brackets",
+    "method": "nowait",
+    "variant": "early_S180_shuf",
+    "seed": 100,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 0,
+    "gmean": 0.7933572078748606,
+    "r0": 0.830048671507221,
+    "r1": 0.7582876533542157,
+    "rdiff": 0.07176101815300528,
+    "auc": 0.8769496089707147,
+    "mcc": 0.5397762020898228,
+    "n_eval": 16364,
+    "seconds": 29.49,
+    "n_inspected": 0,
+    "job_id": "E20_brackets_early_S180_shuf_s100",
+    "written": "2026-11-29T02:01:40+00:00",
+    "cycle": 5
+  }
+]

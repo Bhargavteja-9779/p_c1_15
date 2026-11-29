@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "broadleaf",
+    "method": "nowait",
+    "variant": "early_S180_shuf",
+    "seed": 100,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 0,
+    "gmean": 0.7435790182857458,
+    "r0": 0.8419307654802536,
+    "r1": 0.6567164179104478,
+    "rdiff": 0.18521434756980582,
+    "auc": 0.8405206004703837,
+    "mcc": 0.4356835491176135,
+    "n_eval": 12332,
+    "seconds": 23.86,
+    "n_inspected": 0,
+    "job_id": "E20_broadleaf_early_S180_shuf_s100",
+    "written": "2026-11-29T02:02:02+00:00",
+    "cycle": 5
+  }
+]

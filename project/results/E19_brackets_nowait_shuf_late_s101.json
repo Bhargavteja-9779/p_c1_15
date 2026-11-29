@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "brackets",
+    "method": "nowait",
+    "variant": "nowait_shuf_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": true,
+    "eval_start_frac": 0.5,
+    "gmean": 0.7977900502157514,
+    "r0": 0.8240506329113924,
+    "r1": 0.7723663313922711,
+    "rdiff": 0.05168430151912129,
+    "auc": 0.8869243823334293,
+    "mcc": 0.5412662299098496,
+    "n_eval": 8209,
+    "seconds": 28.5,
+    "n_inspected": 0,
+    "job_id": "E19_brackets_nowait_shuf_late_s101",
+    "written": "2026-11-29T01:38:36+00:00",
+    "cycle": 5
+  }
+]

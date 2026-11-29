@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E19",
+    "project": "aj_flink",
+    "method": "oracle_old",
+    "variant": "oracle_old_H180_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "oracle_H": 180,
+    "eval_start_frac": 0.5,
+    "gmean": 0.7650606990965625,
+    "r0": 0.8370591157476404,
+    "r1": 0.6992551210428305,
+    "rdiff": 0.13780399470480986,
+    "auc": 0.8446503685078646,
+    "mcc": 0.5357359340258141,
+    "n_eval": 3087,
+    "seconds": 14.62,
+    "n_inspected": 0,
+    "job_id": "E19_aj_flink_oracle_old_H180_late_s101",
+    "written": "2026-11-29T01:34:58+00:00",
+    "cycle": 5
+  }
+]

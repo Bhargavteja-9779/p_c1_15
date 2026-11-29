@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "aj_hive",
+    "method": "oracle",
+    "variant": "oracle_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "eval_start_frac": 0.5,
+    "gmean": 0.8170707327299948,
+    "r0": 0.7861089187056038,
+    "r1": 0.8492520138089759,
+    "rdiff": 0.06314309510337202,
+    "auc": 0.9031641482512174,
+    "mcc": 0.6359850803225994,
+    "n_eval": 3005,
+    "seconds": 6.74,
+    "n_inspected": 0,
+    "job_id": "E19_aj_hive_oracle_late_s101",
+    "written": "2026-11-29T01:36:46+00:00",
+    "cycle": 5
+  }
+]

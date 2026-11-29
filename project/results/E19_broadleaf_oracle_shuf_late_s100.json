@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "broadleaf",
+    "method": "oracle",
+    "variant": "oracle_shuf_late",
+    "seed": 100,
+    "split": "late_window",
+    "shuffle_xy": true,
+    "eval_start_frac": 0.5,
+    "gmean": 0.773131799476849,
+    "r0": 0.8166592228673515,
+    "r1": 0.731924360400445,
+    "rdiff": 0.08473486246690654,
+    "auc": 0.8605647632896658,
+    "mcc": 0.45841592156513483,
+    "n_eval": 5377,
+    "seconds": 21.98,
+    "n_inspected": 0,
+    "job_id": "E19_broadleaf_oracle_shuf_late_s100",
+    "written": "2026-11-29T01:41:04+00:00",
+    "cycle": 5
+  }
+]

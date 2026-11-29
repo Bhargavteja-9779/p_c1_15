@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "aj_ignite",
+    "method": "nowait",
+    "variant": "nowait_late",
+    "seed": 100,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "eval_start_frac": 0.5,
+    "gmean": 0.7619360288710996,
+    "r0": 0.9128051818634778,
+    "r1": 0.6360026472534746,
+    "rdiff": 0.27680253461000326,
+    "auc": 0.8507730389038761,
+    "mcc": 0.575032780618795,
+    "n_eval": 5525,
+    "seconds": 13.78,
+    "n_inspected": 0,
+    "job_id": "E19_aj_ignite_nowait_late_s100",
+    "written": "2026-11-29T01:37:12+00:00",
+    "cycle": 5
+  }
+]

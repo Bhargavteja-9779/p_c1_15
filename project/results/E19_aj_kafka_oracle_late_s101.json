@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "aj_kafka",
+    "method": "oracle",
+    "variant": "oracle_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "eval_start_frac": 0.5,
+    "gmean": 0.7768982866694538,
+    "r0": 0.7135549872122762,
+    "r1": 0.8458646616541353,
+    "rdiff": 0.13230967444185915,
+    "auc": 0.8700651885468145,
+    "mcc": 0.5493852228196704,
+    "n_eval": 657,
+    "seconds": 1.09,
+    "n_inspected": 0,
+    "job_id": "E19_aj_kafka_oracle_late_s101",
+    "written": "2026-11-29T01:38:02+00:00",
+    "cycle": 5
+  }
+]

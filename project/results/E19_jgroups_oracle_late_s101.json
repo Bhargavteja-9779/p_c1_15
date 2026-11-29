@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "jgroups",
+    "method": "oracle",
+    "variant": "oracle_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "eval_start_frac": 0.5,
+    "gmean": 0.6489710820579019,
+    "r0": 0.8661406969099277,
+    "r1": 0.48625294579732914,
+    "rdiff": 0.37988775111259854,
+    "auc": 0.7852787861791427,
+    "mcc": 0.3184698054469946,
+    "n_eval": 8878,
+    "seconds": 31.25,
+    "n_inspected": 0,
+    "job_id": "E19_jgroups_oracle_late_s101",
+    "written": "2026-11-29T01:50:52+00:00",
+    "cycle": 5
+  }
+]

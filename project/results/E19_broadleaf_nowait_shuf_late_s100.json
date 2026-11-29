@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "broadleaf",
+    "method": "nowait",
+    "variant": "nowait_shuf_late",
+    "seed": 100,
+    "split": "late_window",
+    "shuffle_xy": true,
+    "eval_start_frac": 0.5,
+    "gmean": 0.7673378811585303,
+    "r0": 0.8206788744975435,
+    "r1": 0.7174638487208009,
+    "rdiff": 0.10321502577674257,
+    "auc": 0.8579873374266778,
+    "mcc": 0.45268287689819636,
+    "n_eval": 5377,
+    "seconds": 23.05,
+    "n_inspected": 0,
+    "job_id": "E19_broadleaf_nowait_shuf_late_s100",
+    "written": "2026-11-29T01:40:19+00:00",
+    "cycle": 5
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "fj_celery",
+    "method": "nowait",
+    "variant": "nowait_late",
+    "seed": 100,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "eval_start_frac": 0.5,
+    "gmean": 0.5605467295184012,
+    "r0": 0.9338282078472958,
+    "r1": 0.33647798742138363,
+    "rdiff": 0.5973502204259122,
+    "auc": 0.7934852638108005,
+    "mcc": 0.32108965962294045,
+    "n_eval": 5669,
+    "seconds": 15.34,
+    "n_inspected": 0,
+    "job_id": "E19_fj_celery_nowait_late_s100",
+    "written": "2026-11-29T01:46:39+00:00",
+    "cycle": 5
+  }
+]

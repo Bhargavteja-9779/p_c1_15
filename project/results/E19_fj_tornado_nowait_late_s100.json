@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E19",
+    "project": "fj_tornado",
+    "method": "nowait",
+    "variant": "nowait_late",
+    "seed": 100,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "eval_start_frac": 0.5,
+    "gmean": 0.4642674916440611,
+    "r0": 0.9453697534976683,
+    "r1": 0.228,
+    "rdiff": 0.7173697534976683,
+    "auc": 0.7280239840106596,
+    "mcc": 0.2243591382747872,
+    "n_eval": 1751,
+    "seconds": 2.89,
+    "n_inspected": 0,
+    "job_id": "E19_fj_tornado_nowait_late_s100",
+    "written": "2026-11-29T01:49:40+00:00",
+    "cycle": 5
+  }
+]

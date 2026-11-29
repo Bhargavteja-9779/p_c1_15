@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "aj_flink",
+    "method": "nowait",
+    "variant": "early_S180_shuf",
+    "seed": 101,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 0,
+    "gmean": 0.772783237318577,
+    "r0": 0.8727556596409055,
+    "r1": 0.6842624568327578,
+    "rdiff": 0.18849320280814774,
+    "auc": 0.8571343844823993,
+    "mcc": 0.5418799488641639,
+    "n_eval": 8432,
+    "seconds": 15.84,
+    "n_inspected": 0,
+    "job_id": "E20_aj_flink_early_S180_shuf_s101",
+    "written": "2026-11-29T02:00:27+00:00",
+    "cycle": 5
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E19",
+    "project": "tomcat",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_shuf_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": true,
+    "oracle_H": 30,
+    "eval_start_frac": 0.5,
+    "gmean": 0.7359230605158432,
+    "r0": 0.7741286863270778,
+    "r1": 0.6996029995588884,
+    "rdiff": 0.07452568676818938,
+    "auc": 0.8229327919762628,
+    "mcc": 0.44183858993447656,
+    "n_eval": 8235,
+    "seconds": 32.82,
+    "n_inspected": 0,
+    "job_id": "E19_tomcat_oracle_young_H30_shuf_late_s101",
+    "written": "2026-11-29T01:57:33+00:00",
+    "cycle": 5
+  }
+]

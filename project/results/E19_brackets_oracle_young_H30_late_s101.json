@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E19",
+    "project": "brackets",
+    "method": "oracle_young",
+    "variant": "oracle_young_H30_late",
+    "seed": 101,
+    "split": "late_window",
+    "shuffle_xy": false,
+    "oracle_H": 30,
+    "eval_start_frac": 0.5,
+    "gmean": 0.7451213903814956,
+    "r0": 0.8793669752164825,
+    "r1": 0.6313699536730641,
+    "rdiff": 0.2479970215434184,
+    "auc": 0.872831000057506,
+    "mcc": 0.48208129096630403,
+    "n_eval": 8209,
+    "seconds": 27.14,
+    "n_inspected": 0,
+    "job_id": "E19_brackets_oracle_young_H30_late_s101",
+    "written": "2026-11-29T01:39:55+00:00",
+    "cycle": 5
+  }
+]

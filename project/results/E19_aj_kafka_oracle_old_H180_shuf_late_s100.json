@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E19",
+    "project": "aj_kafka",
+    "method": "oracle_old",
+    "variant": "oracle_old_H180_shuf_late",
+    "seed": 100,
+    "split": "late_window",
+    "shuffle_xy": true,
+    "oracle_H": 180,
+    "eval_start_frac": 0.5,
+    "gmean": 0.7955313118228994,
+    "r0": 0.8309859154929577,
+    "r1": 0.7615894039735099,
+    "rdiff": 0.06939651151944781,
+    "auc": 0.8743400802163978,
+    "mcc": 0.5947427768746748,
+    "n_eval": 657,
+    "seconds": 1.22,
+    "n_inspected": 0,
+    "job_id": "E19_aj_kafka_oracle_old_H180_shuf_late_s100",
+    "written": "2026-11-29T01:38:04+00:00",
+    "cycle": 5
+  }
+]

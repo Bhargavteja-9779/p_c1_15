@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E20",
+    "project": "aj_groovy",
+    "method": "nowait",
+    "variant": "late_S180_shuf",
+    "seed": 101,
+    "split": "timing_x_drift",
+    "shuffle_xy": true,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 180,
+    "gmean": 0.6826916780238806,
+    "r0": 0.8584179208960449,
+    "r1": 0.5429382540809085,
+    "rdiff": 0.3154796668151364,
+    "auc": 0.7807249038818158,
+    "mcc": 0.38534154761176426,
+    "n_eval": 7123,
+    "seconds": 8.69,
+    "n_inspected": 0,
+    "job_id": "E20_aj_groovy_late_S180_shuf_s101",
+    "written": "2026-11-29T02:00:37+00:00",
+    "cycle": 5
+  }
+]
