@@ -9,38 +9,38 @@
   },
   "G3": {
     "status": "fail",
-    "evidence": "state/novelty_ledger.json scores: self 12/25, blind reviewer 13/25 -> 12 (dimensions below 3: mechanism 2, significance 2, differentiation 2 self)"
+    "evidence": "Blind novelty trajectory 12, 16, 17, 18, 17, 16 (cycles 2-7); final 16/25 (self 18); differentiation and significance capped at 3 by all reviewers"
   },
   "G4": {
     "status": "pass (caveat)",
     "evidence": "All baselines run under the same prequential protocol with equal dev tuning budget (44 configs, state/frozen_config.json). Published ORB mean G-mean 63.02% (Cabral et al. 2019 table, Hoeffding-tree OOB base) vs our ORB-W90 0.6584 on 10 test projects (LightGBM base); ODaSC is a kNN re-implementation, not compared with published per-project numbers"
   },
   "G5": {
-    "status": "fail",
-    "evidence": "E1 LAW vs ODaSC-W30 +0.0009 CI [-0.0086,0.0114]; E8 (ApacheJIT) +0.0052 CI [-0.0208,0.0295]; results/statistics.json"
+    "status": "fail (method claim); re-scoped empirical claims supported on untouched data",
+    "evidence": "LAW vs ODaSC-kNN tie on 3 benchmarks (results/statistics.json, cycle3_stats.json). Pre-registered confirmatory empirical findings on untouched data: H10 (FreshJIT 8/8, p=0.0039), H22/H23 (FreshJIT-2), H17/H24 (Criteo)"
   },
   "G6": {
-    "status": "fail (borderline)",
-    "evidence": "E2 complete: threshold 0.0798, model prior 0.023, weighting 0.019, Lagakos estimator only 0.0026 (Holm p=0.0195) - detectable but practically negligible"
+    "status": "fail (borderline) for LAW; decomposition controls all reported",
+    "evidence": "E2: estimator +0.0026"
   },
   "G7": {
-    "status": "pass (limitation stated)",
-    "evidence": "C2 holds on Cabral-test and ApacheJIT; C3 (H5) holds on Cabral-test only, failure on ApacheJIT stated in paper Sec. 6.3 and 8; E3 delay x2 robustness reported"
+    "status": "pass",
+    "evidence": "34 software projects in 4 benchmarks + Criteo; 2 learners + sliding window"
   },
   "G8": {
     "status": "pass",
     "evidence": "tests/test_no_future.py (future discoveries do not change past predictions); dev/test split by project; features commit-time"
   },
   "G9": {
-    "status": "pass",
-    "evidence": "results/reproduce_check_fresh_clone.json: fresh clone + Zenodo download + README; 97/97 re-run jobs identical; tests pass"
+    "status": "pass (E0-E10); partial for cycles 3-7",
+    "evidence": "results/reproduce_check_fresh_clone.json 97/97 (E0-E10, D1); cycle 3-7 jobs not yet in the fresh-clone check (review round 2, R3.2)"
   },
   "G10": {
     "status": "fail",
-    "evidence": "review/round_1.md: R1 5/10 major, R2 5/10 major, R3 6/10 major; writing concerns addressed in manuscript, evidence concerns partly answered from existing results (results/round1_analyses.json), 3 experiment groups deferred"
+    "evidence": "review/round_1.md (5,5,6 major); review/round_2.md (6,6,6 major)"
   },
   "G11": {
     "status": "pass",
-    "evidence": "scripts/audit_numbers.py after round-1 revision: 732 numbers, 0 unmatched (results/audit_report.md)"
+    "evidence": "scripts/audit_numbers.py: 772 numbers, 0 unmatched"
   }
 }
