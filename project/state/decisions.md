@@ -115,3 +115,6 @@ Every decision with reason and UTC timestamp. Append-only.
 
 - **2026-11-29T12:29:45+00:00** — Loop paused for the owner (status PAUSED_FOR_OWNER) after cycle 7
   - Reason: Blind novelty plateau 16-18 over five cycles; round-2 panel 6/6/6 major; pivot not permitted at score > 14 (Section 6.5); no further experiment with a credible path to 20/25 (Rule 11). FINAL_REPORT.md lists the owner's options.
+
+- **2026-11-29T16:31:59+00:00** — Loop closed (FINISHED, honest exit) after finishing the paper per the owner's choice (option 1)
+  - Reason: Gates G3, G5 (method), G6, G10 unmet; G9 now passes for all experiments; remaining items are author declarations and reviewer-requested analyses listed in FINAL_REPORT.md

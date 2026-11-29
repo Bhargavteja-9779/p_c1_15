@@ -1,11 +1,11 @@
 # HANDOFF — read this first
-*Auto-generated 2026-11-29T12:29:46+00:00 by scripts/write_handoff.py*
+*Auto-generated 2026-11-29T16:31:59+00:00 by scripts/write_handoff.py*
 
 ## Where we are
-- **Status:** PAUSED_FOR_OWNER   **Cycle:** 7 / 12   **Phase:** PLATEAU   **Pivots:** 0 / 3
-- **Step:** cycle 7 complete; novelty plateau (blind 16/25)
-- **Last action:** review round 2 (6/6/6 major), final blind novelty 16/25, FINAL_REPORT.md updated
-- **NEXT ACTION:** Owner decision (FINAL_REPORT.md): (1) finish the paper with round-2 writing fixes, (2) override pivot rule for a new topic, (3) release hygiene. To resume experiments set status RUNNING.
+- **Status:** FINISHED   **Cycle:** 7 / 12   **Phase:** HONEST_EXIT   **Pivots:** 0 / 3
+- **Step:** paper finished; review round 3 done; fresh-clone check 195/195
+- **Last action:** manuscript rewritten and revised; reproduce check all experiments; FINAL_REPORT updated
+- **NEXT ACTION:** Authors: declarations, code DOI, licence, purge third-party texts; optional analyses listed in FINAL_REPORT.md
 
 - **Selected journal:** JKSU-CIS (Springer Nature, ISSN 1319-1578, IF 6.4 2025; turnaround median 71–74 d, marginal)
 - **Topic:** Verification-latency-aware online JIT-SDP: latency-aware weighting (LAW) of provisionally-clean commits
@@ -14,7 +14,7 @@
 ## Running right now
 - Queue (full): {'done': 6978}; running jobs: none
 - Processes: `none`
-- Heartbeat age: 388s
+- Heartbeat age: 14922s
 
 ## Compute
 - Cycle 7: 3.16 h / 15 h   Global: 46.99 h / 120 h (CPU-hours; machine has no GPU)
@@ -30,12 +30,11 @@
 | G6 | fail (borderline) for LAW; decomposition controls all reported | E2: estimator +0.0026 |
 | G7 | pass | 34 software projects in 4 benchmarks + Criteo; 2 learners + sliding window |
 | G8 | pass | tests/test_no_future.py (future discoveries do not change past predictions); dev/test split by project; features commit-time |
-| G9 | pass (E0-E10); partial for cycles 3-7 | results/reproduce_check_fresh_clone.json 97/97 (E0-E10, D1); cycle 3-7 jobs not yet in the fresh-clone check (review round 2, R3.2) |
-| G10 | fail | review/round_1.md (5,5,6 major); review/round_2.md (6,6,6 major) |
-| G11 | pass | scripts/audit_numbers.py: 772 numbers, 0 unmatched |
+| G9 | pass | results/reproduce_check_fresh_clone_v2.json: fresh clone + 3 dataset downloads (sha256) + Criteo prep + tests; 195/195 stored jobs (one per experiment x variant, E0-E28 incl. FreshJIT, FreshJIT-2, Criteo) re-run with 0 mismatches; flask re-mined at recorded HEAD byte-identical |
+| G10 | fail | review/round_1.md (5,5,6), round_2.md (6,6,6), round_3.md (6,5,6; R3 minor revision) |
+| G11 | pass | scripts/audit_numbers.py: 784 numbers, 0 unmatched |
 
 ## Last 10 decisions
-- 2026-11-28T22:39:04+00:00: State set to FINISHED (honest exit, Section 11.7 / Rule 11) after cycle 2; FINAL_REPORT.md written
 - 2026-11-28T23:12:53+00:00: Cycle 3 opened (honest-exit status reverted) on owner directive: continue until novelty >= 20/25, any number of rounds
 - 2026-11-28T23:16:39+00:00: FreshJIT included projects fixed by plan_v6 rule: flask, requests, tornado, celery, okhttp, express, mocha, jekyll; E11 (240 runs) and E12 (320 runs) enqueued
 - 2026-11-29T00:08:10+00:00: Cycle 4 (plan_v9): address the three blind-review weaknesses with pre-registered experiments; add a non-software dataset (Criteo attribution, CC BY-NC-SA)
@@ -45,6 +44,7 @@
 - 2026-11-29T11:22:16+00:00: Cycle 7 (plan_v13) opened
 - 2026-11-29T12:25:41+00:00: Stop adding experiments; finalise the paper with all cycle 3-7 results, run review round 2 and a final blind novelty score, then report the plateau to the owner
 - 2026-11-29T12:29:45+00:00: Loop paused for the owner (status PAUSED_FOR_OWNER) after cycle 7
+- 2026-11-29T16:31:59+00:00: Loop closed (FINISHED, honest exit) after finishing the paper per the owner's choice (option 1)
 
 ## Last failures (journal entries)
 - journal/ENTRIES/20261125T101945_FAILURE_the_primary_hypothesis_fails_on_held_out_data__and.md
