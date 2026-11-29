@@ -85,3 +85,4 @@ timestamp,cycle,variant_id,description,data_split_used,metric,value,outcome,note
 2026-11-29T01:28:46+00:00,4,E18_H17,"Criteo post-click conversion, 8 campaigns",criteo seeds 100-102,v_young1/v_old7; gap unshuf/shuf,4.5587/0.2564; 0.0235/0.0157,"H17, H17b supported p=0.0039",plan_v9
 2026-11-29T09:29:27+00:00,5,E19-E21,"plan_v10 late window, timing x drift, forgetting",26 projects seeds 100-101,see journal,H18a 9.02/0.16; H18b p=0.129; H19 0.0452->0.01; H20 4.09/0.04,"H18a,H19,H20 supported; H18b refuted",
 2026-11-29T10:00:36+00:00,5,E23_H22_H23,age curve + label half-life on FreshJIT-2,freshjit2 8 projects seeds 100-101,median rho; median half-life,-1.0; 68.8 d (R2 0.907),"H22, H23 supported",plan_v11
+2026-11-29T10:28:38+00:00,5,E24_H24,Criteo age curve + half-life,criteo 8 campaigns seeds 100-102,median rho; half-life,-1.0; 2.57 d (R2 0.95),H24 supported,plan_v11

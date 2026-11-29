@@ -9,7 +9,7 @@
 **Problem.** Online just-in-time software defect prediction (JIT-SDP) retrains a model as labels arrive. A defect-inducing commit is only recognised when a later fix points back at it, so at any moment many commits that look clean are not. Research on this verification latency has focused on label policies (how long to wait, how to re-weight or relabel provisional negatives) and on long-dormant defects.
 **What is missing.** No study has measured which missing labels actually cost predictive performance, or why.
 **What we did.** After a latency-aware weighting method built from the delayed-feedback literature tied the strongest baseline on two benchmarks, we turned to measurement. We decompose the cost of latency with partial oracles that reveal true labels only for commits of a given age, normalised by the number of wrong labels each corrects. We pre-registered hypotheses and tested them on 26 held-out projects from three benchmarks, one of which (FreshJIT, 8 projects) we mined for this test after the hypotheses were fixed. A drift-destroying shuffle that keeps every commit's discovery delay serves as a mechanism control.
-**Key numbers.** On FreshJIT, labels younger than 30 days are a median 7.8% of the wrong labels yet recover 0.6264 of the ranking gap between no correction and an oracle; labels older than 180 days are 69% of the wrong labels and recover 0.0665. Per corrected label, recent labels were worth more on all 8 FreshJIT projects (one-sided Wilcoxon p = 0.0039), on 24 of 26 projects overall, and with a second learner (20 of 24, p = 0.0245). Revealing the same long-dormant defects at commit time rather than at 180 days raised ROC-AUC 0.056 against 0.0029 (26/26 projects), so what matters is when a label arrives, not which defect it describes. Shuffling commits in time while keeping latency intact cut the latency cost from 0.0774 to 0.0285 ROC-AUC and more than halved the recency advantage (p = 0.00018), with a monotone dose-response as more drift was destroyed: most of the cost of latency is that the missing labels describe the current development process. The value of a corrected label decays roughly exponentially with its age, with a median half-life of 48.8 days on 26 projects; predicted before mining, it replicated on 8 further repositories (68.8 days, R² 0.907) and held under a forgetting learner. The same per-label pattern held on 8/8 campaigns of a post-click conversion dataset from online advertising (p = 0.0039), where drift explained a smaller part {{H24_ABS}}. Our weighting method did not beat a re-implementation of ODaSC on any benchmark, and label policies given the same latency-aware decision threshold were hard to tell apart.
+**Key numbers.** On FreshJIT, labels younger than 30 days are a median 7.8% of the wrong labels yet recover 0.6264 of the ranking gap between no correction and an oracle; labels older than 180 days are 69% of the wrong labels and recover 0.0665. Per corrected label, recent labels were worth more on all 8 FreshJIT projects (one-sided Wilcoxon p = 0.0039), on 24 of 26 projects overall, and with a second learner (20 of 24, p = 0.0245). Revealing the same long-dormant defects at commit time rather than at 180 days raised ROC-AUC 0.056 against 0.0029 (26/26 projects), so what matters is when a label arrives, not which defect it describes. Shuffling commits in time while keeping latency intact cut the latency cost from 0.0774 to 0.0285 ROC-AUC and more than halved the recency advantage (p = 0.00018), with a monotone dose-response as more drift was destroyed: most of the cost of latency is that the missing labels describe the current development process. The value of a corrected label decays roughly exponentially with its age, with a median half-life of 48.8 days on 26 projects; predicted before mining, it replicated on 8 further repositories (68.8 days, R² 0.907) and held under a forgetting learner. The same per-label pattern held on 8/8 campaigns of a post-click conversion dataset from online advertising (p = 0.0039), where drift explained a smaller part; there the label half-life was 2.57 days, as predicted (below 7 days). Our weighting method did not beat a re-implementation of ODaSC on any benchmark, and label policies given the same latency-aware decision threshold were hard to tell apart.
 **Implication.** Latency in online JIT-SDP is mainly a drift problem concentrated in the newest labels; if a quarter of defects were found within a week, 29% of the latency cost would disappear. Efforts to obtain early labels for recent commits target the expensive part; better handling of long-dormant defects and new re-weighting schemes target a small part.
 
 ## 1 Introduction
@@ -186,7 +186,19 @@ Two horizons say little about the shape of the decay. Band oracles reveal true l
 | over 1 year | 0.4627 | 0.0044 | 0.0168 | 0.5681 | 0.0136 | 0.0241 |
 | Label half-life (median) | | | 48.8 days | | | 68.8 days |
 
-{{H24_SEC}}
+The half-life is a property of the setting, not a constant. For the Criteo conversion streams (Section 3.7) we predicted a half-life below 7 days before running the band oracles (H24). The curve was again monotone (median ρ = −1, 8/8 campaigns, p = 0.0039) and the median half-life was 2.57 days (median R² 0.95): on a time scale where conversions arrive within days, labels lose their value within days. Labels older than 14 days recovered nothing of the gap (median −0.0076).
+
+**Table 6b. Criteo: value per corrected label by label age (8 campaigns, seeds 100–102; `tables/cycle5b_E24_criteo_age_curve.csv`).**
+
+| Label age | Share of wrong labels | Gap recovered | Value per label |
+|---|---|---|---|
+| 0–6 hours | 0.0422 | 0.2729 | 6.7686 |
+| 6 hours–1 day | 0.0964 | 0.4908 | 5.3386 |
+| 1–3 days | 0.2167 | 0.6086 | 2.7701 |
+| 3–7 days | 0.2901 | 0.2814 | 0.9671 |
+| 7–14 days | 0.251 | 0.0989 | 0.3784 |
+| over 14 days | 0.101 | -0.0076 | -0.0742 |
+| Label half-life (median) | | | 2.57 days |
 
 ## 6 Why: drift
 
@@ -279,7 +291,7 @@ All six plan_v9 hypotheses passed after Holm correction over the six (largest ad
 
 ## 10 Conclusion
 
-We set out to reduce the cost of verification latency in online JIT-SDP with a better label policy, and failed: our weighting tied the strongest existing policy on three benchmarks. Measuring where the cost sits proved more useful than another policy. The labels that matter are the newest: per corrected label they are worth far more than old labels, on a benchmark built after we fixed this hypothesis and on 24 of 26 projects overall. They matter because the development process drifts: with drift removed, most of the cost of latency disappears. Methods for this problem should aim at getting recent labels earlier, and should be evaluated against threshold-matched baselines and the oracle's ranking gap.
+We set out to reduce the cost of verification latency in online JIT-SDP with a better label policy, and failed: our weighting tied the strongest existing policy on three benchmarks. Measuring where the cost sits proved more useful than another policy. The labels that matter are the newest: per corrected label they are worth far more than old labels, on a benchmark built after we fixed this hypothesis and on 24 of 26 projects overall. Their value halves roughly every 49–69 days in software projects and every 2.6 days in advertising conversions. They matter mostly because the process drifts: with drift removed, most of the cost of latency disappears. Methods for this problem should aim at getting recent labels earlier, and should be evaluated against threshold-matched baselines and the oracle's ranking gap.
 
 ## Declarations
 

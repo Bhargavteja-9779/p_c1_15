@@ -1863,6 +1863,15 @@
    ],
    "exact_difference": "Per-label partial-oracle decomposition with label-volume control and a delay-preserving drift-destroying shuffle, pre-registered and confirmed on a benchmark mined after the hypothesis",
    "status": "supported (H10 8/8 p=0.0039; 24/26 overall; H12 p=0.00018; H13 20/24 p=0.0245)"
+  },
+  {
+   "claim": "C6: the value of a corrected label decays roughly exponentially with its age; label half-life ~49-69 days in software projects, ~2.6 days for ad conversions",
+   "closest_prior": [
+    "Castellani et al. 2022 (exp(-lambda dt^2) recency weighting assumed, not measured)",
+    "temporal-decay data valuation (arXiv 2605.08153)"
+   ],
+   "exact_difference": "Measured half-life of label value under verification latency via band partial oracles with a volume control; predicted and confirmed on newly mined repositories and a second domain",
+   "status": "supported (H21, H22, H23, H24)"
   }
  ],
  "scores": [
@@ -1971,6 +1980,20 @@
     ]
    },
    "final_total": 17
+  },
+  {
+   "time": "2026-11-29T10:28:59+00:00",
+   "cycle": 5,
+   "self": {
+    "differentiation": 4,
+    "mechanism": 4,
+    "evidence": 4,
+    "breadth": 4,
+    "significance": 4
+   },
+   "total": 20,
+   "note": "After plan_v10/v11: age curve + label half-life (post hoc 48.8 d; confirmed on FreshJIT-2 68.8 d and Criteo 2.57 d, pre-registered), H18a/H19/H20 supported, H18b refuted. Recorded BEFORE blind reviewer.",
+   "blind": null
   }
  ]
 }

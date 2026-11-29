@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:00:25+00:00",
+ "generated": "2026-11-29T10:28:24+00:00",
  "H22": {
   "n": 8,
   "median_rho": -1.0,
@@ -37,7 +37,7 @@
     "value_per_label": 0.0241
    }
   },
-  "holm_p": 0.00391
+  "holm_p": 0.00781
  },
  "H23": {
   "half_lives_days": [
@@ -53,5 +53,56 @@
   "median_half_life_days": 68.8,
   "median_r2": 0.907,
   "supported": true
+ },
+ "H24": {
+  "n": 8,
+  "median_rho": -1.0,
+  "wilcoxon_one_sided_p": 0.00390625,
+  "half_lives_days": [
+   1.25,
+   19.45,
+   2.34,
+   2.8,
+   2.04,
+   2.31,
+   2.84,
+   3.08
+  ],
+  "median_half_life_days": 2.57,
+  "median_r2": 0.95,
+  "supported": true,
+  "median_by_band": {
+   "cband_0_0.25": {
+    "share": 0.0422,
+    "recovery": 0.2729,
+    "value_per_label": 6.7686
+   },
+   "cband_0.25_1": {
+    "share": 0.0964,
+    "recovery": 0.4908,
+    "value_per_label": 5.3386
+   },
+   "cband_1_3": {
+    "share": 0.2167,
+    "recovery": 0.6086,
+    "value_per_label": 2.7701
+   },
+   "cband_3_7": {
+    "share": 0.2901,
+    "recovery": 0.2814,
+    "value_per_label": 0.9671
+   },
+   "cband_7_14": {
+    "share": 0.251,
+    "recovery": 0.0989,
+    "value_per_label": 0.3784
+   },
+   "cband_14_inf": {
+    "share": 0.101,
+    "recovery": -0.0076,
+    "value_per_label": -0.0742
+   }
+  },
+  "holm_p": 0.00781
  }
 }
