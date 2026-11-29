@@ -1825,6 +1825,17 @@
    ],
    "exact_difference": "Per-label-age partial-oracle decomposition on JIT-SDP; neither prior work measures cost by label age",
    "status": "pre-registered H5: supported on Cabral-test, refuted on ApacheJIT; density explanation exploratory"
+  },
+  {
+   "claim": "C2' (cycle 3): per corrected label, labels younger than 30 days are worth far more than labels older than 180 days; drift explains most of it",
+   "closest_prior": [
+    "Csaba et al. NeurIPS 2024",
+    "Falessi et al. TOSEM 2021",
+    "Cabral & Minku TSE 2023",
+    "Gao & Yang 2022"
+   ],
+   "exact_difference": "Per-label partial-oracle decomposition with label-volume control and a delay-preserving drift-destroying shuffle, pre-registered and confirmed on a benchmark mined after the hypothesis",
+   "status": "supported (H10 8/8 p=0.0039; 24/26 overall; H12 p=0.00018; H13 20/24 p=0.0245)"
   }
  ],
  "scores": [
@@ -1870,6 +1881,20 @@
     ]
    },
    "final_total": 12
+  },
+  {
+   "time": "2026-11-29T00:05:46+00:00",
+   "cycle": 3,
+   "self": {
+    "differentiation": 3,
+    "mechanism": 4,
+    "evidence": 4,
+    "breadth": 4,
+    "significance": 3
+   },
+   "total": 18,
+   "note": "After E11-E14: H10 confirmed on mined untouched FreshJIT (8/8, p=0.0039), drift mechanism (H12/H12b) supported, second learner H13 supported at boundary, H11 refuted. Paper rewritten around C1-C5. Recorded BEFORE blind reviewer.",
+   "blind": null
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:32:41+00:00",
+ "generated": "2026-11-29T00:05:31+00:00",
  "dev_lead_law_over_odasc_W30": 0.0135,
  "dev_auc_law_lagakos_model": 0.8268,
  "dev_auc_best_baseline": 0.8206,
@@ -43,5 +43,19 @@
    "rho": -0.22,
    "p": 0.376
   }
+ },
+ "freshjit_defect_rate_pct": {
+  "celery/celery": 17.0,
+  "expressjs/express": 13.5,
+  "pallets/flask": 12.0,
+  "google/gson": 20.8,
+  "jekyll/jekyll": 9.3,
+  "mochajs/mocha": 17.6,
+  "square/okhttp": 17.9,
+  "redis/redis-py": 21.2,
+  "psf/requests": 11.9,
+  "scrapy/scrapy": 17.4,
+  "sinatra/sinatra": 15.4,
+  "tornadoweb/tornado": 17.7
  }
 }

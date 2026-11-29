@@ -53,5 +53,11 @@ rec = rec.rename(columns={rec.columns[0]: "project"}).merge(prof, on="project")
 out["E7_spearman_young30_recovery"] = {c: {"rho": round(float(spearmanr(rec[c], rec.oracle_young_H30)[0]), 2),
                                            "p": round(float(spearmanr(rec[c], rec.oracle_young_H30)[1]), 3)}
                                        for c in ["commits_per_30d", "share_found_within_30d", "median_delay_d", "bug_rate"]}
+# FreshJIT defect rates (Table 1 / Sec. 3.1)
+import glob as _g
+fj = {}
+for f in sorted(_g.glob(str(ROOT / "data" / "freshjit" / "*.meta.json"))):
+    m = json.load(open(f)); fj[m["repo"]] = round(100 * m["n_bug_inducing"] / m["n_commits"], 1)
+out["freshjit_defect_rate_pct"] = fj
 json.dump(out, open(R / "paper_numbers.json", "w"), indent=1)
 print(json.dumps(out, indent=1))

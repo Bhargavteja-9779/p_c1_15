@@ -12,7 +12,7 @@ body = re.sub(r"https?://\S+|10\.\d{4,}/\S+|`[^`]*`", " ", body)
 body = re.sub(r"Zenodo(?: record)? \d+", " ", body)   # dataset/record identifiers, not measurements
 pool = set()
 for pat in ["results/**/*.json", "results/*.csv", "results/*.md", "tables/*", "journal_selection/*.csv", "journal_selection/*.md",
-            "journal_selection/turnaround/*.json", "state/frozen_config.json", "literature/*.csv", "literature/*.md"]:
+            "journal_selection/turnaround/*.json", "state/frozen_config.json", "literature/*.csv", "literature/*.md", "data/freshjit/*.meta.json"]:
     for p in glob.glob(os.path.join(ROOT, pat), recursive=True):
         if os.path.isfile(p) and os.path.getsize(p) < 30_000_000:
             for m in re.findall(r"-?\d+\.?\d*(?:e-?\d+)?", open(p, errors="ignore").read()):
