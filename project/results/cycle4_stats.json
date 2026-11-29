@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T01:00:46+00:00",
+ "generated": "2026-11-29T01:28:30+00:00",
  "H14": {
   "n": 26,
   "median_gain_early": 0.056,
@@ -21,7 +21,7 @@
   ],
   "wilcoxon_one_sided_p": 1.2142705136262699e-05,
   "supported": true,
-  "holm_p_over_plan_v9": 2e-05
+  "holm_p_over_plan_v9": 5e-05
  },
  "H15b": {
   "median_rho": -1.0,
@@ -33,7 +33,7 @@
   ],
   "wilcoxon_one_sided_p": 1.6635707896522593e-06,
   "supported": true,
-  "holm_p_over_plan_v9": 0.0
+  "holm_p_over_plan_v9": 1e-05
  },
  "H16": {
   "n": 26,
@@ -45,6 +45,26 @@
   "projects_rec25_gt_0.25": 20,
   "wilcoxon_one_sided_p": 0.0010907649993896484,
   "supported": true,
-  "holm_p_over_plan_v9": 0.00109
+  "holm_p_over_plan_v9": 0.00327
+ },
+ "H17": {
+  "n": 8,
+  "median_gap": 0.0235,
+  "median_v_young": 4.5587,
+  "median_v_old": 0.2564,
+  "median_share_young": 0.1382,
+  "median_rec_young": 0.5959,
+  "median_rec_old": 0.0904,
+  "projects_v_young_gt_v_old": 8,
+  "wilcoxon_one_sided_p": 0.00390625,
+  "supported": true,
+  "holm_p_over_plan_v9": 0.00781
+ },
+ "H17b": {
+  "median_gap_unshuf": 0.0235,
+  "median_gap_shuf": 0.0157,
+  "wilcoxon_one_sided_p": 0.00390625,
+  "supported": true,
+  "holm_p_over_plan_v9": 0.00781
  }
 }

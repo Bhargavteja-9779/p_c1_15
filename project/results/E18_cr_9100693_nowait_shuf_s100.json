@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E18",
+    "project": "cr_9100693",
+    "method": "nowait",
+    "variant": "nowait_shuf",
+    "seed": 100,
+    "split": "criteo",
+    "shuffle_xy": true,
+    "update_every": 788,
+    "warmup": 1972,
+    "gmean": 0.6569316542303687,
+    "r0": 0.7250367341723631,
+    "r1": 0.5952239079616812,
+    "rdiff": 0.1298128262106819,
+    "auc": 0.7202991795927715,
+    "mcc": 0.31684131051115094,
+    "n_eval": 37470,
+    "seconds": 13.2,
+    "n_inspected": 0,
+    "job_id": "E18_cr_9100693_nowait_shuf_s100",
+    "written": "2026-11-29T01:27:21+00:00",
+    "cycle": 4
+  }
+]

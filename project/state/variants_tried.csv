@@ -82,3 +82,4 @@ timestamp,cycle,variant_id,description,data_split_used,metric,value,outcome,note
 2026-11-29T00:31:35+00:00,4,E15_H14,same-commit timing contrast (delay>180 d defects revealed at age 0 vs 180),26 held-out projects seeds 100-101,median AUC gain early/late,0.056/0.0029,H14 supported 26/26 p=1.5e-8,plan_v9
 2026-11-29T01:01:02+00:00,4,E16_H15,plan_v9,26 held-out projects seeds 100-101,see value,adv by drift level 5.85/4.72/3.33/2.26 p=1.2e-5,supported,
 2026-11-29T01:01:02+00:00,4,E17_H16,plan_v9,26 held-out projects seeds 100-101,see value,recovery f10/25/50 0.122/0.2905/0.5181 p=0.0011,supported,
+2026-11-29T01:28:46+00:00,4,E18_H17,"Criteo post-click conversion, 8 campaigns",criteo seeds 100-102,v_young1/v_old7; gap unshuf/shuf,4.5587/0.2564; 0.0235/0.0157,"H17, H17b supported p=0.0039",plan_v9

@@ -1786,6 +1786,33 @@
    "does": "Revisits HumLa: observed-label evaluation, no future normalisation, non-zero SQA inspection time (1-15 days does not substantially compromise validity), 10 GitHub projects",
    "does_not": "Does not decompose the latency cost by commit age or study the decision threshold; inspection = flagged commits only",
    "threat": "MEDIUM for inspection-budget ideas (E9): HITL inspection of flagged commits is prior art"
+  },
+  {
+   "time": "2026-11-29T01:11:35+00:00",
+   "title": "Change with Delayed Labeling: When is it Detectable? (Zliobaite, ICDMW 2010)",
+   "link": "https://doi.org/10.1109/ICDMW.2010.49",
+   "opened": "Crossref metadata + abstract via search",
+   "does": "Analyses when concept change is detectable under delayed labels",
+   "does_not": "No per-age label value measurement; no JIT",
+   "threat": "LOW"
+  },
+  {
+   "time": "2026-11-29T01:11:35+00:00",
+   "title": "Delayed labelling evaluation for data streams (Grzenda, Gomes, Bifet, DMKD 2020)",
+   "link": "https://doi.org/10.1007/s10618-019-00654-y",
+   "opened": "Crossref metadata + abstract snippet",
+   "does": "Evaluation protocol for streams with delayed labels; re-polls predictions before labels arrive",
+   "does_not": "Does not decompose cost by label age",
+   "threat": "LOW-MEDIUM"
+  },
+  {
+   "time": "2026-11-29T01:11:35+00:00",
+   "title": "Stream-based Active Learning with Verification Latency in Non-stationary Environments (Castellani, Schmitt, Hammer, ICANN 2022) - full text read",
+   "link": "https://arxiv.org/abs/2204.06822",
+   "opened": "full text (arXiv v2)",
+   "does": "Active learning under drift with delayed expert labels; PRopagate weights labels by arrival time exp(-lambda dt^2) ('newer labels are less likely to be outdated'); accuracy vs latency",
+   "does_not": "Does not measure label value as a function of age; no volume or drift control; synthetic/UCI streams",
+   "threat": "MEDIUM: assumes recency value that we measure"
   }
  ],
  "claims": [

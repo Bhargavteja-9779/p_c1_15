@@ -1,0 +1,26 @@
+[
+  {
+    "experiment": "E18",
+    "project": "cr_15398570",
+    "method": "oracle_young",
+    "variant": "oracle_young_H1",
+    "seed": 102,
+    "split": "criteo",
+    "shuffle_xy": false,
+    "oracle_H": 1,
+    "update_every": 2701,
+    "warmup": 6753,
+    "gmean": 0.7527867588633168,
+    "r0": 0.7655877793322494,
+    "r1": 0.7401997780244173,
+    "rdiff": 0.025388001307832142,
+    "auc": 0.821744000639228,
+    "mcc": 0.41141638332711045,
+    "n_eval": 128313,
+    "seconds": 37.79,
+    "n_inspected": 0,
+    "job_id": "E18_cr_15398570_oracle_young_H1_s102",
+    "written": "2026-11-29T01:12:30+00:00",
+    "cycle": 4
+  }
+]
