@@ -110,6 +110,14 @@ def simulate(df, method, seed=0, W=90, update_every=100, warmup=500, delay_est="
         tr = np.where(t < T)[0]
         if train_window:   # plan_v10 E21: sliding-window learner (forgetting)
             tr = tr[-train_window:]
+        if insp_policy == "top_old" and insp_budget > 0 and model is not None:   # plan_v12 E26: inspect OLD commits
+            a_all = (T - t[tr]) / DAY
+            pool = tr[(a_all >= 180) & (tf[tr] > T) & ~known_clean[tr]]
+            k_old = int(round(insp_budget * update_every))
+            if len(pool) and k_old > 0:
+                sc = model.predict_proba(X[pool])[:, 1]; sel = pool[np.argsort(-sc)[:k_old]]
+                n_inspected += len(sel); bug = y[sel] == 1
+                tf[sel[bug]] = T; known_clean[sel[~bug]] = True
         found = tf[tr] <= T
         kc = known_clean[tr]
         age = (T - t[tr]) / DAY
@@ -124,6 +132,16 @@ def simulate(df, method, seed=0, W=90, update_every=100, warmup=500, delay_est="
         elif method == "oracle_band":   # plan_v10 E22: true labels only for commits with age in [lo, hi) days
             reveal = (age >= oracle_lo) & (age < oracle_hi)
             Xi, yi, wi = X[tr], np.where(reveal, y[tr], found.astype(int)), np.ones(len(tr))
+        elif method == "oracle_kmatch":   # plan_v12 E25: reveal k_T random false-clean labels in [lo, hi) (hi < 0: any age)
+            fc = (y[tr] == 1) & ~found
+            B4 = [(0, 30), (30, 90), (90, 365), (365, 1e9)]
+            k_T = min(int((fc & (age >= lo_) & (age < hi_)).sum()) for lo_, hi_ in B4)
+            cand = np.where(fc & ((age >= oracle_lo) & (age < oracle_hi) if oracle_hi > 0 else True))[0]
+            lab = found.copy()
+            if k_T > 0 and len(cand):
+                rk = np.random.default_rng(seed * 1000003 + start)
+                lab[rk.choice(cand, min(k_T, len(cand)), replace=False)] = True
+            Xi, yi, wi = X[tr], lab.astype(int), np.ones(len(tr))
         elif method == "nowait":
             Xi, yi, wi = X[tr], found.astype(int), np.ones(len(tr))
         elif method in ("wait", "orb"):
@@ -202,6 +220,8 @@ def simulate(df, method, seed=0, W=90, update_every=100, warmup=500, delay_est="
                         sel = rng_insp.choice(end - start, k, replace=False)
                     elif insp_policy == "top":      # inspect the commits predicted most risky (HumLa-like)
                         sel = np.argsort(-pr)[:k]
+                    elif insp_policy == "top_old":   # handled at update time (old commits), nothing at commit time
+                        sel = np.array([], int)
                     elif insp_policy == "unc":      # inspect the commits closest to the decision threshold
                         sel = np.argsort(np.abs(pr - thr))[:k]
                     else:

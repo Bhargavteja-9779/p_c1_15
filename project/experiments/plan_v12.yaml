@@ -1,0 +1,18 @@
+# plan_v12 — cycle 6 — written 2026-11-29 after blind novelty review 18/25, BEFORE any run below
+# (one smoke test on dev project fabric, seed 0, logged in the journal).
+version: 12
+cycle: 6
+projects: "34 held-out software projects: Cabral test 10, ApacheJIT 8, FreshJIT 8, FreshJIT-2 8"
+seeds: [100, 101]
+experiments:
+  E25_count_matched:
+    construction: "At each update T let k_T = the minimum, over the four age bands [0,30), [30,90), [90,365), [365,inf) days, of the number of false-clean labels in the band. oracle_kmatch reveals k_T randomly chosen false-clean labels from one band (or from any age: random-age baseline); nowait otherwise. Every variant corrects exactly the same number of labels at every update."
+    H25a: "Gap recovered decreases with band: median per-project Spearman(band index, recovery) < 0; one-sided Wilcoxon p < 0.05."
+    H25b: "The youngest band [0,30) recovers more than the random-age baseline; one-sided paired Wilcoxon p < 0.05."
+  E26_equal_budget_inspection:
+    construction: "Base policy ODaSC-kNN-W30 (strongest baseline). Budget: 5% of the commits of each update batch are inspected (true label revealed). 'recent' = HumLa-style: top-risk commits at commit time; 'old' = top-risk commits among those older than 180 days not yet labelled, at update time; 'none' = no inspection. Same number of inspections for recent and old."
+    H26a: "recent > old in ROC-AUC (one-sided paired Wilcoxon over projects p < 0.05)."
+    H26b: "recent > none in G-mean (one-sided paired Wilcoxon p < 0.05)."
+analysis_only:
+  S1_half_life_sensitivity: "Non-linear least-squares fit value = A exp(-ln2 age / h) on all six bands incl. non-positive values (last band midpoint 730 d); per-benchmark medians with 2000-sample bootstrap CIs over projects; reported as a sensitivity analysis of already-seen data (not confirmatory)."
+holm: "over H25a, H25b, H26a, H26b"

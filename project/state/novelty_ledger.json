@@ -1993,7 +1993,24 @@
    },
    "total": 20,
    "note": "After plan_v10/v11: age curve + label half-life (post hoc 48.8 d; confirmed on FreshJIT-2 68.8 d and Criteo 2.57 d, pre-registered), H18a/H19/H20 supported, H18b refuted. Recorded BEFORE blind reviewer.",
-   "blind": null
+   "blind": {
+    "differentiation": 3,
+    "mechanism": 4,
+    "evidence": 4,
+    "breadth": 4,
+    "significance": 3,
+    "total": 18,
+    "fixes": [
+     "count-matched band oracles (diminishing-returns confound of per-label normalisation) + random-age baseline",
+     "per-benchmark half-lives with CIs; nonlinear fit keeping non-positive bands",
+     "realistic equal-budget intervention (inspection of recent vs old commits) vs ODaSC/Wait"
+    ],
+    "extra_prior": [
+     "Valavi et al. 2022 Time and the Value of Data arXiv 2203.09118",
+     "Google Research 2024 learning importance of training data under concept drift"
+    ]
+   },
+   "final_total": 18
   }
  ]
 }
