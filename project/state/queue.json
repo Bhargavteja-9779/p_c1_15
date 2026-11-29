@@ -124051,6 +124051,5270 @@
       "worker": 2,
       "finished": "2026-11-29T02:10:34+00:00",
       "seconds": 7.6
+    },
+    {
+      "id": "E23_fj_sinatra_oracle_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_nowait_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_0_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_7_30_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_30_90_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_90_180_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_180_365_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_365_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_oracle_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_nowait_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_0_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_7_30_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_30_90_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_90_180_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_180_365_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_sinatra_band_365_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_sinatra",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_oracle_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_nowait_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_0_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_7_30_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_30_90_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_90_180_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_180_365_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_365_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_oracle_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_nowait_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_0_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_7_30_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_30_90_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_90_180_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_180_365_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_scrapy_band_365_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_scrapy",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_oracle_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_nowait_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_0_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_7_30_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_30_90_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_90_180_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_180_365_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_365_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_oracle_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_nowait_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_0_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_7_30_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_30_90_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_90_180_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_180_365_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_redis-py_band_365_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_redis-py",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_oracle_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_nowait_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_0_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_7_30_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_30_90_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_90_180_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_180_365_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_365_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_oracle_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_nowait_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_0_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_7_30_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_30_90_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_90_180_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_180_365_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_aiohttp_band_365_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_aiohttp",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_oracle_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_nowait_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_0_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_7_30_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_30_90_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_90_180_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_180_365_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_365_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_oracle_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_nowait_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_0_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_7_30_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_30_90_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_90_180_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_180_365_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_pytest_band_365_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_pytest",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_oracle_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_nowait_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_0_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_7_30_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_30_90_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_90_180_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_180_365_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_365_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_oracle_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_nowait_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_0_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_7_30_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_30_90_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_90_180_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_180_365_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_fastify_band_365_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_fastify",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_oracle_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_nowait_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_0_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_7_30_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_30_90_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_90_180_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_180_365_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_365_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_oracle_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_nowait_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_0_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_7_30_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_30_90_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_90_180_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_180_365_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_black_band_365_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_black",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_oracle_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_nowait_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_0_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_7_30_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_30_90_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_90_180_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_180_365_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_365_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_oracle_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle",
+        "variant": "oracle",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_nowait_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "nowait",
+        "variant": "nowait",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_0_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 7,
+        "variant": "band_0_7",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_7_30_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 30,
+        "variant": "band_7_30",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_30_90_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 30,
+        "oracle_hi": 90,
+        "variant": "band_30_90",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_90_180_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 90,
+        "oracle_hi": 180,
+        "variant": "band_90_180",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_180_365_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 180,
+        "oracle_hi": 365,
+        "variant": "band_180_365",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E23_fj_junit5_band_365_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 365,
+        "oracle_hi": 1000000000.0,
+        "variant": "band_365_inf",
+        "experiment": "E23",
+        "split": "freshjit2",
+        "project": "fj_junit5",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_0_0.25_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_0.25_1_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_1_3_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_3_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_7_14_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_14_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_0_0.25_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_0.25_1_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_1_3_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_3_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_7_14_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_14_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_0_0.25_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_0.25_1_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_1_3_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_3_7_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_7_14_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_10341182_cband_14_inf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_10341182",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_0_0.25_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_0.25_1_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_1_3_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_3_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_7_14_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_14_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_0_0.25_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_0.25_1_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_1_3_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_3_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_7_14_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_14_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_0_0.25_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_0.25_1_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_1_3_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_3_7_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_7_14_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15184511_cband_14_inf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15184511",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_0_0.25_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_0.25_1_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_1_3_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_3_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_7_14_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_14_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_0_0.25_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_0.25_1_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_1_3_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_3_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_7_14_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_14_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_0_0.25_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_0.25_1_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_1_3_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_3_7_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_7_14_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_32368244_cband_14_inf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_32368244",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_0_0.25_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_0.25_1_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_1_3_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_3_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_7_14_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_14_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_0_0.25_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_0.25_1_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_1_3_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_3_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_7_14_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_14_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_0_0.25_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_0.25_1_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_1_3_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_3_7_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_7_14_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_15398570_cband_14_inf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_15398570",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_0_0.25_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_0.25_1_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_1_3_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_3_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_7_14_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_14_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_0_0.25_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_0.25_1_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_1_3_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_3_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_7_14_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_14_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_0_0.25_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_0.25_1_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_1_3_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_3_7_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_7_14_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_28351001_cband_14_inf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_28351001",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_0_0.25_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_0.25_1_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_1_3_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_3_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_7_14_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_14_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_0_0.25_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_0.25_1_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_1_3_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_3_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_7_14_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_14_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_0_0.25_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_0.25_1_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_1_3_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_3_7_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_7_14_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_9100693_cband_14_inf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_9100693",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_0_0.25_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_0.25_1_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_1_3_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_3_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_7_14_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_14_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_0_0.25_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_0.25_1_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_1_3_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_3_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_7_14_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_14_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_0_0.25_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_0.25_1_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_1_3_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_3_7_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_7_14_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_30801593_cband_14_inf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_30801593",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_0_0.25_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_0.25_1_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_1_3_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_3_7_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_7_14_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_14_inf_s100",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 100
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_0_0.25_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_0.25_1_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_1_3_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_3_7_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_7_14_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_14_inf_s101",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 101
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_0_0.25_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0,
+        "oracle_hi": 0.25,
+        "variant": "cband_0_0.25",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_0.25_1_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 0.25,
+        "oracle_hi": 1,
+        "variant": "cband_0.25_1",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_1_3_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 1,
+        "oracle_hi": 3,
+        "variant": "cband_1_3",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_3_7_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 3,
+        "oracle_hi": 7,
+        "variant": "cband_3_7",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_7_14_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 7,
+        "oracle_hi": 14,
+        "variant": "cband_7_14",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
+    },
+    {
+      "id": "E24_cr_29427842_cband_14_inf_s102",
+      "kind": "jit_run",
+      "params": {
+        "method": "oracle_band",
+        "oracle_lo": 14,
+        "oracle_hi": 1000000000.0,
+        "variant": "cband_14_inf",
+        "update_frac": 0.02,
+        "warmup_frac": 0.05,
+        "eval_gap_days": 0,
+        "experiment": "E24",
+        "split": "criteo_age",
+        "project": "cr_29427842",
+        "seed": 102
+      },
+      "status": "pending",
+      "attempts": 0,
+      "cycle": 5,
+      "priority": 3
     }
   ]
 }

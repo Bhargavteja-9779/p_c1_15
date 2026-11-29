@@ -1,0 +1,1218 @@
+[
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 100
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 100
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 101
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_sinatra",
+"seed": 101
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 100
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 100
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 101
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_scrapy",
+"seed": 101
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 100
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 100
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 101
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_redis-py",
+"seed": 101
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 100
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 100
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 101
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_aiohttp",
+"seed": 101
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 100
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 100
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 101
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_pytest",
+"seed": 101
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 100
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 100
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 101
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_fastify",
+"seed": 101
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 100
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 100
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 101
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_black",
+"seed": 101
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 100
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 100
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 100
+},
+{
+"method": "oracle",
+"variant": "oracle",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 101
+},
+{
+"method": "nowait",
+"variant": "nowait",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 0,
+"oracle_hi": 7,
+"variant": "band_0_7",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 7,
+"oracle_hi": 30,
+"variant": "band_7_30",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 30,
+"oracle_hi": 90,
+"variant": "band_30_90",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 90,
+"oracle_hi": 180,
+"variant": "band_90_180",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 180,
+"oracle_hi": 365,
+"variant": "band_180_365",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 101
+},
+{
+"method": "oracle_band",
+"oracle_lo": 365,
+"oracle_hi": 1000000000.0,
+"variant": "band_365_inf",
+"experiment": "E23",
+"split": "freshjit2",
+"project": "fj_junit5",
+"seed": 101
+}
+]

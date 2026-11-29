@@ -158,3 +158,5 @@ def load_criteo(campaign, cache=True):
     if cache:
         d.to_pickle(cp)
     return d
+
+FJ2_PROJECTS = ['sinatra', 'scrapy', 'redis-py', 'aiohttp', 'pytest', 'fastify', 'black', 'junit5']   # plan_v11 FreshJIT-2 (inclusion rule applied in order)
