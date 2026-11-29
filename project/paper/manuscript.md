@@ -6,7 +6,7 @@
 
 ## Abstract
 
-Online just-in-time defect prediction (JIT-SDP) learns from labels that arrive late: a defect-inducing commit is recognised only when a later fix points back at it. Work on this verification latency has proposed label policies, but it has not measured which missing labels cost predictive performance. After a latency-aware weighting method tied the strongest baseline on three benchmarks, we measured instead. Partial oracles reveal true labels only for commits of a given age. They are normalised by, or matched on, the number of wrong labels they correct. We tested this on 34 software projects from four benchmarks, two of them mined for this study after the hypotheses were fixed, and on advertising conversion data. On the first mined benchmark, labels younger than 30 days were 7.8% of the wrong labels yet recovered 0.6264 of the ranking gap to an oracle. Per corrected label they were worth more than labels older than 180 days on 8 of 8 projects. With the number of corrected labels held fixed, the gradient persisted on all four benchmarks. The value of a label decayed roughly exponentially. Its half-life, predicted before mining a second benchmark, was 68.8 days there and 2.57 days for advertising conversions. Destroying temporal structure while keeping every commit's discovery delay removed about two thirds of the latency cost, in a dose-dependent way. Spending a fixed inspection budget on new rather than old commits improved ranking but changed decisions only slightly. Latency in online JIT-SDP costs mostly through the newest labels.
+Online just-in-time defect prediction (JIT-SDP) learns from late labels: a defect-inducing commit is recognised only when a later fix points back at it. Work on this verification latency has proposed label policies but not measured which missing labels cost performance. After a latency-aware weighting method tied the strongest baseline, we measured instead. Partial oracles reveal true labels only for commits of a given age, normalised by or matched on the number of wrong labels corrected. We tested this on 34 software projects from four benchmarks, two of them mined for this study after the hypotheses were fixed, and on advertising conversion data. Confirmatory: on the first mined benchmark, labels younger than 30 days were 7.8% of the wrong labels yet recovered 0.6264 of the ranking gap to an oracle, and per corrected label they were worth more than labels older than 180 days on 8 of 8 projects; on ApacheJIT the young labels held a smaller share (0.3432). The value of a label decayed roughly exponentially, with a half-life of 68.8 days on a second mined benchmark and 2.57 days for advertising conversions, inside pre-registered intervals. Exploratory: with the number of corrected labels held fixed, the gradient persisted on all four benchmarks. Destroying the temporal order of the data while keeping every commit's discovery delay removed about two thirds of the latency cost dose-dependently. Spending an inspection budget on new rather than old commits improved ranking much more than decisions. In most projects, latency costs online JIT-SDP mostly through the newest labels.
 
 ## 1 Introduction
 
@@ -33,23 +33,23 @@ We separate confirmatory evidence, where the hypothesis was fixed before the dat
 1. **A measurement protocol for latency cost.** It has four parts: partial oracles by label age, normalised by the share of wrong labels each corrects; count-matched oracles; a same-defect timing contrast; and a shuffle that destroys temporal structure while keeping each commit's discovery delay (Section 3.4). Code is released.
 2. **Recent labels carry the cost (confirmatory).** On a benchmark mined after the hypothesis was fixed, labels younger than 30 days were worth more per corrected label than labels older than 180 days on 8 of 8 projects. The same held on 8 of 8 advertising campaigns (Tables 6 and 11). With the number of corrected labels held fixed, the age gradient held on all four software benchmarks (exploratory on three of them; Table 7).
 3. **The half-life of a label (confirmatory).** The value of a corrected label falls roughly exponentially with age. The pre-specified log-linear half-life was 68.8 days on a second mined benchmark and 2.57 days on advertising conversions, both inside pre-registered intervals (Table 8, Figure 2).
-4. **Temporal dependence as the main reason (exploratory).** Destroying temporal structure while keeping latency intact removes most of the latency cost and halves the recency advantage, with a dose-response (Tables 9 and 10, Figure 3). A direct drift measure did not explain differences between projects.
-5. **A negative result.** A delayed-feedback weighting method does not beat an ODaSC-inspired baseline on three benchmarks (Table 4).
+4. **Dependence on temporal order (exploratory).** Destroying the temporal order of the data while keeping latency intact removes most of the latency cost and halves the recency advantage, with a dose-response (Tables 9 and 10, Figure 3). A direct drift measure did not explain differences between projects.
+5. **A negative result.** A delayed-feedback weighting method does not beat our ODaSC-inspired re-implementation on three benchmarks (Table 4); the original ODaSC and PBSA were not run.
 6. **FreshJIT.** We release 21 mined repositories with commit-time change metrics and fix-linked discovery times; 16 met the inclusion rules and were used.
 
 ## 2 Related work
 
-**Verification latency in online JIT-SDP.** Cabral et al. (2019) introduced waiting-time labelling and ORB. Cabral and Minku (2023) show that drift combined with latency impairs online JIT-SDP and propose PBSA. Song, Minku and Yao (2023b) study the validity of retrospective evaluation under waiting. ODaSC (Song et al. 2022) relabels low-confidence clean examples. HumLa (Song et al. 2023) and its revisit by Liu et al. (2025) add human inspection of flagged commits. Tian, Song and Su (2026) couple JIT-SDP with code testing. None measures which missing labels carry the predictive cost.
+**Verification latency.** Marrs, Hickey and Black (2010, 2012) studied the impact of latency on online classification under concept drift and the use of time stamps to handle it, and Krempl et al. (2014) list verification latency among the open challenges of stream mining. Kamei et al. (2013) established JIT quality assurance; Tan et al. (2015) studied online defect prediction with a realistic gap between training and test data, and Tabassum et al. (2020) used waiting-time labelling for cross-project online JIT-SDP. Cabral et al. (2019) introduced waiting-time labelling and ORB. Cabral and Minku (2023) show that drift combined with latency impairs online JIT-SDP and propose PBSA. Song, Minku and Yao (2023b) study the validity of retrospective evaluation under waiting. ODaSC (Song et al. 2022) relabels low-confidence clean examples. HumLa (Song et al. 2023) and its revisit by Liu et al. (2025) add human inspection of flagged commits. Tian, Song and Su (2026) couple JIT-SDP with code testing. None measures which missing labels carry the predictive cost.
 
 **Ageing of defect data.** McIntosh and Kamei (2018) find that JIT models' AUC and Brier score "drop considerably one year after being trained" and that the importance of change properties fluctuates. Studies of dormant defects (Chen et al. 2014; Ahluwalia et al. 2019; Falessi et al. 2021) show that long-hidden defects mislabel training data in release-based prediction. Jimenez et al. (2019) show that realistic labelling changes conclusions in vulnerability prediction. Our results are consistent with McIntosh and Kamei's: old labelled data matter little for the current model. We add a measurement of the missing labels themselves.
 
 **Delayed labels and freshness outside software engineering.**
 - *Fraud detection.* Dal Pozzolo et al. (2018) note that "investigators' feedbacks are the most recent supervised information". They train separate classifiers on these feedbacks and on delayed supervised samples.
-- *Conversion-rate prediction.* Chapelle (2014) introduced the weight that LAW uses, and FSIW (Yasui et al. 2020), ES-DFM (Yang et al. 2021), DEFER (Gu et al. 2021), DEFUSE (Chen et al. 2022), ULC (Wang et al. 2023) and Yasui and Kato (2022) refine it. Li et al. (2021) and Gao and Yang (2022) combine models for different delay windows.
+- *Conversion-rate prediction.* Chapelle (2014) introduced the weight that LAW uses, and Ktena et al. (2019), FSIW (Yasui et al. 2020), ES-DFM (Yang et al. 2021), DEFER (Gu et al. 2021), DEFUSE (Chen et al. 2022), ULC (Wang et al. 2023) and Yasui and Kato (2022) refine or reweight it. Li et al. (2021) and Gao and Yang (2022) combine models for different delay windows.
 - *Streams and continual learning.* Csaba et al. (2024) show that accuracy falls with label delay. Castellani et al. (2022) weight labels by arrival time in active learning under latency. Žliobaitė (2010), Grzenda et al. (2020) and Gomes et al. (2022) study detection, evaluation and semi-supervised learning with delayed labels.
 - *Value of data over time.* Valavi et al. (2022) show that the value of training data declines with age.
 
-Together these establish that fresh labels and data matter under drift. Our contribution is not that insight. It is a protocol that measures, for verification latency, how much each missing label is worth by age, with label volume, label identity and temporal structure controlled, and confirmatory tests on data mined after the hypotheses.
+Forgetting mechanisms assume that the value of an example decays with its age: exponential example weighting (Klinkenberg 2004) and fading factors in prequential evaluation build this in. Together these works establish that fresh labels and data matter under drift; the qualitative finding that recent labels matter is therefore not new. Our contribution is not that insight, and the label half-life is an estimate of a decay rate that this literature assumes. It is a protocol that measures, for verification latency, how much each missing label is worth by age, with label volume, label identity and temporal structure controlled, and confirmatory tests on data mined after the hypotheses.
 
 **Recalibration and truncation.** Wang (2026; replication-package record only) compares recalibration with retraining for JIT-SDP on ApacheJIT. The reverse-time estimator we used for LAW comes from nowcasting (Lagakos et al. 1988; Kalbfleisch and Lawless 1989; Höhle and an der Heiden 2014). LAW's weight is a positive-unlabeled label frequency in the sense of Elkan and Noto (2008).
 
@@ -58,9 +58,9 @@ Together these establish that fresh labels and data matter under drift. Our cont
 | Claim | Closest prior work | Difference |
 |---|---|---|
 | Protocol | Delay-window models (Gao and Yang 2022; Li et al. 2021); permutation of streams (Žliobaitė 2010) | Partial oracles by label age with volume normalisation and count matching; same-defect timing contrast; a shuffle that keeps each example's delay |
-| Recent labels carry the cost | Dal Pozzolo et al. 2018; Csaba et al. 2024; Castellani et al. 2022; McIntosh and Kamei 2018 | A quantified per-label measurement under verification latency, confirmed on data mined after the hypothesis |
-| Label half-life | Valavi et al. 2022 (value of data by age) | Half-life of the value of missing labels, predicted and confirmed on new data in two domains |
-| Temporal dependence as mechanism | Cabral and Minku 2023 | Delay-preserving shuffle with dose-response; direct drift measure reported as not explanatory |
+| Recent labels carry the cost (qualitatively known) | Marrs et al. 2010; Dal Pozzolo et al. 2018; Csaba et al. 2024; Castellani et al. 2022; McIntosh and Kamei 2018 | A quantified per-label measurement under verification latency, with volume and identity controls, confirmed on data mined after the hypothesis |
+| Label half-life | Klinkenberg 2004 and fading factors (assumed exponential decay); Valavi et al. 2022 (value of data by age) | A measured decay rate of the value of missing labels, predicted and confirmed on new data in two domains |
+| Dependence on temporal order | Cabral and Minku 2023 | Delay-preserving shuffle with dose-response; direct drift measure reported as not explanatory |
 | LAW does not help | Song et al. 2022 | Negative result on three benchmarks with pre-fixed seeds |
 
 ## 3 Study design
@@ -148,7 +148,9 @@ Every hypothesis was committed to a versioned plan before the runs that test it,
 
 Seeds 100–104 (100–102 or 100–101 for controls) were fixed before any run. The seed SD of G-mean is about 0.003, so the effective sample is the number of projects.
 
-Tests are paired Wilcoxon signed-rank tests over projects, one-sided where pre-registered, with Holm correction within each plan. With 8 projects the smallest attainable p is 0.0039. The five confirmatory tests (H10, H17, H22, H23, H24) remain below 0.05 after Holm correction over these five. Exploratory results are reported with their raw p-values and should be read as such.
+Tests are paired Wilcoxon signed-rank tests over projects, one-sided where pre-registered, with Holm correction within each plan. With 8 projects the smallest attainable p is 0.0039. The confirmatory tests with p-values (H10, H17, H17b, H22, H24; each p = 0.0039 with 8 units) remain below 0.05 after Holm correction over these five (0.0195); H23 is an interval prediction without a p-value. Across the study about 30 hypotheses were tested in 13 plans, several of them written after internal reviews of earlier results, and exploratory tests pool projects from different benchmarks without modelling benchmark clustering. Exploratory results are reported with raw p-values and should be read as such.
+
+The confirmatory tests use the value per corrected label v, which assumes that recovery grows linearly with the number of corrected labels. If returns diminish, v favours small bands, and the young bands are small. The count-matched analysis (Table 7) does not rely on this assumption and shows the same gradient, but it was run on projects that had already been analysed. The confirmatory age-curve and half-life results are therefore conditional on approximately linear returns.
 
 **Table 3. Hypothesis register (pre-registered tests; confirmatory = data untouched when the hypothesis was written).**
 
@@ -156,6 +158,10 @@ Tests are paired Wilcoxon signed-rank tests over projects, one-sided where pre-r
 |---|---|---|---|
 | H1 LAW beats best baseline by ≥ 0.02 | Cabral test | confirmatory | refuted |
 | H6 replication | ApacheJIT; FreshJIT | confirmatory | refuted (ties) |
+| H2 policy differences are mostly operating-point differences | dev | exploratory | supported |
+| H3 rate-matching threshold | dev | exploratory | refuted |
+| H7, H8 uncertainty-based inspection; inspection gain > policy spread | dev | exploratory | refuted |
+| H9a, H9b threshold gain per policy; spread < gain | ApacheJIT | exploratory | refuted; narrowly supported |
 | H5 young-30 recovers ≥ 0.5, old-180 ≤ 0.2 | Cabral test / ApacheJIT / FreshJIT | exploratory / confirmatory / confirmatory | supported / refuted / supported |
 | H10 per-label value young-30 > old-180 | FreshJIT | confirmatory | supported (8/8) |
 | H11 commit density explains share | 26 projects | exploratory | refuted |
@@ -172,10 +178,13 @@ Tests are paired Wilcoxon signed-rank tests over projects, one-sided where pre-r
 | H21 age curve | 26 projects | exploratory | supported |
 | H22, H23 age curve; half-life in 20–120 days | FreshJIT-2 | confirmatory | supported |
 | H24 Criteo age curve; half-life < 7 days | Criteo | confirmatory | supported |
-| H25a, H25b count-matched gradient; young > random | 34 projects | exploratory (FreshJIT-2 part confirmatory in data) | supported |
+| H25a, H25b count-matched gradient; young > random | 34 projects | exploratory | supported |
 | H26a, H26b equal-budget inspection | 34 projects | exploratory | supported (small effect) |
 | H27, H28 drift measure predicts advantage | 31 projects | exploratory | refuted |
+| H29 drift per day larger for Criteo | Criteo, software | descriptive only | not tested |
 | H30 20% budget, effort-aware recall | 34 projects | exploratory | refuted |
+
+There is no H4. Experiment identifiers (E0–E28) map to job specifications in `experiments/specs/` and are listed in the README.
 
 ## 4 What did not work: the latency-aware weighting
 
@@ -183,7 +192,7 @@ Tests are paired Wilcoxon signed-rank tests over projects, one-sided where pre-r
 
 | Benchmark | LAW G-mean | ODaSC-kNN-W30 G-mean | Difference | Paired t-interval | Verdict |
 |---|---|---|---|---|---|
-| Cabral test (10) | 0.6961 | 0.6952 | 0.0009 | [-0.0111, 0.013] | equivalent within ±0.02 |
+| Cabral test (10) | 0.6961 | 0.6952 | 0.0009 | [-0.0111, 0.013] | equivalent within ±0.02 (TOST at α = 0.025 per side; margin repurposed, Appendix A) |
 | ApacheJIT (8) | 0.7259 | 0.7207 | 0.0052 | [-0.0272, 0.0376] | not distinguishable |
 | FreshJIT (8) | 0.685 | 0.6967 | -0.0117 | [-0.0254, 0.0019] | not distinguishable |
 
@@ -196,7 +205,7 @@ Tests are paired Wilcoxon signed-rank tests over projects, one-sided where pre-r
 
 **Delays doubled.** LAW and ODaSC-kNN did not differ (−0.0077, Holm p = 0.2109).
 
-**Threshold.** The latency-corrected threshold mattered mainly for the policy that keeps the newest negatives at face value (Table 5). On FreshJIT the oracle, which keeps the fixed threshold, had a lower G-mean (0.6623) than the thresholded policies but the highest ROC-AUC (0.8103 against 0.7714 for LAW). Decision metrics are dominated by the operating point, in line with Wang (2026). The cost that no label policy recovered was in the ranking.
+**Threshold.** The latency-corrected threshold mattered mainly for the policy that keeps the newest negatives at face value (Table 5). On FreshJIT the oracle, which keeps the fixed threshold, had a lower G-mean (0.6623) than the thresholded policies but the highest ROC-AUC (0.8103 against 0.7714 for LAW). Decision metrics are dominated by the operating point; the replication-package record of Wang (2026) addresses the same recalibration question. The cost that no label policy recovered was in the ranking.
 
 **Table 5. Effect of the latency-corrected threshold on ApacheJIT (thresholded minus fixed-0.5 G-mean).**
 
@@ -323,7 +332,7 @@ Software bands 1–6: 0–7, 7–30, 30–90, 90–180, 180–365 days and over 
 - **Budget sweep.** Median ROC-AUC rose with the budget only when it was spent on new commits: 0.782 without inspection, 0.7843, 0.7964 and 0.8013 at 1%, 10% and 20%, against 0.7816, 0.7845 and 0.7845 for old commits.
 - **Decisions.** At 20%, effort-aware recall at 20% of changed lines did not separate new from old inspections (0.1508 against 0.1334, p = 0.5), and the median G-mean gain was 0.0088 (H30 refuted).
 
-The ranking benefit of buying recent labels is clear. The decision benefit is modest.
+This confirms the design choice of HumLa (Song et al. 2023), which inspects new flagged commits, rather than being a new finding: the benefit shown is for ranking; for decisions it is small.
 
 **Fast feedback (H16).** If a random fraction of all defects were found within a week, the share of the latency cost recovered would be 0.122, 0.2905 and 0.5181 for 10%, 25% and 50%.
 
@@ -343,7 +352,9 @@ These checks transfer to any setting with late, one-sided labels, such as fraud 
 - **Half-life estimator.** The value depends on the estimator: 18.27 to 68.8 days for software and 1.61 to 2.57 for Criteo across the estimators in Appendix B. The pre-registered intervals were wide, and the ratio v is unstable when the oracle gap is small. The count-matched results (Table 7) avoid the ratio.
 - **Mechanism.** The shuffles show dependence on temporal structure, not drift specifically. A direct drift measure failed (H27, H28), and the drift-free residual is unexplained (H18b).
 - **Baselines.** The ODaSC baseline is ODaSC-inspired (kNN instead of DenStream, LightGBM instead of a Hoeffding-tree ensemble), and PBSA was not included. Both affect Section 4 only.
+- **Label precision.** We did not hand-check a sample of FreshJIT fix commits, so the precision of the keyword-plus-SZZ labels is unknown; this, the untuned simulation settings and the re-implemented baselines limit how far the findings generalise.
 - **Simulation settings.** We used one LightGBM configuration plus logistic regression and a sliding window. Warm-up (500 commits), retraining interval (100 commits) and the 365-day scoring cutoff were not varied. Late discoveries outside the cutoff probably understate the old-label share.
+- **Censoring in the controls.** The delay-preserving shuffle moves the right-truncation at the end of each stream along with the commits, so early long-delay defects moved late may never be discovered within the stream. Criteo streams are scored to their end, so conversions after the data end are missing from the final labels near the end.
 - **Oracle idealisation.** Inspections reveal final labels instantly, and fast feedback is simulated at random.
 - **Same pipeline.** All mined data come from our own mining script, and all results come from one simulation code base.
 - **Statistics.** About 30 hypotheses across 13 plans were tested with Holm correction within plans. With 8 projects per confirmatory test, p = 0.0039 is the smallest attainable value.
@@ -360,14 +371,14 @@ Most of this depends on temporal structure. The practical lever is to obtain rec
 ## Declarations
 
 - **Data availability.**
-  - Cabral et al. (Zenodo 2591761, licence "other-open") and ApacheJIT (Zenodo 5907847) are public.
+  - Cabral et al. (Zenodo 2591761, CC BY-SA 3.0 per its `License.txt`; derived results are shared under the same terms) and ApacheJIT (Zenodo 5907847) are public.
   - Criteo attribution data (CC BY-NC-SA 4.0) must be downloaded by the reader with `scripts/get_criteo.py`; the study's file is identified by its sha256.
   - FreshJIT (`data/freshjit/`) contains commit hashes, change metrics, labels and discovery times derived from 21 public repositories (each under its own open-source licence; repository and HEAD recorded per project). Author identities are not included.
   - All per-run results are in `results/raw_results.jsonl`.
 - **Code availability.** To be completed by the authors (repository URL and archive DOI).
 - **Compute.** CPU only; ledger in `state/budget.json`.
 - **Use of AI assistance.** The journal choice, literature search, code, data mining, experiments, analyses and this draft were produced by an AI research agent (Claude, Anthropic) running an autonomous research protocol. Every number was traced to a result file by `scripts/audit_numbers.py`. Reference metadata were checked against Crossref or the authors' pages; works read only as abstracts are marked in `state/novelty_ledger.json`. The authors must state what they verified themselves.
-- **Ethics.** Only public data were used; repository mining records commit metadata without author identities; no human participants.
+- **Ethics.** Only public data were used and there were no human participants. FreshJIT omits author names and e-mail addresses, but its commit hashes link back to public commits and therefore to identifiable authors; we use them only to make the data reproducible.
 - **Funding, competing interests, author contributions.** To be completed by the authors.
 
 ## Appendix A: plan deviations
@@ -439,13 +450,21 @@ Share of training negatives that are truly defect-inducing, averaged over update
 - Jimenez, M., Rwemalika, R., Papadakis, M., Sarro, F., Le Traon, Y., Harman, M. (2019). The importance of accounting for real-world labelling when predicting software vulnerabilities. ESEC/FSE 2019. https://doi.org/10.1145/3338906.3338941
 - Kalbfleisch, J. D., Lawless, J. F. (1989). Inference based on retrospective ascertainment. JASA. https://doi.org/10.1080/01621459.1989.10478780
 - Keshavarz, H., Nagappan, M. (2022). ApacheJIT: a large dataset for just-in-time defect prediction. MSR 2022. Data: https://doi.org/10.5281/zenodo.5907847
+- Kamei, Y., Shihab, E., Adams, B., Hassan, A. E., Mockus, A., Sinha, A., Ubayashi, N. (2013). A large-scale empirical study of just-in-time quality assurance. IEEE Transactions on Software Engineering 39(6). https://doi.org/10.1109/TSE.2012.70
+- Klinkenberg, R. (2004). Learning drifting concepts: example selection vs. example weighting. Intelligent Data Analysis 8(3). https://doi.org/10.3233/IDA-2004-8305
+- Krempl, G., Žliobaitė, I., Brzeziński, D., Hüllermeier, E., Last, M., Lemaire, V., et al. (2014). Open challenges for data stream mining research. ACM SIGKDD Explorations 16(1). https://doi.org/10.1145/2674026.2674028
+- Ktena, S. I., Tejani, A., Theis, L., Myana, P. K., Dilipkumar, D., Huszár, F., et al. (2019). Addressing delayed feedback for continuous training with neural networks in CTR prediction. RecSys 2019. https://doi.org/10.1145/3298689.3347002
 - Lagakos, S. W., Barraj, L. M., De Gruttola, V. (1988). Nonparametric analysis of truncated survival data, with application to AIDS. Biometrika. https://doi.org/10.1093/biomet/75.3.515
 - Li, H., Pan, F., Ao, X., Yang, Z., Lu, M., Pan, J., Liu, D., Xiao, L., He, Q. (2021). Follow the prophet: accurate online conversion rate prediction in the face of delayed feedback. SIGIR 2021. https://doi.org/10.1145/3404835.3463045
 - Liu, X., Zhou, Y., Tang, Y., Qian, J., Zhou, Y. (2025). Human-in-the-loop online just-in-time software defect prediction: what have we achieved and what do we still miss? Science of Computer Programming 244:103296. https://doi.org/10.1016/j.scico.2025.103296
+- Marrs, G. R., Hickey, R. J., Black, M. M. (2010). The impact of latency on online classification learning with concept drift. KSEM 2010. https://doi.org/10.1007/978-3-642-15280-1_42
+- Marrs, G., Black, M., Hickey, R. (2012). The use of time stamps in handling latency and concept drift in online learning. Evolving Systems. https://doi.org/10.1007/s12530-012-9055-4
 - McIntosh, S., Kamei, Y. (2018). Are fix-inducing changes a moving target? A longitudinal case study of just-in-time defect prediction. IEEE Transactions on Software Engineering 44(5). https://doi.org/10.1109/TSE.2017.2693980
 - Song, L., Li, S., Minku, L. L., Yao, X. (2022). A novel data stream learning approach to tackle one-sided label noise from verification latency (ODaSC). IJCNN 2022. https://doi.org/10.1109/IJCNN55064.2022.9891911
 - Song, L., Minku, L. L., Teng, X., Yao, X. (2023). A practical human labeling method for online just-in-time software defect prediction (HumLa). ESEC/FSE 2023. https://doi.org/10.1145/3611643.3616307
 - Song, L., Minku, L. L., Yao, X. (2023b). On the validity of retrospective predictive performance evaluation procedures in just-in-time software defect prediction. Empirical Software Engineering. https://doi.org/10.1007/s10664-023-10341-8
+- Tabassum, S., Minku, L. L., Feng, D., Cabral, G. G., Song, L. (2020). An investigation of cross-project learning in online just-in-time software defect prediction. ICSE 2020. https://doi.org/10.1145/3377811.3380403
+- Tan, M., Tan, L., Dara, S., Mayeux, C. (2015). Online defect prediction for imbalanced data. ICSE 2015 (SEIP). https://doi.org/10.1109/ICSE.2015.139
 - Tian, D., Song, L., Su, X. (2026). Just-in-time quality assurance with assistance of automated defect prediction and code testing. ACM TOSEM. https://doi.org/10.1145/3779653
 - Valavi, E., Hestness, J., Ardalani, N., Iansiti, M. (2022). Time and the value of data. arXiv:2203.09118 (Harvard Business School Working Paper 21-016). https://arxiv.org/abs/2203.09118
 - Wang, F. (2026). Replication package for "Recalibration vs. retraining for just-in-time defect prediction under limited and delayed labels: a multi-source empirical study" (dataset and software record). Zenodo. https://doi.org/10.5281/zenodo.24527309

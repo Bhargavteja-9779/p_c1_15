@@ -28,10 +28,10 @@ def git(repo, *args):
 def is_src(path):
     return os.path.splitext(path)[1].lower() in SRC_EXT
 
-def read_log(repo):
+def read_log(repo, rev="HEAD"):
     """Return list of commits (oldest first) with numstat."""
     fmt = "%x00%H%x01%an%x01%ae%x01%at%x01%s"
-    txt = git(repo, "log", "--no-merges", "--no-renames", "--numstat", f"--format={fmt}", "HEAD")
+    txt = git(repo, "log", "--no-merges", "--no-renames", "--numstat", f"--format={fmt}", rev)
     commits = []
     for block in txt.split("\x00")[1:]:
         lines = block.split("\n")
@@ -105,7 +105,7 @@ def szz_one(args):
     return h, sorted(out)
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("repo"); ap.add_argument("--workers", type=int, default=3); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("repo"); ap.add_argument("--workers", type=int, default=3); ap.add_argument("--rev", default="HEAD", help="commit to mine (use the HEAD recorded in *.meta.json to re-mine exactly)"); a = ap.parse_args()
     name = a.repo.split("/")[1]; os.makedirs(OUT, exist_ok=True); os.makedirs(RAW, exist_ok=True)
     out_csv = os.path.join(OUT, f"{name}.csv")
     if os.path.exists(out_csv):
@@ -114,8 +114,8 @@ def main():
     if not os.path.exists(repo):
         r = subprocess.run(["git", "clone", "-q", "--bare", f"https://github.com/{a.repo}.git", repo], capture_output=True, text=True)
         if r.returncode: print("clone failed", r.stderr[-300:]); sys.exit(2)
-    head = git(repo, "rev-parse", "HEAD").strip()
-    commits = read_log(repo)
+    head = git(repo, "rev-parse", a.rev).strip()
+    commits = read_log(repo, head)
     df = metrics(commits)
     fixes = [(repo, c["h"], [f[0] for f in c["files"] if is_src(f[0])]) for c in commits if FIX_RE.search(c["msg"])]
     fixes = [f for f in fixes if 0 < len(f[2]) <= MAX_FIX_FILES]
@@ -131,7 +131,7 @@ def main():
     df.drop(columns=["author"]).to_csv(out_csv, index=False)
     meta = dict(repo=a.repo, head=head, n_commits=len(df), n_fix=int(df.fix.sum()), n_fix_blamed=len(fixes),
                 n_bug_inducing=int(df.y.sum()), years=round((df.t.max() - df.t.min()) / 86400 / 365.25, 2),
-                fix_regex=FIX_RE.pattern, max_fix_files=MAX_FIX_FILES, seconds=round(time.time() - t0, 1))
+                fix_regex=FIX_RE.pattern, mined_utc=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), max_fix_files=MAX_FIX_FILES, seconds=round(time.time() - t0, 1))
     json.dump(meta, open(os.path.join(OUT, f"{name}.meta.json"), "w"), indent=1); print(json.dumps(meta))
 
 if __name__ == "__main__":
