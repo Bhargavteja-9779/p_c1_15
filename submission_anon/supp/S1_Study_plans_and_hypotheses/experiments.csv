@@ -1,0 +1,27 @@
+experiment,description
+E0,"Development tuning of all label policies (4 development projects, seeds 0-2)"
+E1,Frozen comparison on the 10 Cabral test projects
+E2,Ablation of LAW components
+E3,Discovery delays doubled
+E7,"Age decomposition (young/old partial oracles), Cabral test and ApacheJIT"
+E8,Frozen comparison replicated on ApacheJIT
+E9,Inspection policies on development projects
+E10,"Latency-corrected threshold vs fixed threshold, ApacheJIT"
+E11,Age decomposition on FreshJIT
+E12,Frozen comparison on FreshJIT
+E13,Delay-preserving shuffle (full)
+E14,Age decomposition with logistic regression
+E15,Same-defect timing contrast
+E16,Graded (block) shuffle
+E17,Simulated fast feedback
+E18,Criteo decomposition and shuffle
+E19,Second-half scoring
+E20,Timing contrast on shuffled data
+E21,Sliding-window learner
+E22,"Six-band age curve, 26 projects"
+E23,"Six-band age curve, FreshJIT-2"
+E24,"Six-band age curve, Criteo"
+E25,Count-matched band oracles
+E26,Equal-budget inspection (5%)
+E27,Young/old oracles on FreshJIT-2
+E28,Inspection budget sweep

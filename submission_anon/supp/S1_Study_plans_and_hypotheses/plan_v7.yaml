@@ -1,0 +1,19 @@
+version: 7
+cycle: 3
+control:
+  name: "drift-destroying shuffle (shuffle_xy)"
+  procedure: >
+    Within each project, permute the rows of (X, y) with a seeded permutation while keeping the commit time grid t.
+    Each moved commit keeps its own discovery delay: t_found_new[i] = t[i] + (t_found[j] - t[j]) for the commit j
+    placed at position i (inf stays inf). Latency, class balance and the delay distribution are preserved; any
+    temporal drift in P(X, y) is destroyed.
+experiments:
+  E13_mechanism_shuffle:
+    projects: "all 26 held-out projects (Cabral test 10, ApacheJIT 8, FreshJIT 8)"
+    seeds: [100, 101, 102]
+    variants: [oracle, nowait, oracle_young_H30, oracle_old_H180]   # each with shuffle_xy=True
+    reference: "the unshuffled E7/E11 runs with the same seeds"
+hypotheses:
+  H12 (mechanism): "Let adv = v_young30 - v_old180, where v = recovery / share of false-clean labels corrected (model-free counts on the same, shuffled or unshuffled, data). Pooled over the 26 projects, median adv under shuffle is at most half of median adv without shuffle, and the paired one-sided Wilcoxon (adv_unshuffled > adv_shuffled) over projects has p < 0.05."
+  H12b: "Under shuffle, the nowait->oracle AUC gap itself shrinks (paired one-sided Wilcoxon, p < 0.05): latency costs less without drift."
+interpretation: "If H12 holds, recent labels matter because they describe the current concept. If not, the recency advantage is not explained by drift and we say so."

@@ -1,0 +1,110 @@
+{
+ "generated": "2026-11-29T11:19:04+00:00",
+ "H25a": {
+  "n": 34,
+  "median_rho": -1.0,
+  "median_recovery_by_band": {
+   "km_0_30": 0.2825,
+   "km_30_90": 0.1277,
+   "km_90_365": 0.028,
+   "km_365_inf": 0.0129
+  },
+  "wilcoxon_one_sided_p": 8.345563757609609e-08,
+  "supported": true,
+  "by_benchmark_median_rho": {
+   "apachejit": -1.0,
+   "cabral_test": -1.0,
+   "freshjit": -1.0,
+   "freshjit2": -1.0
+  },
+  "holm_p": 0.0
+ },
+ "H25b": {
+  "median_recovery_young": 0.2825,
+  "median_recovery_random_age": 0.1023,
+  "projects_young_gt_random": 32,
+  "wilcoxon_one_sided_p": 1.9208528101444244e-09,
+  "supported": true,
+  "holm_p": 0.0
+ },
+ "H26a": {
+  "n": 34,
+  "median_auc": {
+   "odasc_W30_none": 0.782,
+   "odasc_W30_old5": 0.7825,
+   "odasc_W30_recent5": 0.7904
+  },
+  "mean_auc": {
+   "odasc_W30_none": 0.7767,
+   "odasc_W30_old5": 0.7786,
+   "odasc_W30_recent5": 0.7844
+  },
+  "projects_recent_gt_old": 30,
+  "wilcoxon_one_sided_p": 2.601882442831993e-08,
+  "supported": true,
+  "holm_p": 0.0
+ },
+ "H26b": {
+  "mean_gmean": {
+   "odasc_W30_none": 0.7047,
+   "odasc_W30_old5": 0.7047,
+   "odasc_W30_recent5": 0.7086
+  },
+  "mean_gain_recent_vs_none": 0.0039,
+  "projects_recent_gt_none": 28,
+  "wilcoxon_one_sided_p": 7.51122715882957e-05,
+  "supported": true,
+  "mean_gain_old_vs_none": 0.0,
+  "holm_p": 8e-05
+ },
+ "S1_half_life_nls": {
+  "apachejit": {
+   "n": 8,
+   "median_days": 20.53,
+   "boot_ci95": [
+    4.36,
+    78.48
+   ]
+  },
+  "cabral_test": {
+   "n": 10,
+   "median_days": 11.88,
+   "boot_ci95": [
+    10.1,
+    22.36
+   ]
+  },
+  "criteo": {
+   "n": 8,
+   "median_days": 1.61,
+   "boot_ci95": [
+    1.03,
+    1.99
+   ]
+  },
+  "freshjit": {
+   "n": 8,
+   "median_days": 24.51,
+   "boot_ci95": [
+    10.13,
+    57.3
+   ]
+  },
+  "freshjit2": {
+   "n": 8,
+   "median_days": 35.63,
+   "boot_ci95": [
+    14.78,
+    142.59
+   ]
+  },
+  "all_software": {
+   "n": 34,
+   "median_days": 18.27,
+   "boot_ci95": [
+    12.03,
+    35.59
+   ]
+  }
+ }
+}

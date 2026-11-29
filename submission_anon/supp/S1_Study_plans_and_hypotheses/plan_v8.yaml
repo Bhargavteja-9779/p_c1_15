@@ -1,0 +1,10 @@
+version: 8
+cycle: 3
+experiments:
+  E14_second_learner:
+    learner: "lr (StandardScaler + LogisticRegression C=1, class-balanced sample weights; same protocol)"
+    projects: "all 26 held-out projects (Cabral test 10, ApacheJIT 8, FreshJIT 8)"
+    seeds: [100, 101, 102]
+    variants: [oracle, nowait, oracle_young_H30, oracle_old_H180]
+hypotheses:
+  H13: "With logistic regression, per-label value v_young30 > v_old180 on at least 20 of 26 projects and paired one-sided Wilcoxon over the 26 projects p < 0.05. Projects where the LR oracle gap is <= 0.005 AUC are reported but excluded (ratio undefined in practice)."
