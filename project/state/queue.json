@@ -87446,12 +87446,14 @@
         "project": "cr_10341182",
         "seed": 100
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 4,
       "priority": 4,
       "started": "2026-11-29T00:59:54+00:00",
-      "worker": 1
+      "worker": 1,
+      "finished": "2026-11-29T01:01:02+00:00",
+      "seconds": 67.4
     },
     {
       "id": "E18_cr_10341182_oracle_old_H7_shuf_s100",
@@ -87645,10 +87647,12 @@
         "project": "cr_10341182",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T01:01:02+00:00",
+      "worker": 1
     },
     {
       "id": "E18_cr_10341182_oracle_s102",

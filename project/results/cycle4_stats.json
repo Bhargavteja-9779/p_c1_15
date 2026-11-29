@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:31:19+00:00",
+ "generated": "2026-11-29T01:00:46+00:00",
  "H14": {
   "n": 26,
   "median_gain_early": 0.056,
@@ -9,5 +9,42 @@
   "wilcoxon_one_sided_p": 1.4901161193847656e-08,
   "supported": true,
   "holm_p_over_plan_v9": 0.0
+ },
+ "H15": {
+  "n": 26,
+  "median_rho": -1.0,
+  "median_adv_by_level": [
+   5.8481,
+   4.7161,
+   3.3251,
+   2.2562
+  ],
+  "wilcoxon_one_sided_p": 1.2142705136262699e-05,
+  "supported": true,
+  "holm_p_over_plan_v9": 2e-05
+ },
+ "H15b": {
+  "median_rho": -1.0,
+  "median_gap_by_level": [
+   0.076,
+   0.069,
+   0.0419,
+   0.0266
+  ],
+  "wilcoxon_one_sided_p": 1.6635707896522593e-06,
+  "supported": true,
+  "holm_p_over_plan_v9": 0.0
+ },
+ "H16": {
+  "n": 26,
+  "median_recovery": {
+   "f10": 0.122,
+   "f25": 0.2905,
+   "f50": 0.5181
+  },
+  "projects_rec25_gt_0.25": 20,
+  "wilcoxon_one_sided_p": 0.0010907649993896484,
+  "supported": true,
+  "holm_p_over_plan_v9": 0.00109
  }
 }
