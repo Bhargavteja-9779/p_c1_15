@@ -1,56 +1,59 @@
 # HANDOFF — read this first
-*Auto-generated 2026-11-28T22:39:04+00:00 by scripts/write_handoff.py*
+*Auto-generated 2026-11-29T12:29:46+00:00 by scripts/write_handoff.py*
 
 ## Where we are
-- **Status:** FINISHED   **Cycle:** 2 / 12   **Phase:** HONEST_EXIT   **Pivots:** 0 / 3
-- **Step:** cycle 2 complete; honest exit
-- **Last action:** Review round 1 (3x major), round-1 analyses, manuscript revised, audit 0 unmatched, FINAL_REPORT.md written
-- **NEXT ACTION:** None automatically. Human: see FINAL_REPORT.md 'What a human needs to do' (fresh data for cycle 3, deferred baselines, remove third-party full texts before release, declarations). To resume the loop set state/agent_state.json status=RUNNING.
+- **Status:** PAUSED_FOR_OWNER   **Cycle:** 7 / 12   **Phase:** PLATEAU   **Pivots:** 0 / 3
+- **Step:** cycle 7 complete; novelty plateau (blind 16/25)
+- **Last action:** review round 2 (6/6/6 major), final blind novelty 16/25, FINAL_REPORT.md updated
+- **NEXT ACTION:** Owner decision (FINAL_REPORT.md): (1) finish the paper with round-2 writing fixes, (2) override pivot rule for a new topic, (3) release hygiene. To resume experiments set status RUNNING.
 
 - **Selected journal:** JKSU-CIS (Springer Nature, ISSN 1319-1578, IF 6.4 2025; turnaround median 71–74 d, marginal)
 - **Topic:** Verification-latency-aware online JIT-SDP: latency-aware weighting (LAW) of provisionally-clean commits
 - **Hypothesis:** LAW beats the best tuned waiting-time baseline by >=0.02 G-mean on 10 held-out projects (Holm p<0.05)
 
 ## Running right now
-- Queue (full): {'done': 2562}; running jobs: none
+- Queue (full): {'done': 6978}; running jobs: none
 - Processes: `none`
-- Heartbeat age: 12383s
+- Heartbeat age: 388s
 
 ## Compute
-- Cycle 2: 11.87 h / 15 h   Global: 26.91 h / 120 h (CPU-hours; machine has no GPU)
+- Cycle 7: 3.16 h / 15 h   Global: 46.99 h / 120 h (CPU-hours; machine has no GPU)
 
 ## Gate status (Section 7)
 | Gate | Status | Evidence |
 |---|---|---|
 | G1 | pass (marginal; caveat stated) | journal_selection/selected_journal.md — median 71 d (12 m) / 74 d (24 m); 2025 quartile UNVERIFIED |
 | G2 | pass | state/novelty_ledger.json: 48 papers opened, 100 queries; claim table C1-C4 in paper/manuscript.md Sec. 2; closest work (ODaSC, HumLa/Liu 2025, Csaba 2024, Zenodo 24527309) addressed |
-| G3 | fail | state/novelty_ledger.json scores: self 12/25, blind reviewer 13/25 -> 12 (dimensions below 3: mechanism 2, significance 2, differentiation 2 self) |
+| G3 | fail | Blind novelty trajectory 12, 16, 17, 18, 17, 16 (cycles 2-7); final 16/25 (self 18); differentiation and significance capped at 3 by all reviewers |
 | G4 | pass (caveat) | All baselines run under the same prequential protocol with equal dev tuning budget (44 configs, state/frozen_config.json). Published ORB mean G-mean 63.02% (Cabral et al. 2019 table, Hoeffding-tree OOB base) vs our ORB-W90 0.6584 on 10 test projects (LightGBM base); ODaSC is a kNN re-implementation, not compared with published per-project numbers |
-| G5 | fail | E1 LAW vs ODaSC-W30 +0.0009 CI [-0.0086,0.0114]; E8 (ApacheJIT) +0.0052 CI [-0.0208,0.0295]; results/statistics.json |
-| G6 | fail (borderline) | E2 complete: threshold 0.0798, model prior 0.023, weighting 0.019, Lagakos estimator only 0.0026 (Holm p=0.0195) - detectable but practically negligible |
-| G7 | pass (limitation stated) | C2 holds on Cabral-test and ApacheJIT; C3 (H5) holds on Cabral-test only, failure on ApacheJIT stated in paper Sec. 6.3 and 8; E3 delay x2 robustness reported |
+| G5 | fail (method claim); re-scoped empirical claims supported on untouched data | LAW vs ODaSC-kNN tie on 3 benchmarks (results/statistics.json, cycle3_stats.json). Pre-registered confirmatory empirical findings on untouched data: H10 (FreshJIT 8/8, p=0.0039), H22/H23 (FreshJIT-2), H17/H24 (Criteo) |
+| G6 | fail (borderline) for LAW; decomposition controls all reported | E2: estimator +0.0026 |
+| G7 | pass | 34 software projects in 4 benchmarks + Criteo; 2 learners + sliding window |
 | G8 | pass | tests/test_no_future.py (future discoveries do not change past predictions); dev/test split by project; features commit-time |
-| G9 | pass | results/reproduce_check_fresh_clone.json: fresh clone + Zenodo download + README; 97/97 re-run jobs identical; tests pass |
-| G10 | fail | review/round_1.md: R1 5/10 major, R2 5/10 major, R3 6/10 major; writing concerns addressed in manuscript, evidence concerns partly answered from existing results (results/round1_analyses.json), 3 experiment groups deferred |
-| G11 | pass | scripts/audit_numbers.py after round-1 revision: 732 numbers, 0 unmatched (results/audit_report.md) |
+| G9 | pass (E0-E10); partial for cycles 3-7 | results/reproduce_check_fresh_clone.json 97/97 (E0-E10, D1); cycle 3-7 jobs not yet in the fresh-clone check (review round 2, R3.2) |
+| G10 | fail | review/round_1.md (5,5,6 major); review/round_2.md (6,6,6 major) |
+| G11 | pass | scripts/audit_numbers.py: 772 numbers, 0 unmatched |
 
 ## Last 10 decisions
-- 2026-11-25T10:19:45+00:00: Consolidated on lineage claude/zealous-lamport-bjc4um (latest, 73 commits: E0 done, plan_v3 frozen, E1 done). Fast-forwarded working branch claude/dreamy-fermat-7983nm to it. Branches zen-cray (cycle-2 JKSU benchmark, owner directive), keen-edison and magical-bardeen were parallel forks from the same handoff and are NOT merged; useful items will be ported explicitly
-- 2026-11-25T10:25:36+00:00: Prior art: Recalibration-vs-Retraining JIT-SDP study (Zenodo 24527309, 2026-11-25) logged as HIGH threat to an operating-point claim
-- 2026-11-25T10:26:41+00:00: plan_v4: E7 latency-cost decomposition (H5) on 18 non-dev projects and E8 frozen replication (H6) on 8 fresh ApacheJIT projects
-- 2026-11-25T10:28:10+00:00: E9 dev grid: inspection policies {rand, top, unc} x budgets {2%,5%} x base methods {nowait_gmax_lat, LAW, ODaSC_W30}; 162 dev runs; all counted as variants
-- 2026-11-28T16:43:45+00:00: E9 analysed on dev: H7 and H8 refuted; no inspection variant is promoted to confirmation
-- 2026-11-28T16:54:49+00:00: plan_v5: E7b completes H5 on all 5 confirmation seeds (336 jobs); E10/H9 tests threshold-vs-label-policy on ApacheJIT (200 jobs)
-- 2026-11-28T17:53:28+00:00: H5 reported as heterogeneous (supported on Cabral-test, refuted on ApacheJIT); no post-hoc redefinition of the window is tested on these data as confirmation
-- 2026-11-28T18:18:12+00:00: End of cycle 2: take the HONEST EXIT (Section 11.7) after finishing E2/E3, the manuscript, one review round, audit and reproducibility check, instead of starting cycle 3 / pivot 1
-- 2026-11-28T18:18:17+00:00: Correction to the previous entry: compute used at that time was 23.35 CPU-h global (cycle 2: 8.32 h), not about 21
 - 2026-11-28T22:39:04+00:00: State set to FINISHED (honest exit, Section 11.7 / Rule 11) after cycle 2; FINAL_REPORT.md written
+- 2026-11-28T23:12:53+00:00: Cycle 3 opened (honest-exit status reverted) on owner directive: continue until novelty >= 20/25, any number of rounds
+- 2026-11-28T23:16:39+00:00: FreshJIT included projects fixed by plan_v6 rule: flask, requests, tornado, celery, okhttp, express, mocha, jekyll; E11 (240 runs) and E12 (320 runs) enqueued
+- 2026-11-29T00:08:10+00:00: Cycle 4 (plan_v9): address the three blind-review weaknesses with pre-registered experiments; add a non-software dataset (Criteo attribution, CC BY-NC-SA)
+- 2026-11-29T01:33:27+00:00: Cycle 5 (plan_v10) opened: tests of the structural/learning-curve explanation, timing x drift, a forgetting learner and a full age curve
+- 2026-11-29T09:50:38+00:00: plan_v11: confirm the age curve and label half-life on FreshJIT-2 (newly mined, pre-registered list) and on Criteo
+- 2026-11-29T10:33:29+00:00: Cycle 6 (plan_v12): test the diminishing-returns confound with count-matched oracles; equal-budget inspection of recent vs old commits on ODaSC
+- 2026-11-29T11:22:16+00:00: Cycle 7 (plan_v13) opened
+- 2026-11-29T12:25:41+00:00: Stop adding experiments; finalise the paper with all cycle 3-7 results, run review round 2 and a final blind novelty score, then report the plateau to the owner
+- 2026-11-29T12:29:45+00:00: Loop paused for the owner (status PAUSED_FOR_OWNER) after cycle 7
 
 ## Last failures (journal entries)
 - journal/ENTRIES/20261125T101945_FAILURE_the_primary_hypothesis_fails_on_held_out_data__and.md
 - journal/ENTRIES/20261128T165402_FAILURE_h6_fails__no_replication_of_the_e1_wins.md
+- journal/ENTRIES/20261129T115355_FAILURE_a_direct_drift_measure_does_not_explain_which_proj.md
+- journal/ENTRIES/20261129T122459_FAILURE_h30__a_bigger_inspection_budget_does_not_produce_a.md
 - journal/ENTRIES/20261125T102820_DEAD END_a_feature_dependent_discovery_delay_model.md
 - journal/ENTRIES/20261128T164345_DEAD END_choosing_which_commits_to_inspect.md
+- journal/ENTRIES/20261129T122541_DEAD END_post_commit_rework_as_an_early_label_for_recent_co.md
 
 ## Commands (run from `project/`)
 | What | Command |

@@ -1,88 +1,80 @@
-# FINAL REPORT — honest exit after cycle 2
+# FINAL REPORT: status after cycle 7 (novelty plateau)
 
-*Written 2026-11-28. Branch `claude/dazzling-franklin-71d6ob` of the project repository.*
+*Updated 2026-11-29. Branch `claude/dazzling-franklin-71d6ob`. The cycle-2 version of this report is in git history.*
 
-## Why the loop stopped
+## Where the loop stands
 
-The loop stopped at the end of cycle 2 with gates G3, G5, G6 and G10 unmet. No formal ceiling was reached (26.91 of 120 CPU-hours; 2 of 12 cycles; 0 of 3 pivots). I stopped early under Rule 11, for the reason logged in `state/decisions.md` (2026-11-28):
+The owner asked the loop to continue until novelty reached 20/25. Cycles 3–7 were run for that purpose. The blind novelty score, from a reviewer with fresh context each cycle and with the lower of the blind and self scores counted, went:
 
-- The method claim failed on both available benchmarks.
-- The only next step with a credible novelty path is to test the commit-density explanation of the decomposition result. That test needs fresh projects with defect-discovery times.
-- Every public JIT-SDP dataset with discovery times that I found has now been used (Cabral et al. 14 projects; ApacheJIT 8 projects).
-- Continuing on these data would add forking paths rather than evidence.
+| After cycle | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|
+| Blind score (/25) | 13 | 16 | 17 | 18 | 17 | 16 |
+| Self score (/25) | 12 | 18 | 19 | 20 | 20 | 18 |
 
-The project is resumable. Section "What a human needs to do" below explains how.
+**20/25 was not reached.** The pattern is consistent across reviewers:
+- **Credited.** The measurement protocol (volume-normalised age-band oracles, count matching, a same-defect timing contrast, a delay-preserving drift shuffle) and the pre-registration trail.
+- **Capped at 3.** Differentiation and significance. The core insight, that recent labels matter more under drift, is expected from prior work (Csaba et al. 2024, Castellani et al. 2022, Valavi et al. 2022, Dal Pozzolo et al. 2018, McIntosh & Kamei 2018), and the measured practical gain is small.
 
-## (i) Gates
+Under Section 6.5 a pivot is allowed only when the score is ≤ 14, so the protocol does not permit one. Further cycles on this topic would add variants without a credible path to 20 (Rule 11). The loop is **paused for the owner's decision** (`state/agent_state.json` status `PAUSED_FOR_OWNER`).
 
-| Gate | Status | Evidence |
-|---|---|---|
-| G1 Journal | pass (marginal) | JKSU-CIS (Springer Nature). Median Accepted − Received is 71 d (12-month window) and 74 d (24-month window), against a 72-day rule. The 2025 quartile is UNVERIFIED. See `journal_selection/selected_journal.md`. |
-| G2 Prior art | pass | 48 papers opened, 100 queries, claim table C1–C4 (`state/novelty_ledger.json`, manuscript Sec. 2) |
-| G3 Novelty ≥ 20/25 | **fail** | Self 12/25, blind reviewer 13/25, so 12 counts |
-| G4 Baselines | pass (caveat) | Same protocol and same dev tuning budget for all methods. Our ORB-W90 scores 0.6584 against a published ORB average of 63.02%. ODaSC is a kNN re-implementation, not the original. |
-| G5 Main result | **fail** | LAW vs ODaSC-kNN-W30: +0.0009, CI [-0.0086, 0.0114] (Cabral test); +0.0052, CI [-0.0208, 0.0295] (ApacheJIT) |
-| G6 Ablation | **fail (borderline)** | The truncation-corrected estimator adds only 0.0026 G-mean (Holm p = 0.0195): detectable, but practically negligible |
-| G7 Generalisation | pass (limitation stated) | Two benchmarks. C3 holds on only one of them, and the paper says so. |
-| G8 Leakage | pass | `tests/test_no_future.py`, project-level dev/test split, commit-time features |
-| G9 Reproducibility | pass | Fresh clone + Zenodo download + README commands: 97 of 97 re-run jobs identical (`results/reproduce_check_fresh_clone.json`) |
-| G10 Review | **fail** | Round 1: 5/10, 5/10 and 6/10, all "major revision" (`review/round_1.md`) |
-| G11 Number audit | pass | `scripts/audit_numbers.py`: 731 numbers checked, 0 unmatched |
+Compute: 46.99 of 120 CPU-h; cycle 7 of 12; pivots 0 of 3.
 
-## (ii) Best verified results (all from `results/statistics.json`, `results/metrics.json`, `results/round1_analyses.json`)
+## Gates (`state/gates.json`)
 
-1. **The proposed method (LAW) does not beat the strongest baseline.**
-   - Cabral test (10 projects × 5 seeds): LAW 0.6961 G-mean vs ODaSC-kNN-W30 0.6952. The two are equivalent within ±0.02 (t-interval [-0.0111, 0.013]).
-   - ApacheJIT (8 projects × 5 seeds): LAW 0.7259 vs ODaSC-kNN-W30 0.7207. They cannot be told apart.
-   - Against Wait-W30 given the same threshold: +0.0202 on Cabral (Holm p = 0.0195), not replicated on ApacheJIT (+0.004).
-2. **Ablation.** The latency-corrected threshold is the dominant component (+0.0798). The truncation-corrected estimator adds only +0.0026.
-3. **Label policies are hard to tell apart once the newest negatives are handled.**
-   - Spread of mean G-mean: 0.0202 on Cabral, 0.0144 on ApacheJIT.
-   - The oracle with immediate labels stays 0.0514 AUC (Cabral) and 0.0602 AUC (ApacheJIT) above the best policy.
-4. **Where the ranking cost sits (pre-registered H5).**
-   - Cabral test: the labels of the last 30 days recover a median 0.7559 of the AUC gap; labels older than 180 days recover 0.0554. Supported (Holm p = 0.0039).
-   - ApacheJIT: 0.3431 vs 0.0909. Refuted.
-5. **Exploratory label-count check (added after review round 1).**
-   - The last 30 days hold only 8% (Cabral) / 12% (ApacheJIT) of the wrong labels, yet recover 76% / 34% of the gap.
-   - Old labels make up 68% / 54% of the wrong labels and recover 6% / 9%.
-   - So per label, recent labels are worth far more on both benchmarks.
-6. **Waiting barely denoises.** Going from W = 0 to W = 90 reduces false-clean training negatives only slightly, for example 0.125 → 0.1193 on tomcat.
-7. **Inspection budget (dev only).** Choosing commits by uncertainty did not beat HumLa-style top-risk inspection (H7 refuted).
+| Gate | Status |
+|---|---|
+| G1 Journal | pass (marginal: JKSU-CIS, median turnaround 71–74 d) |
+| G2 Prior art | pass (54 papers opened, 100+ queries, claim table) |
+| G3 Novelty ≥ 20 | **fail**: final blind 16/25 |
+| G4 Baselines | pass (caveat: ODaSC is a kNN re-implementation) |
+| G5 Main result | **fail** for the method (LAW ties ODaSC-kNN on 3 benchmarks); the re-scoped empirical claims are supported on untouched data |
+| G6 Ablation | fail (borderline) for LAW |
+| G7 Generalisation | pass (34 software projects in 4 benchmarks + Criteo; 2 learners + a sliding window) |
+| G8 Leakage | pass |
+| G9 Reproducibility | pass for E0–E10 (97/97 fresh-clone re-runs identical); cycles 3–7 not yet in the fresh-clone check |
+| G10 Review | **fail**: round 1 (5, 5, 6) and round 2 (6, 6, 6), all major revision |
+| G11 Number audit | pass (772 numbers, 0 unmatched) |
 
-## (iii) Honest novelty score
+## Verified results
 
-12/25 (self: differentiation 2, mechanism 2, evidence 3, breadth 3, significance 2). The blind reviewer gave 13/25. The label-count analysis made C3 stronger after the score was recorded, but it is post hoc and does not change the score.
+### Confirmatory: hypothesis fixed before the data were touched
+- **H10 (FreshJIT, mined after the hypothesis).** Per corrected label, labels younger than 30 days were worth more than labels older than 180 days on 8/8 projects: median 6.4272 vs 0.1049, p = 0.0039.
+- **H22/H23 (FreshJIT-2, mined after the prediction).** The age curve was monotone, median Spearman ρ = −1 (p = 0.0039). The label half-life was 68.8 days with the log-linear fit, inside the pre-registered 20–120-day interval.
+- **H17/H24 (Criteo post-click conversion, 8 campaigns).** The same per-label pattern held on 8/8 campaigns (p = 0.0039), with a log-linear half-life of 2.57 days (predicted < 7).
 
-## (iv) What a human needs to do
+### Pre-registered, but on projects already used before
+These are the 26 Cabral-test and ApacheJIT projects.
+- **H14.** Revealing the same long-dormant defects at commit time vs at 180 days: 0.056 vs 0.0029 AUC, 26/26 projects.
+- **H12/H15.** Destroying temporal structure while keeping each commit's delay removes about two thirds of the latency cost, with a monotone dose-response.
+- **H25.** Count-matched oracles keep the age gradient: ρ = −1 on all four software benchmarks, 34 projects.
+- **H26.** With an equal 5% inspection budget, inspecting new commits beat inspecting old ones (ROC-AUC, 30/34), but added only +0.0039 G-mean over ODaSC.
 
-1. **Decide on the scientific path.** Two options:
-   - (a) Submit the paper as an honest empirical and negative-result study to a venue that values this kind of work. JKSU-CIS fit is weak (reviewer R3), and an SE venue (EMSE, JSS, IST) may fit better.
-   - (b) Run cycle 3 to strengthen C3. For that, mine 5–10 new projects with fix-linked discovery times (for example PyDriller + SZZ on Apache or GitHub projects not in Cabral or ApacheJIT), and pre-register before running: "per corrected label, young-30 labels recover more of the AUC gap than old-180 labels" and the density hypothesis. Then run `experiments/specs/E7.json`-style jobs once.
-2. **Deferred experiments from review round 1:**
-   - run the original ODaSC (DenStream / Hoeffding tree) and PBSA as baselines;
-   - add a Hoeffding-tree OOB learner;
-   - add a 730-day scoring-cutoff sensitivity check.
-3. **Before any public release, remove third-party full texts:** `literature/fulltext/`, `literature/pdfs/*.pdf` and `literature/pdfs/*.txt` are publisher content tracked in git. Also consider shipping a clean package without the agent-operation files (`MASTER_PROMPT.md`, `BOOTSTRAP_PROMPT.txt`, `HANDOFF.md`, `state/`).
-4. **Fill in the declarations:** authors, affiliations, funding, competing interests, author contributions, a code-archive DOI, and what the humans verified (AI-use statement).
-5. **Verify the 2025 JCR quartile** of JKSU-CIS (UNVERIFIED; Clarivate is paywalled). Note the 72-day turnaround rule is met only marginally.
-6. **Kamei et al. 2013 and Tan et al. 2015** are verified via Crossref but were not opened. Cite them after reading.
+### Refuted
+- **LAW.** The proposed weighting method tied ODaSC-kNN on 3 benchmarks.
+- H5 on ApacheJIT; H11 (commit density); H18b (learning-curve explanation of the residual); H27 and H28 (a direct drift measure does not explain differences between projects); H30 (budget sweep, effort-aware recall).
+- **Dead end.** Early rework signals as proxy labels (development data only).
 
-## (v) What we learned (story-style summary, from `journal/ENTRIES/`)
+## What a human needs to decide
 
-- **The starting idea.** I began by thinking that the waiting-time rule wastes the freshest data. I borrowed a remedy from online advertising: weight each recent "clean" commit by the chance that it hides an undiscovered defect, using a delay distribution corrected for truncation.
-- **Development data.** It ranked commits well but chose a poor decision threshold. A latency-aware threshold fixed that, and it fixed the baselines too.
-- **Held-out projects.** The method tied ODaSC. The estimator I thought was new did almost nothing.
-- **Fresh benchmark.** It tied everything.
-- **The turn.** The oracle with immediate labels was still clearly better at ranking, even though every policy chose similar thresholds. So I asked which missing labels cause that ranking gap. On development projects, and then on the 10 held-out Cabral projects, the answer was the labels of the last month. On ApacheJIT it was not.
-- **Review round 1.** A reviewer suspected the effect was just label volume. Counting the labels showed the opposite: on both benchmarks a few recent labels carry most of the cost. How much of the total they carry differs between benchmarks, for reasons I could only partly explain.
-- **What to do next.** The honest next step is a fresh benchmark, which I could not obtain here.
-- **Variants.** Every variant tried is in `state/variants_tried.csv` (77 rows); every failure is in the journal (35 entries).
+1. **Accept the plateau and finish the paper (recommended).** This is an honest, carefully controlled empirical study, not a strong-Q1 novelty. Round-2 work is mostly writing and packaging:
+   - label each claim confirmatory or exploratory;
+   - pick one pre-specified half-life estimator for the headline and move the rest to a sensitivity table;
+   - add a fix-cluster exclusion control for the "drift" reading (R1.3);
+   - add the missing prior work (Dal Pozzolo 2018, McIntosh & Kamei 2018, Jimenez 2019, Gomes 2022);
+   - rewrite the README pipeline and extend the fresh-clone check to cycles 3–7;
+   - state the licences (Criteo CC BY-NC-SA; FreshJIT per-repository licences);
+   - add figures.
 
-## Locations
+   That would plausibly move reviewers towards minor revision. An empirical SE venue (EMSE, JSS, IST) fits better than JKSU-CIS.
+2. **Override the pivot rule and start a new topic.** This needs a new journal-scope topic, new data and several cycles, with no guarantee of reaching 20/25.
+3. **Before any public release**, remove third-party full texts (`literature/fulltext/`, `literature/pdfs/*.pdf|*.txt`) and fill in the authors, funding, competing-interest and AI-use declarations, plus a code DOI.
 
-- Manuscript: `paper/manuscript.md`
-- Reviews: `review/round_1.md`
-- Results: `results/` (`raw_results.jsonl` canonical; `statistics.json`, `metrics.json`, `paper_numbers.json`, `round1_analyses.json`)
-- Tables and figures: `tables/`, `figures/`
-- Plans: `experiments/plan_v1..v5.yaml`, job specs in `experiments/specs/`
-- Diary: `journal/ENTRIES/`; decisions: `state/decisions.md`; gates: `state/gates.json`; prior art: `state/novelty_ledger.json`, `literature/`
+## Story (from `journal/ENTRIES/`, 65 entries; `state/variants_tried.csv`, 91 rows)
+
+- **The first idea.** I set out to make online defect prediction cope with late labels by borrowing a weighting trick from online advertising.
+- **It failed.** The method tied the strongest baseline on three benchmarks, and its new estimator did nothing.
+- **The turn.** An oracle with immediate labels ranked clearly better while deciding about as well. So I measured which missing labels carry the cost.
+- **What held.** On a benchmark mined only after the hypothesis was written, and then on a second one and on advertising data, labels from the last few weeks were worth an order of magnitude more per label than old ones. This held when the number of corrected labels was held fixed.
+- **Why.** Shuffling time while keeping every delay removed most of the cost, with a dose-response.
+- **What did not hold.** A direct drift measure did not explain differences between projects, my learning-curve explanation of the residual failed, and spending labels on new commits helped only a little in practice.
+- **The verdict.** Every reviewer found the protocol new and the insight expected.
