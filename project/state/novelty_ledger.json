@@ -1813,6 +1813,15 @@
    "does": "Active learning under drift with delayed expert labels; PRopagate weights labels by arrival time exp(-lambda dt^2) ('newer labels are less likely to be outdated'); accuracy vs latency",
    "does_not": "Does not measure label value as a function of age; no volume or drift control; synthetic/UCI streams",
    "threat": "MEDIUM: assumes recency value that we measure"
+  },
+  {
+   "time": "2026-11-29T11:20:14+00:00",
+   "title": "Time and the Value of Data (Valavi, Hestness, Ardalani, Iansiti; arXiv 2203.09118, HBS WP 21-016)",
+   "link": "https://arxiv.org/abs/2203.09118",
+   "opened": "abstract",
+   "does": "Value of training data declines with age; 100MB of 7-year-old text ~ 50MB current for next-word prediction",
+   "does_not": "No delayed labels / verification latency; no missing-label decomposition; no volume or drift control",
+   "threat": "MEDIUM for the general 'value decays with age' framing"
   }
  ],
  "claims": [
@@ -2011,6 +2020,20 @@
     ]
    },
    "final_total": 18
+  },
+  {
+   "time": "2026-11-29T11:20:14+00:00",
+   "cycle": 6,
+   "self": {
+    "differentiation": 4,
+    "mechanism": 4,
+    "evidence": 4,
+    "breadth": 4,
+    "significance": 4
+   },
+   "total": 20,
+   "note": "After plan_v12: count-matched oracles (H25) and equal-budget inspection (H26) supported; half-life estimator sensitivity reported (NLS 18.27 d software, 1.61 d Criteo). Recorded BEFORE blind reviewer.",
+   "blind": null
   }
  ]
 }
