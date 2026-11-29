@@ -1,0 +1,27 @@
+[
+  {
+    "experiment": "E26",
+    "project": "fj_express",
+    "method": "odasc",
+    "variant": "odasc_W30_old5",
+    "seed": 101,
+    "split": "inspection",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top_old",
+    "insp_budget": 0.05,
+    "gmean": 0.6855666404194365,
+    "r0": 0.657033190336419,
+    "r1": 0.7153392330383481,
+    "rdiff": 0.05830604270192907,
+    "auc": 0.7450961782459533,
+    "mcc": 0.258764950903031,
+    "n_eval": 5107,
+    "seconds": 8.8,
+    "n_inspected": 255,
+    "job_id": "E26_fj_express_odasc_W30_old5_s101",
+    "written": "2026-11-29T11:08:20+00:00",
+    "cycle": 6
+  }
+]

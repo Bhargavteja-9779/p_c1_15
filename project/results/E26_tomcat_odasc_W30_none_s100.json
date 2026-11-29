@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E26",
+    "project": "tomcat",
+    "method": "odasc",
+    "variant": "odasc_W30_none",
+    "seed": 100,
+    "split": "inspection",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "gmean": 0.6792004237604468,
+    "r0": 0.6067177563998043,
+    "r1": 0.760342368045649,
+    "rdiff": 0.15362461164584473,
+    "auc": 0.7477790307513656,
+    "mcc": 0.33165264471320177,
+    "n_eval": 17173,
+    "seconds": 54.78,
+    "n_inspected": 0,
+    "job_id": "E26_tomcat_odasc_W30_none_s100",
+    "written": "2026-11-29T11:16:24+00:00",
+    "cycle": 6
+  }
+]

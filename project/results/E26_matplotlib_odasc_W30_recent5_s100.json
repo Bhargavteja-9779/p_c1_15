@@ -1,0 +1,27 @@
+[
+  {
+    "experiment": "E26",
+    "project": "matplotlib",
+    "method": "odasc",
+    "variant": "odasc_W30_recent5",
+    "seed": 100,
+    "split": "inspection",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.05,
+    "gmean": 0.7199152708924604,
+    "r0": 0.6536708448640729,
+    "r1": 0.7928730512249443,
+    "rdiff": 0.13920220636087144,
+    "auc": 0.8152489552089455,
+    "mcc": 0.3467468291375371,
+    "n_eval": 14980,
+    "seconds": 49.09,
+    "n_inspected": 928,
+    "job_id": "E26_matplotlib_odasc_W30_recent5_s100",
+    "written": "2026-11-29T11:14:45+00:00",
+    "cycle": 6
+  }
+]

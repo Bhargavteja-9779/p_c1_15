@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:59:22+00:00",
+ "generated": "2026-11-29T11:19:04+00:00",
  "H25a": {
   "n": 34,
   "median_rho": -1.0,
@@ -26,6 +26,36 @@
   "wilcoxon_one_sided_p": 1.9208528101444244e-09,
   "supported": true,
   "holm_p": 0.0
+ },
+ "H26a": {
+  "n": 34,
+  "median_auc": {
+   "odasc_W30_none": 0.782,
+   "odasc_W30_old5": 0.7825,
+   "odasc_W30_recent5": 0.7904
+  },
+  "mean_auc": {
+   "odasc_W30_none": 0.7767,
+   "odasc_W30_old5": 0.7786,
+   "odasc_W30_recent5": 0.7844
+  },
+  "projects_recent_gt_old": 30,
+  "wilcoxon_one_sided_p": 2.601882442831993e-08,
+  "supported": true,
+  "holm_p": 0.0
+ },
+ "H26b": {
+  "mean_gmean": {
+   "odasc_W30_none": 0.7047,
+   "odasc_W30_old5": 0.7047,
+   "odasc_W30_recent5": 0.7086
+  },
+  "mean_gain_recent_vs_none": 0.0039,
+  "projects_recent_gt_none": 28,
+  "wilcoxon_one_sided_p": 7.51122715882957e-05,
+  "supported": true,
+  "mean_gain_old_vs_none": 0.0,
+  "holm_p": 8e-05
  },
  "S1_half_life_nls": {
   "apachejit": {

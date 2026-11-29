@@ -1,0 +1,27 @@
+[
+  {
+    "experiment": "E26",
+    "project": "fj_tornado",
+    "method": "odasc",
+    "variant": "odasc_W30_recent5",
+    "seed": 100,
+    "split": "inspection",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.05,
+    "gmean": 0.6715943113797876,
+    "r0": 0.633090909090909,
+    "r1": 0.7124394184168013,
+    "rdiff": 0.07934850932589221,
+    "auc": 0.744065795270965,
+    "mcc": 0.2702566286115786,
+    "n_eval": 3369,
+    "seconds": 5.48,
+    "n_inspected": 187,
+    "job_id": "E26_fj_tornado_odasc_W30_recent5_s100",
+    "written": "2026-11-29T11:12:06+00:00",
+    "cycle": 6
+  }
+]

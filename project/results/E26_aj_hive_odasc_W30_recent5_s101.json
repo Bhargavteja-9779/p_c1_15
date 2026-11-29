@@ -1,0 +1,27 @@
+[
+  {
+    "experiment": "E26",
+    "project": "aj_hive",
+    "method": "odasc",
+    "variant": "odasc_W30_recent5",
+    "seed": 101,
+    "split": "inspection",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.05,
+    "gmean": 0.781805674663533,
+    "r0": 0.7866227037211493,
+    "r1": 0.7770181435708651,
+    "rdiff": 0.009604560150284214,
+    "auc": 0.8511300608179401,
+    "mcc": 0.5467174841360053,
+    "n_eval": 5926,
+    "seconds": 9.66,
+    "n_inspected": 317,
+    "job_id": "E26_aj_hive_odasc_W30_recent5_s101",
+    "written": "2026-11-29T11:00:22+00:00",
+    "cycle": 6
+  }
+]

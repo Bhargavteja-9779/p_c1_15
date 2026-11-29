@@ -1,0 +1,27 @@
+[
+  {
+    "experiment": "E26",
+    "project": "camel",
+    "method": "odasc",
+    "variant": "odasc_W30_recent5",
+    "seed": 101,
+    "split": "inspection",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.05,
+    "gmean": 0.7178292125325377,
+    "r0": 0.686167499744976,
+    "r1": 0.7509518864659052,
+    "rdiff": 0.06478438672092912,
+    "auc": 0.7986345368593413,
+    "mcc": 0.3722011246044823,
+    "n_eval": 25384,
+    "seconds": 130.49,
+    "n_inspected": 1501,
+    "job_id": "E26_camel_odasc_W30_recent5_s101",
+    "written": "2026-11-29T11:07:26+00:00",
+    "cycle": 6
+  }
+]
