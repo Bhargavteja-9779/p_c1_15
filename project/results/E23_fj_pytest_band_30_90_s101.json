@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E23",
+    "project": "fj_pytest",
+    "method": "oracle_band",
+    "variant": "band_30_90",
+    "seed": 101,
+    "split": "freshjit2",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.6306713742748711,
+    "r0": 0.8739172281039461,
+    "r1": 0.4551304969610297,
+    "rdiff": 0.4187867311429164,
+    "auc": 0.7777606298390116,
+    "mcc": 0.34512595224211995,
+    "n_eval": 12148,
+    "seconds": 23.13,
+    "n_inspected": 0,
+    "job_id": "E23_fj_pytest_band_30_90_s101",
+    "written": "2026-11-29T09:57:51+00:00",
+    "cycle": 5
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E23",
+    "project": "fj_redis-py",
+    "method": "oracle_band",
+    "variant": "band_90_180",
+    "seed": 101,
+    "split": "freshjit2",
+    "shuffle_xy": false,
+    "oracle_lo": 90,
+    "oracle_hi": 180,
+    "gmean": 0.6316873368861471,
+    "r0": 0.8869979577944179,
+    "r1": 0.44986449864498645,
+    "rdiff": 0.43713345914943147,
+    "auc": 0.7659765229374552,
+    "mcc": 0.3507479686012025,
+    "n_eval": 1838,
+    "seconds": 2.1,
+    "n_inspected": 0,
+    "job_id": "E23_fj_redis-py_band_90_180_s101",
+    "written": "2026-11-29T09:58:52+00:00",
+    "cycle": 5
+  }
+]

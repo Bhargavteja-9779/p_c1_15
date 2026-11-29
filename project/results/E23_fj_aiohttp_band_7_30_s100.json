@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E23",
+    "project": "fj_aiohttp",
+    "method": "oracle_band",
+    "variant": "band_7_30",
+    "seed": 100,
+    "split": "freshjit2",
+    "shuffle_xy": false,
+    "oracle_lo": 7,
+    "oracle_hi": 30,
+    "gmean": 0.6156215845983174,
+    "r0": 0.9097823790407775,
+    "r1": 0.41657207718501704,
+    "rdiff": 0.4932103018557605,
+    "auc": 0.797864416120494,
+    "mcc": 0.34065281592261965,
+    "n_eval": 11228,
+    "seconds": 25.7,
+    "n_inspected": 0,
+    "job_id": "E23_fj_aiohttp_band_7_30_s100",
+    "written": "2026-11-29T09:54:42+00:00",
+    "cycle": 5
+  }
+]

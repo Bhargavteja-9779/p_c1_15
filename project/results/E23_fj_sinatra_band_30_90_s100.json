@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E23",
+    "project": "fj_sinatra",
+    "method": "oracle_band",
+    "variant": "band_30_90",
+    "seed": 100,
+    "split": "freshjit2",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.43919073054316604,
+    "r0": 0.95995670995671,
+    "r1": 0.20093457943925233,
+    "rdiff": 0.7590221305174577,
+    "auc": 0.7444859138784372,
+    "mcc": 0.22784539238463128,
+    "n_eval": 3200,
+    "seconds": 3.85,
+    "n_inspected": 0,
+    "job_id": "E23_fj_sinatra_band_30_90_s100",
+    "written": "2026-11-29T10:00:02+00:00",
+    "cycle": 5
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E23",
+    "project": "fj_scrapy",
+    "method": "oracle_band",
+    "variant": "band_180_365",
+    "seed": 100,
+    "split": "freshjit2",
+    "shuffle_xy": false,
+    "oracle_lo": 180,
+    "oracle_hi": 365,
+    "gmean": 0.5166090293693447,
+    "r0": 0.9246106825789551,
+    "r1": 0.28864569083447333,
+    "rdiff": 0.6359649917444817,
+    "auc": 0.7398146435553301,
+    "mcc": 0.2563960912601419,
+    "n_eval": 8333,
+    "seconds": 16.83,
+    "n_inspected": 0,
+    "job_id": "E23_fj_scrapy_band_180_365_s100",
+    "written": "2026-11-29T09:59:11+00:00",
+    "cycle": 5
+  }
+]
