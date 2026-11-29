@@ -1,0 +1,28 @@
+[
+  {
+    "experiment": "E28",
+    "project": "fj_redis-py",
+    "method": "odasc",
+    "variant": "odasc_W30_recent1",
+    "seed": 101,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.01,
+    "gmean": 0.6837821869987274,
+    "r0": 0.5888359428182437,
+    "r1": 0.7940379403794038,
+    "rdiff": 0.2052019975611601,
+    "auc": 0.7727949437424939,
+    "mcc": 0.3068236208447316,
+    "recall20_loc": 0.03523035230352303,
+    "n_eval": 1838,
+    "seconds": 2.94,
+    "n_inspected": 23,
+    "job_id": "E28_fj_redis-py_odasc_W30_recent1_s101",
+    "written": "2026-11-29T12:04:48+00:00",
+    "cycle": 7
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "experiment": "E28",
+    "project": "fj_celery",
+    "method": "odasc",
+    "variant": "odasc_W30_none",
+    "seed": 100,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "gmean": 0.7101940726403513,
+    "r0": 0.6330168776371308,
+    "r1": 0.7967806841046278,
+    "rdiff": 0.163763806467497,
+    "auc": 0.7838997327848949,
+    "mcc": 0.32765196386876194,
+    "recall20_loc": 0.09356136820925554,
+    "n_eval": 11468,
+    "seconds": 28.35,
+    "n_inspected": 0,
+    "job_id": "E28_fj_celery_odasc_W30_none_s100",
+    "written": "2026-11-29T11:54:29+00:00",
+    "cycle": 7
+  }
+]

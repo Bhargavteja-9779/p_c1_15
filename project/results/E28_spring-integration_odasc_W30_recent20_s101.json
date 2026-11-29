@@ -1,0 +1,28 @@
+[
+  {
+    "experiment": "E28",
+    "project": "spring-integration",
+    "method": "odasc",
+    "variant": "odasc_W30_recent20",
+    "seed": 101,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.2,
+    "gmean": 0.722607116209653,
+    "r0": 0.7402482269503546,
+    "r1": 0.7053864168618267,
+    "rdiff": 0.034861810088527956,
+    "auc": 0.7728037852741374,
+    "mcc": 0.40932155196234465,
+    "recall20_loc": 0.10866510538641687,
+    "n_eval": 7775,
+    "seconds": 14.7,
+    "n_inspected": 1638,
+    "job_id": "E28_spring-integration_odasc_W30_recent20_s101",
+    "written": "2026-11-29T12:15:33+00:00",
+    "cycle": 7
+  }
+]

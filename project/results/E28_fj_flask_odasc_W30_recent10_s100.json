@@ -1,0 +1,28 @@
+[
+  {
+    "experiment": "E28",
+    "project": "fj_flask",
+    "method": "odasc",
+    "variant": "odasc_W30_recent10",
+    "seed": 100,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.1,
+    "gmean": 0.7175858415503285,
+    "r0": 0.7247956403269755,
+    "r1": 0.7104477611940299,
+    "rdiff": 0.014347879132945662,
+    "auc": 0.796646874618732,
+    "mcc": 0.2829448378811199,
+    "recall20_loc": 0.10746268656716418,
+    "n_eval": 3271,
+    "seconds": 4.64,
+    "n_inspected": 333,
+    "job_id": "E28_fj_flask_odasc_W30_recent10_s100",
+    "written": "2026-11-29T11:57:49+00:00",
+    "cycle": 7
+  }
+]

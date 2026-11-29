@@ -1,0 +1,28 @@
+[
+  {
+    "experiment": "E28",
+    "project": "fj_okhttp",
+    "method": "odasc",
+    "variant": "odasc_W30_recent1",
+    "seed": 101,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.01,
+    "gmean": 0.7194782697566491,
+    "r0": 0.6971740526653821,
+    "r1": 0.7424960505529226,
+    "rdiff": 0.04532199788754043,
+    "auc": 0.799282352236904,
+    "mcc": 0.3399120711123322,
+    "recall20_loc": 0.24486571879936808,
+    "n_eval": 3747,
+    "seconds": 6.18,
+    "n_inspected": 42,
+    "job_id": "E28_fj_okhttp_odasc_W30_recent1_s101",
+    "written": "2026-11-29T12:02:12+00:00",
+    "cycle": 7
+  }
+]

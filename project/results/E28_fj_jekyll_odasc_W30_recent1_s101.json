@@ -1,0 +1,28 @@
+[
+  {
+    "experiment": "E28",
+    "project": "fj_jekyll",
+    "method": "odasc",
+    "variant": "odasc_W30_recent1",
+    "seed": 101,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top",
+    "insp_budget": 0.01,
+    "gmean": 0.6946603877245086,
+    "r0": 0.7365283459964933,
+    "r1": 0.6551724137931034,
+    "rdiff": 0.08135593220338988,
+    "auc": 0.7852317623252145,
+    "mcc": 0.23775244331790446,
+    "recall20_loc": 0.06768837803320563,
+    "n_eval": 9338,
+    "seconds": 18.55,
+    "n_inspected": 94,
+    "job_id": "E28_fj_jekyll_odasc_W30_recent1_s101",
+    "written": "2026-11-29T11:59:20+00:00",
+    "cycle": 7
+  }
+]

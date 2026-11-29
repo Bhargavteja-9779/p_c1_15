@@ -1,0 +1,28 @@
+[
+  {
+    "experiment": "E28",
+    "project": "zulip",
+    "method": "odasc",
+    "variant": "odasc_W30_old20",
+    "seed": 101,
+    "split": "budget_sweep",
+    "shuffle_xy": false,
+    "W": 30,
+    "odasc_delta": 0.9,
+    "insp_policy": "top_old",
+    "insp_budget": 0.2,
+    "gmean": 0.6607642436598719,
+    "r0": 0.5903724718586987,
+    "r1": 0.7395490245756271,
+    "rdiff": 0.14917655271692842,
+    "auc": 0.7221698069569132,
+    "mcc": 0.29134246634777217,
+    "recall20_loc": 0.19153787686850773,
+    "n_eval": 14874,
+    "seconds": 61.2,
+    "n_inspected": 3240,
+    "job_id": "E28_zulip_odasc_W30_old20_s101",
+    "written": "2026-11-29T12:21:51+00:00",
+    "cycle": 7
+  }
+]
