@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "spring-integration",
+    "method": "nowait",
+    "variant": "nowait_lr",
+    "seed": 101,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.6618540058039645,
+    "r0": 0.8627659574468085,
+    "r1": 0.507728337236534,
+    "rdiff": 0.3550376202102745,
+    "auc": 0.7533245718936337,
+    "mcc": 0.3877451522432257,
+    "n_eval": 7775,
+    "seconds": 0.78,
+    "n_inspected": 0,
+    "job_id": "E14_spring-integration_nowait_lr_s101",
+    "written": "2026-11-29T00:00:31+00:00",
+    "cycle": 3
+  }
+]

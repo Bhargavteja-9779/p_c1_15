@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "tomcat",
+    "method": "oracle",
+    "variant": "oracle_lr",
+    "seed": 102,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.7265807466504152,
+    "r0": 0.7215881297896625,
+    "r1": 0.7316079070715304,
+    "rdiff": 0.010019777281867981,
+    "auc": 0.8016902084627653,
+    "mcc": 0.41660432467060377,
+    "n_eval": 17173,
+    "seconds": 3.5,
+    "n_inspected": 0,
+    "job_id": "E14_tomcat_oracle_lr_s102",
+    "written": "2026-11-29T00:00:40+00:00",
+    "cycle": 3
+  }
+]

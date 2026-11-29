@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "npm",
+    "method": "oracle",
+    "variant": "oracle_lr",
+    "seed": 101,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.7007908209492693,
+    "r0": 0.648364046634073,
+    "r1": 0.7574568288854003,
+    "rdiff": 0.10909278225132735,
+    "auc": 0.7760028882094105,
+    "mcc": 0.3236652951068115,
+    "n_eval": 6592,
+    "seconds": 0.66,
+    "n_inspected": 0,
+    "job_id": "E14_npm_oracle_lr_s101",
+    "written": "2026-11-29T00:00:30+00:00",
+    "cycle": 3
+  }
+]

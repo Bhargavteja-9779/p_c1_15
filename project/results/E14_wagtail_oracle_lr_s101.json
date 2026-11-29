@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "wagtail",
+    "method": "oracle",
+    "variant": "oracle_lr",
+    "seed": 101,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.7535102687395921,
+    "r0": 0.7153999336209758,
+    "r1": 0.7936507936507936,
+    "rdiff": 0.07825086002981785,
+    "auc": 0.822212588985146,
+    "mcc": 0.3562731893962975,
+    "n_eval": 6908,
+    "seconds": 0.85,
+    "n_inspected": 0,
+    "job_id": "E14_wagtail_oracle_lr_s101",
+    "written": "2026-11-29T00:00:45+00:00",
+    "cycle": 3
+  }
+]

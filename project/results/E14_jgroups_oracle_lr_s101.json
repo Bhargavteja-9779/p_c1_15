@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "jgroups",
+    "method": "oracle",
+    "variant": "oracle_lr",
+    "seed": 101,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.692002063331179,
+    "r0": 0.708454206382097,
+    "r1": 0.6759319816873773,
+    "rdiff": 0.03252222469471966,
+    "auc": 0.7706684669218247,
+    "mcc": 0.30412132947591225,
+    "n_eval": 17536,
+    "seconds": 2.81,
+    "n_inspected": 0,
+    "job_id": "E14_jgroups_oracle_lr_s101",
+    "written": "2026-11-29T00:00:13+00:00",
+    "cycle": 3
+  }
+]

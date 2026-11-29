@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "zulip",
+    "method": "nowait",
+    "variant": "nowait_lr",
+    "seed": 100,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.6343597674753788,
+    "r0": 0.8120252585339068,
+    "r1": 0.495566252850266,
+    "rdiff": 0.3164590056836408,
+    "auc": 0.7311367705932654,
+    "mcc": 0.30604924749759654,
+    "n_eval": 14874,
+    "seconds": 2.28,
+    "n_inspected": 0,
+    "job_id": "E14_zulip_nowait_lr_s100",
+    "written": "2026-11-29T00:00:49+00:00",
+    "cycle": 3
+  }
+]

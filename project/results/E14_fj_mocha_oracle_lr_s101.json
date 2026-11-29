@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "fj_mocha",
+    "method": "oracle",
+    "variant": "oracle_lr",
+    "seed": 101,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.7335946754526741,
+    "r0": 0.6994704324801412,
+    "r1": 0.7693836978131213,
+    "rdiff": 0.06991326533298015,
+    "auc": 0.798434459439304,
+    "mcc": 0.37137606337547563,
+    "n_eval": 2769,
+    "seconds": 0.25,
+    "n_inspected": 0,
+    "job_id": "E14_fj_mocha_oracle_lr_s101",
+    "written": "2026-11-29T00:00:02+00:00",
+    "cycle": 3
+  }
+]

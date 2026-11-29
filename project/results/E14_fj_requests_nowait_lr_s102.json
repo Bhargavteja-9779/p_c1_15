@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E14",
+    "project": "fj_requests",
+    "method": "nowait",
+    "variant": "nowait_lr",
+    "seed": 102,
+    "split": "learner",
+    "shuffle_xy": false,
+    "learner": "lr",
+    "gmean": 0.7181182139346592,
+    "r0": 0.7242569002123143,
+    "r1": 0.7120315581854043,
+    "rdiff": 0.012225342026909947,
+    "auc": 0.7861509985468829,
+    "mcc": 0.30057316793543376,
+    "n_eval": 4275,
+    "seconds": 0.42,
+    "n_inspected": 0,
+    "job_id": "E14_fj_requests_nowait_lr_s102",
+    "written": "2026-11-29T00:00:05+00:00",
+    "cycle": 3
+  }
+]
