@@ -89,3 +89,4 @@ timestamp,cycle,variant_id,description,data_split_used,metric,value,outcome,note
 2026-11-29T10:59:36+00:00,6,E25_H25,count-matched band oracles,34 projects seeds 100-101,median recovery by band,0.2825/0.1277/0.028/0.0129; random 0.1023,"H25a, H25b supported",plan_v12
 2026-11-29T11:19:15+00:00,6,E26_H26,equal-budget inspection recent vs old on ODaSC,34 projects seeds 100-101,mean AUC none/old/recent; G-mean gain,0.7767/0.7786/0.7844; +0.0039,"H26a, H26b supported (small effect)",plan_v12
 2026-11-29T11:53:55+00:00,7,H27_H28_drift_measure,direct drift measure vs recency advantage,31 software projects,spearman,-0.179; -0.035,refuted,plan_v13
+2026-11-29T12:25:41+00:00,8,D3_early_rework_signals,post-commit rework as proxy label for young commits,FreshJIT dev diagnostic,median AUC,0.499 / 0.55,dead end,

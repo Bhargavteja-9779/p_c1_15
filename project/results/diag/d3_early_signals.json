@@ -1,0 +1,66 @@
+{
+ "flask": {
+  "n": 112,
+  "base_rate": 0.027,
+  "auc_retouch": 0.442,
+  "auc_fixtouch": 0.482,
+  "auc_retouch_rate": 0.431,
+  "auc_fixtouch_rate": 0.482
+ },
+ "requests": {
+  "n": 332,
+  "base_rate": 0.054,
+  "auc_retouch": 0.544,
+  "auc_fixtouch": 0.674,
+  "auc_retouch_rate": 0.456,
+  "auc_fixtouch_rate": 0.658
+ },
+ "tornado": {
+  "n": 316,
+  "base_rate": 0.085,
+  "auc_retouch": 0.55,
+  "auc_fixtouch": 0.538,
+  "auc_retouch_rate": 0.556,
+  "auc_fixtouch_rate": 0.541
+ },
+ "celery": {
+  "n": 1811,
+  "base_rate": 0.14,
+  "auc_retouch": 0.616,
+  "auc_fixtouch": 0.563,
+  "auc_retouch_rate": 0.621,
+  "auc_fixtouch_rate": 0.565
+ },
+ "okhttp": {
+  "n": 351,
+  "base_rate": 0.205,
+  "auc_retouch": 0.641,
+  "auc_fixtouch": 0.577,
+  "auc_retouch_rate": 0.661,
+  "auc_fixtouch_rate": 0.577
+ },
+ "express": {
+  "n": 559,
+  "base_rate": 0.118,
+  "auc_retouch": 0.442,
+  "auc_fixtouch": 0.468,
+  "auc_retouch_rate": 0.448,
+  "auc_fixtouch_rate": 0.475
+ },
+ "mocha": {
+  "n": 188,
+  "base_rate": 0.112,
+  "auc_retouch": 0.429,
+  "auc_fixtouch": 0.451,
+  "auc_retouch_rate": 0.389,
+  "auc_fixtouch_rate": 0.438
+ },
+ "jekyll": {
+  "n": 1673,
+  "base_rate": 0.065,
+  "auc_retouch": 0.454,
+  "auc_fixtouch": 0.585,
+  "auc_retouch_rate": 0.473,
+  "auc_fixtouch_rate": 0.586
+ }
+}

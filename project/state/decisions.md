@@ -109,3 +109,6 @@ Every decision with reason and UTC timestamp. Append-only.
 
 - **2026-11-29T11:22:16+00:00** — Cycle 7 (plan_v13) opened
   - Reason: Blind novelty 17/25 (plateau 16-18). The reviewers' remaining levers: an explanatory drift measure, a stable pooled half-life, and a practically meaningful budget analysis.
+
+- **2026-11-29T12:25:41+00:00** — Stop adding experiments; finalise the paper with all cycle 3-7 results, run review round 2 and a final blind novelty score, then report the plateau to the owner
+  - Reason: Blind novelty 16-18 over four cycles; the last cycle's three pre-registered hypotheses failed and the only method idea derived from the finding (early proxy labels) is a dead end on dev. Pivot is not permitted by Section 6.5 (score > 14). Further cycles on this topic would add variants without a credible path to 20/25 (Rule 11).
