@@ -82645,12 +82645,14 @@
         "project": "aj_flink",
         "seed": 100
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 4,
       "priority": 4,
       "started": "2026-11-29T00:10:22+00:00",
-      "worker": 3
+      "worker": 3,
+      "finished": "2026-11-29T00:10:40+00:00",
+      "seconds": 18.2
     },
     {
       "id": "E15_aj_flink_late_S180_s100",
@@ -82665,12 +82667,14 @@
         "project": "aj_flink",
         "seed": 100
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 4,
       "priority": 4,
       "started": "2026-11-29T00:10:22+00:00",
-      "worker": 0
+      "worker": 0,
+      "finished": "2026-11-29T00:10:39+00:00",
+      "seconds": 16.5
     },
     {
       "id": "E15_aj_flink_early_S180_s101",
@@ -82685,12 +82689,14 @@
         "project": "aj_flink",
         "seed": 101
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 4,
       "priority": 4,
       "started": "2026-11-29T00:10:22+00:00",
-      "worker": 1
+      "worker": 1,
+      "finished": "2026-11-29T00:10:40+00:00",
+      "seconds": 17.5
     },
     {
       "id": "E15_aj_flink_late_S180_s101",
@@ -82705,12 +82711,14 @@
         "project": "aj_flink",
         "seed": 101
       },
-      "status": "running",
+      "status": "done",
       "attempts": 1,
       "cycle": 4,
       "priority": 4,
       "started": "2026-11-29T00:10:24+00:00",
-      "worker": 2
+      "worker": 2,
+      "finished": "2026-11-29T00:10:40+00:00",
+      "seconds": 16.5
     },
     {
       "id": "E15_aj_groovy_early_S180_s100",
@@ -82725,10 +82733,14 @@
         "project": "aj_groovy",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:10:39+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T00:10:48+00:00",
+      "seconds": 9.4
     },
     {
       "id": "E15_aj_groovy_late_S180_s100",
@@ -82743,10 +82755,14 @@
         "project": "aj_groovy",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:10:40+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T00:10:49+00:00",
+      "seconds": 9.7
     },
     {
       "id": "E15_aj_groovy_early_S180_s101",
@@ -82761,10 +82777,14 @@
         "project": "aj_groovy",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:10:40+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T00:10:49+00:00",
+      "seconds": 9.4
     },
     {
       "id": "E15_aj_groovy_late_S180_s101",
@@ -82779,10 +82799,14 @@
         "project": "aj_groovy",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:10:40+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T00:10:50+00:00",
+      "seconds": 9.2
     },
     {
       "id": "E15_aj_hbase_early_S180_s100",
@@ -82797,10 +82821,14 @@
         "project": "aj_hbase",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:10:48+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T00:10:59+00:00",
+      "seconds": 10.9
     },
     {
       "id": "E15_aj_hbase_late_S180_s100",
@@ -82815,10 +82843,14 @@
         "project": "aj_hbase",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:10:50+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T00:11:01+00:00",
+      "seconds": 11.5
     },
     {
       "id": "E15_aj_hbase_early_S180_s101",
@@ -82833,10 +82865,14 @@
         "project": "aj_hbase",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:10:49+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T00:11:00+00:00",
+      "seconds": 11.0
     },
     {
       "id": "E15_aj_hbase_late_S180_s101",
@@ -82851,10 +82887,14 @@
         "project": "aj_hbase",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:10:50+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T00:11:01+00:00",
+      "seconds": 11.2
     },
     {
       "id": "E15_aj_hive_early_S180_s100",
@@ -82869,10 +82909,14 @@
         "project": "aj_hive",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:10:59+00:00",
+      "worker": 0,
+      "finished": "2026-11-29T00:11:07+00:00",
+      "seconds": 8.1
     },
     {
       "id": "E15_aj_hive_late_S180_s100",
@@ -82887,10 +82931,14 @@
         "project": "aj_hive",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:11:01+00:00",
+      "worker": 2,
+      "finished": "2026-11-29T00:11:09+00:00",
+      "seconds": 7.7
     },
     {
       "id": "E15_aj_hive_early_S180_s101",
@@ -82905,10 +82953,14 @@
         "project": "aj_hive",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:11:00+00:00",
+      "worker": 1,
+      "finished": "2026-11-29T00:11:08+00:00",
+      "seconds": 7.8
     },
     {
       "id": "E15_aj_hive_late_S180_s101",
@@ -82923,10 +82975,14 @@
         "project": "aj_hive",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:11:01+00:00",
+      "worker": 3,
+      "finished": "2026-11-29T00:11:08+00:00",
+      "seconds": 7.3
     },
     {
       "id": "E15_aj_ignite_early_S180_s100",
@@ -82941,10 +82997,12 @@
         "project": "aj_ignite",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:11:07+00:00",
+      "worker": 0
     },
     {
       "id": "E15_aj_ignite_late_S180_s100",
@@ -82959,10 +83017,12 @@
         "project": "aj_ignite",
         "seed": 100
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:11:08+00:00",
+      "worker": 3
     },
     {
       "id": "E15_aj_ignite_early_S180_s101",
@@ -82977,10 +83037,12 @@
         "project": "aj_ignite",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:11:08+00:00",
+      "worker": 1
     },
     {
       "id": "E15_aj_ignite_late_S180_s101",
@@ -82995,10 +83057,12 @@
         "project": "aj_ignite",
         "seed": 101
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "running",
+      "attempts": 1,
       "cycle": 4,
-      "priority": 4
+      "priority": 4,
+      "started": "2026-11-29T00:11:09+00:00",
+      "worker": 2
     },
     {
       "id": "E15_aj_kafka_early_S180_s100",
