@@ -1,0 +1,23 @@
+version: 9
+cycle: 4
+software_experiments:   # all 26 held-out projects (Cabral test 10, ApacheJIT 8, FreshJIT 8), seeds 100-101
+  E15_same_commit_timing:
+    construction: "S = defect-inducing commits whose natural discovery delay > 180 days. nowait labels, except that commits in S are revealed (t_found := t + L) at age L. Variants L=0 ('early_S180') and L=180 ('late_S180'). Same commits, only label timing differs."
+    H14: "gain = AUC(variant) - AUC(nowait). Median over 26 projects gain(early) > gain(late); one-sided paired Wilcoxon p < 0.05; median gain(early)/gain(late) >= 2 (projects with gain(late) <= 0 counted as ratio > 2 when gain(early) > 0)."
+  E16_graded_drift:
+    construction: "block shuffle: permute (X, y) only within contiguous blocks of B commits (keep time grid and each commit's own delay); B in {500, 2000}; plus none (E7/E11) and full shuffle (E13). Variants oracle, nowait, oracle_young_H30, oracle_old_H180."
+    H15: "dose-response: per project, Spearman between destruction level (none=0, B500=1, B2000=2, full=3) and per-label advantage adv = v_young30 - v_old180 is negative; median rho < 0 and one-sided Wilcoxon of rho < 0 over projects p < 0.05."
+    H15b: "same for the latency cost (nowait->oracle AUC gap)."
+  E17_fast_feedback:
+    construction: "a seeded random fraction f of ALL defect-inducing commits is discovered by age 7 days (t_found := min(t_found, t + 7 d)); f in {0.1, 0.25, 0.5}; nowait labels otherwise."
+    H16: "practical value: share of the nowait->oracle AUC gap recovered at f = 0.25 exceeds 0.25 on the median project (one-sided Wilcoxon of recovery - 0.25 > 0, p < 0.05). f = 0.1 and 0.5 reported descriptively."
+non_software_experiment:
+  E18_criteo:
+    data: "Criteo Attribution Modeling for Bidding dataset (Diemert et al., AdKDD 2017; huggingface criteo/criteo-attribution-dataset, CC BY-NC-SA 4.0)"
+    task: "post-click conversion: clicked impressions only (click == 1); label = conversion; discovery time = conversion_timestamp; features = cat1..cat9 (integer codes) + cost + time_since_last_click. Excluded as leaky/post-outcome: conversion_id, attribution, click_pos, click_nb, cpo."
+    streams: "the 8 campaigns with the most conversions among clicked impressions (ties by campaign id); each campaign is one stream ('project')"
+    protocol: "same simulation; retrain every 2% of the stream, warm-up 5%; final labels complete (30-day window defined by the data); scoring over the whole stream after warm-up; horizons scaled to the delay scale: young < 1 day, old > 7 days; seeds 100-102"
+    variants: [oracle, nowait, oracle_young_H1, oracle_old_H7, full shuffle of each]
+    H17: "per-label value v_young1 > v_old7 on the median campaign; one-sided Wilcoxon over 8 campaigns p < 0.05."
+    H17b: "full shuffle reduces the nowait->oracle gap (one-sided Wilcoxon p < 0.05)."
+multiplicity: "H14, H15, H15b, H16, H17, H17b are separate pre-registered questions; Holm over the 6 reported as well."

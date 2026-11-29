@@ -1,0 +1,203 @@
+{
+ "generated": "2026-11-28T22:35:26+00:00",
+ "R1_1_equivalence_LAW": {
+  "E1:odasc_W30": {
+   "mean": 0.0009,
+   "t_ci95": [
+    -0.0111,
+    0.013
+   ],
+   "equivalent_within_0.02": true
+  },
+  "E1:odasc_W15_gmax_lat": {
+   "mean": 0.0008,
+   "t_ci95": [
+    -0.0063,
+    0.0079
+   ],
+   "equivalent_within_0.02": true
+  },
+  "E1:wait_W30_gmax_lat": {
+   "mean": 0.0202,
+   "t_ci95": [
+    0.0097,
+    0.0308
+   ],
+   "equivalent_within_0.02": false
+  },
+  "E1:wait_W90": {
+   "mean": 0.0417,
+   "t_ci95": [
+    0.0221,
+    0.0612
+   ],
+   "equivalent_within_0.02": false
+  },
+  "E1:orb_W90": {
+   "mean": 0.0377,
+   "t_ci95": [
+    0.0196,
+    0.0559
+   ],
+   "equivalent_within_0.02": false
+  },
+  "E8:odasc_W30": {
+   "mean": 0.0052,
+   "t_ci95": [
+    -0.0272,
+    0.0376
+   ],
+   "equivalent_within_0.02": false
+  },
+  "E8:odasc_W15_gmax_lat": {
+   "mean": 0.0002,
+   "t_ci95": [
+    -0.0144,
+    0.0148
+   ],
+   "equivalent_within_0.02": true
+  },
+  "E8:wait_W30_gmax_lat": {
+   "mean": 0.004,
+   "t_ci95": [
+    -0.0103,
+    0.0182
+   ],
+   "equivalent_within_0.02": true
+  },
+  "E8:wait_W90": {
+   "mean": 0.0087,
+   "t_ci95": [
+    -0.0167,
+    0.0341
+   ],
+   "equivalent_within_0.02": false
+  },
+  "E8:orb_W90": {
+   "mean": 0.0145,
+   "t_ci95": [
+    -0.0161,
+    0.045
+   ],
+   "equivalent_within_0.02": false
+  }
+ },
+ "R1_1_spread": {
+  "E1_handled4": {
+   "point": 0.0202,
+   "boot_ci95": [
+    0.0149,
+    0.0304
+   ]
+  },
+  "AJ_thresholded7": {
+   "point": 0.0144,
+   "boot_ci95": [
+    0.0113,
+    0.0375
+   ]
+  }
+ },
+ "R1_5_H5_by_seed_set": {
+  "cabral_test:plan_v4_seeds": {
+   "median_young30": 0.7613,
+   "median_old180": 0.0404,
+   "median_young30_boot_ci95": [
+    0.6244,
+    0.7988
+   ],
+   "median_old180_boot_ci95": [
+    -0.0085,
+    0.1524
+   ],
+   "H5_supported": true
+  },
+  "cabral_test:all_5_seeds": {
+   "median_young30": 0.7559,
+   "median_old180": 0.0554,
+   "median_young30_boot_ci95": [
+    0.6298,
+    0.7933
+   ],
+   "median_old180_boot_ci95": [
+    -0.0008,
+    0.1551
+   ],
+   "H5_supported": true
+  },
+  "apachejit:plan_v4_seeds": {
+   "median_young30": 0.3338,
+   "median_old180": 0.1015,
+   "median_young30_boot_ci95": [
+    -0.0415,
+    0.4692
+   ],
+   "median_old180_boot_ci95": [
+    -0.0657,
+    0.5408
+   ],
+   "H5_supported": false
+  },
+  "apachejit:all_5_seeds": {
+   "median_young30": 0.3431,
+   "median_old180": 0.0909,
+   "median_young30_boot_ci95": [
+    -0.0461,
+    0.4612
+   ],
+   "median_old180_boot_ci95": [
+    -0.041,
+    0.537
+   ],
+   "H5_supported": false
+  }
+ },
+ "R1_7_holm_young30_vs_old180": {
+  "cabral_test": 0.0039,
+  "apachejit": 0.7422
+ },
+ "R1_3_flipped": {
+  "apachejit": {
+   "median_share_flipped_young30": 0.1157,
+   "median_recovery_young30": 0.3432,
+   "median_share_flipped_old180": 0.542,
+   "median_recovery_old180": 0.0909,
+   "median_recovery_per_share_young30": 2.6892,
+   "median_recovery_per_share_old180": 0.169
+  },
+  "cabral_test": {
+   "median_share_flipped_young30": 0.0814,
+   "median_recovery_young30": 0.7559,
+   "median_share_flipped_old180": 0.6809,
+   "median_recovery_old180": 0.0554,
+   "median_recovery_per_share_young30": 7.5444,
+   "median_recovery_per_share_old180": 0.0886
+  }
+ },
+ "R1_8_within_benchmark_spearman": {
+  "apachejit": {
+   "commits_per_30d": [
+    0.524,
+    0.183
+   ],
+   "share_found_within_30d": [
+    0.357,
+    0.385
+   ]
+  },
+  "cabral_test": {
+   "commits_per_30d": [
+    0.515,
+    0.128
+   ],
+   "share_found_within_30d": [
+    0.455,
+    0.187
+   ]
+  }
+ },
+ "R1_12_mean_seed_sd_gmean": {
+  "E1": 0.0026,
+  "E8": 0.0035
+ }
+}

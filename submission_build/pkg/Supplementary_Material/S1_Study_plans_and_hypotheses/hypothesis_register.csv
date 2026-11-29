@@ -1,0 +1,28 @@
+Hypothesis,Data,Status,Result
+H1 LAW beats best baseline by ≥ 0.02,Cabral test,confirmatory,refuted
+H6 replication,ApacheJIT; FreshJIT,confirmatory,refuted (ties)
+H2 policy differences are mostly operating-point differences,dev,exploratory,supported
+H3 rate-matching threshold,dev,exploratory,refuted
+"H7, H8 uncertainty-based inspection; inspection gain > policy spread",dev,exploratory,refuted
+"H9a, H9b threshold gain per policy; spread < gain",ApacheJIT,exploratory,refuted; narrowly supported
+"H5 young-30 recovers ≥ 0.5, old-180 ≤ 0.2",Cabral test / ApacheJIT / FreshJIT,exploratory / confirmatory / confirmatory,supported / refuted / supported
+H10 per-label value young-30 > old-180,FreshJIT,confirmatory,supported (8/8)
+H11 commit density explains share,26 projects,exploratory,refuted
+"H12, H12b shuffle reduces advantage and cost",26 projects,exploratory,supported
+H13 second learner,26 projects,exploratory,supported at the criterion boundary
+H14 same-defect timing,26 projects,exploratory,supported
+"H15, H15b graded dose-response",26 projects,exploratory,supported
+H16 fast feedback,26 projects,exploratory,supported
+"H17, H17b Criteo per-label value; shuffle",Criteo,confirmatory,supported
+H18a late-window scoring,26 projects,exploratory,supported
+H18b learning-curve explanation of residual,26 projects,exploratory,refuted
+H19 timing × shuffle,26 projects,exploratory,supported
+H20 forgetting learner,26 projects,exploratory,supported
+H21 age curve,26 projects,exploratory,supported
+"H22, H23 age curve; half-life in 20–120 days",FreshJIT-2,confirmatory,supported
+H24 Criteo age curve; half-life < 7 days,Criteo,confirmatory,supported
+"H25a, H25b count-matched gradient; young > random",34 projects,exploratory,supported
+"H26a, H26b equal-budget inspection",34 projects,exploratory,supported (small effect)
+"H27, H28 drift measure predicts advantage",31 projects,exploratory,refuted
+H29 drift per day larger for Criteo,"Criteo, software",descriptive only,not tested
+"H30 20% budget, effort-aware recall",34 projects,exploratory,refuted

@@ -44,6 +44,7 @@ We separate confirmatory evidence, where the hypothesis was fixed before the dat
 **Ageing of defect data.** McIntosh and Kamei (2018) find that JIT models' AUC and Brier score "drop considerably one year after being trained" and that the importance of change properties fluctuates. Studies of dormant defects (Chen et al. 2014; Ahluwalia et al. 2019; Falessi et al. 2021) show that long-hidden defects mislabel training data in release-based prediction. Jimenez et al. (2019) show that realistic labelling changes conclusions in vulnerability prediction. Our results are consistent with McIntosh and Kamei's: old labelled data matter little for the current model. We add a measurement of the missing labels themselves.
 
 **Delayed labels and freshness outside software engineering.**
+
 - *Fraud detection.* Dal Pozzolo et al. (2018) note that "investigators' feedbacks are the most recent supervised information". They train separate classifiers on these feedbacks and on delayed supervised samples.
 - *Conversion-rate prediction.* Chapelle (2014) introduced the weight that LAW uses, and Ktena et al. (2019), FSIW (Yasui et al. 2020), ES-DFM (Yang et al. 2021), DEFER (Gu et al. 2021), DEFUSE (Chen et al. 2022), ULC (Wang et al. 2023) and Yasui and Kato (2022) refine or reweight it. Li et al. (2021) and Gao and Yang (2022) combine models for different delay windows.
 - *Streams and continual learning.* Csaba et al. (2024) show that accuracy falls with label delay. Castellani et al. (2022) weight labels by arrival time in active learning under latency. Žliobaitė (2010), Grzenda et al. (2020) and Gomes et al. (2022) study detection, evaluation and semi-supervised learning with delayed labels.
@@ -85,6 +86,7 @@ Forgetting mechanisms assume that the value of an example decays with its age: e
 **ApacheJIT.** We used the 8 Apache projects with at least 2000 commits that do not overlap the Cabral test set. Discovery time is the earliest linked fix date. ApacheJIT is a curated sample, not a full history, and its 'lt' metric is unavailable.
 
 **FreshJIT and FreshJIT-2 (this study).** We mined repositories with a Commit Guru-style procedure (`scripts/mine_freshjit.py`), the approach used to build the Cabral data:
+
 - *Commits and fixes.* Non-merge commits are ordered by author time. A fix commit is one whose message matches a bug-fix keyword pattern.
 - *Defect-inducing commits (SZZ).* The lines each fix deletes or modifies in source files are blamed on its parent (`git blame -w`). Blank and comment-only lines are ignored, and fixes touching more than 50 source files are skipped.
 - *Discovery time.* The earliest fix blaming a commit.
@@ -114,6 +116,7 @@ Candidate lists and the inclusion rule (≥ 2500 commits, ≥ 5 years, ≥ 300 d
 | junit5 | FreshJIT-2 | 11181 | 885 | 903 | 514 | 11.48 |
 
 **Criteo.** The Criteo attribution dataset (Diemert et al. 2017; 30 days of display-advertising traffic; CC BY-NC-SA 4.0) was used for post-click conversion:
+
 - *Rows and labels.* Clicked impressions only. The label is conversion within 30 days, and the discovery time is the conversion timestamp.
 - *Features.* Nine categorical context variables, coded in order of first appearance so that no future information enters, plus cost and time since last click. Post-outcome columns were excluded.
 - *Streams.* The 8 campaigns with the most conversions (39442–194847 clicks; median conversion delays 0.003–6.8 days).
@@ -199,6 +202,7 @@ There is no H4. Experiment identifiers (E0–E28) map to job specifications in `
 **Against the waiting-time family.** LAW beat Wait-W90 on the Cabral test projects (+0.0417, Holm p = 0.0195) and on FreshJIT (+0.0587, Holm p = 0.0469), but not on ApacheJIT (+0.0087).
 
 **Ablation (Cabral test).**
+
 - Latency-corrected threshold: +0.0798, the dominant component.
 - Model prior: +0.023.
 - Truncation-corrected estimator: +0.0026 (Holm p = 0.0195), practically negligible.
@@ -233,6 +237,7 @@ On the development projects, the last 30 days of labels recovered about 81% of t
 **Confirmatory (H10, FreshJIT).** Recent labels were worth more per corrected label on 8 of 8 projects (median 6.4272 against 0.1049; one-sided p = 0.0039).
 
 **Exploratory.**
+
 - The share of the gap held by the last 30 days differed between benchmarks: 0.7559 on the Cabral test projects, 0.3432 on ApacheJIT. A pre-registered density explanation for this was refuted (H11: Spearman ρ = 0.333, within-benchmark permutation p = 0.0633).
 - On ApacheJIT the young labels were still worth more per label on 6 of 8 projects. The exceptions were activemq and groovy.
 
@@ -255,6 +260,7 @@ The ratio v assumes linear returns, and old bands hold many more wrong labels. W
 ### 5.4 The age curve and the half-life of a label
 
 Six age bands show the shape of the decay (Table 8, Figure 2):
+
 - **26 projects (H21, exploratory).** Value per corrected label fell monotonically with age (median ρ = −0.943, p = 9.7 × 10⁻⁶).
 - **The half-life.** The decline looked exponential, so before mining FreshJIT-2 we predicted that its log-linear half-life would lie between 20 and 120 days (H22, H23). The curve was monotone on FreshJIT-2 (median ρ = −1, p = 0.0039). The median half-life was 68.8 days (per project 48.6–139.8; median R² 0.907).
 - **Criteo (H24).** We predicted a half-life below 7 days. The curve was monotone on 8 of 8 campaigns (p = 0.0039), with a median half-life of 2.57 days (median R² 0.95).
@@ -295,12 +301,14 @@ Software bands 1–6: 0–7, 7–30, 30–90, 90–180, 180–365 days and over 
 | Latency cost (AUC gap) | 0.076 | 0.069 | 0.0419 | 0.0266 |
 
 **What the shuffles show** (all exploratory):
+
 - **Most of the cost depends on temporal structure.** Removing it cut the latency cost by about two thirds and halved the recency advantage (H12, H12b).
 - **Dose-response.** Removing it in graded steps lowered both monotonically. The median per-project ρ was −1, with p = 1.2 × 10⁻⁵ for the advantage and 1.7 × 10⁻⁶ for the cost (H15, H15b; Figure 3).
 - **Not an artefact of scarce early data.** Scoring only the second half of each stream made the recency effect larger: 9.0174 against 0.1645 per label, on 25 of 26 projects (H18a, p = 5.5 × 10⁻⁶).
 - **Timing value is mostly temporal structure.** The early-versus-late value of the same defects shrank from 0.0452 to 0.01 AUC without temporal structure (H19, p = 1.5 × 10⁻⁸).
 
 **What remains unexplained:**
+
 - **The residual.** A drift-free residual remains: recent labels are still worth more per label after shuffling. Our pre-registered learning-curve explanation of it failed (H18b, p = 0.129).
 - **Between-project differences.** A direct drift measure did not predict how strongly the effect shows per project. That measure is the AUC of a model trained on 30–180-day-old data minus that of one trained on data older than a year, with true labels and equal sizes. Over 31 projects with enough data, ρ = −0.179 (p = 0.7672) and −0.035 (p = 0.5389) (H27, H28).
 - **Drift versus clustering.** The shuffle removes drift and also short-range clustering of labels. We call the mechanism temporal dependence, and do not claim that it is drift in the narrow sense.
@@ -328,6 +336,7 @@ Software bands 1–6: 0–7, 7–30, 30–90, 90–180, 180–365 days and over 
 ## 8 What it means in practice
 
 **Equal-budget inspection (H26, H30; Figure 4).** On top of ODaSC-kNN-W30 we spent a fixed budget on inspections that reveal true labels. They went either to the riskiest new commits at commit time (HumLa-style) or to the riskiest commits older than 180 days.
+
 - **5% budget.** Inspecting new commits gave a higher ROC-AUC than inspecting old ones on 30 of 34 projects (mean 0.7844 against 0.7786; p = 2.6 × 10⁻⁸). It gave a higher G-mean than no inspection on 28 of 34 (0.7086 against 0.7047; p = 7.5 × 10⁻⁵).
 - **Budget sweep.** Median ROC-AUC rose with the budget only when it was spent on new commits: 0.782 without inspection, 0.7843, 0.7964 and 0.8013 at 1%, 10% and 20%, against 0.7816, 0.7845 and 0.7845 for old commits.
 - **Decisions.** At 20%, effort-aware recall at 20% of changed lines did not separate new from old inspections (0.1508 against 0.1334, p = 0.5), and the median G-mean gain was 0.0088 (H30 refuted).
@@ -339,6 +348,7 @@ This confirms the design choice of HumLa (Song et al. 2023), which inspects new 
 **Figure 4.** ROC-AUC against inspection budget, new versus old commits (`figures/fig_budget.png`).
 
 **For research.**
+
 - Compare label policies only after giving each the same latency-aware operating point.
 - Report the ranking gap to an oracle separately from decision metrics.
 - Use count-matched age-band oracles and the delay-preserving shuffle to say where a method gains.
@@ -362,6 +372,7 @@ These checks transfer to any setting with late, one-sided labels, such as fraud 
 ## 10 Conclusion
 
 We set out to reduce the cost of verification latency in online JIT-SDP with a better label policy, and failed. Measuring where the cost sits proved more useful. The missing labels that matter are the newest ones:
+
 - per corrected label they are worth far more than old ones, on repositories mined after we fixed this hypothesis and in advertising data;
 - the same holds when the number of corrected labels is held fixed;
 - their value halves within weeks in software and within days for conversions.
@@ -402,6 +413,7 @@ Most of this depends on temporal structure. The practical lever is to obtain rec
 | plan_v13 | after an internal novelty review | direct drift measure (H27, H28), budget sweep (H30), pooled half-life | all earlier results |
 
 Further deviations:
+
 - **Interval types.** plan_v3 specified bootstrap CIs. Equivalence statements use paired t-intervals, and other CIs are percentile bootstrap.
 - **The ±0.02 margin.** It was fixed in plan_v1 as a "non-trivial effect" threshold and later also used as the equivalence margin.
 - **H27/H28 sample size.** The drift measure was pre-registered for 34 projects and used 31; three had too few labelled commits in one of the age pools.
