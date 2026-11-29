@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "fj_scrapy",
+    "method": "oracle_kmatch",
+    "variant": "km_0_30",
+    "seed": 101,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 0,
+    "oracle_hi": 30,
+    "gmean": 0.524255048801828,
+    "r0": 0.930141173046136,
+    "r1": 0.2954856361149111,
+    "rdiff": 0.6346555369312249,
+    "auc": 0.746328917448998,
+    "mcc": 0.2748816361867244,
+    "n_eval": 8333,
+    "seconds": 13.32,
+    "n_inspected": 0,
+    "job_id": "E25_fj_scrapy_km_0_30_s101",
+    "written": "2026-11-29T10:49:57+00:00",
+    "cycle": 6
+  }
+]

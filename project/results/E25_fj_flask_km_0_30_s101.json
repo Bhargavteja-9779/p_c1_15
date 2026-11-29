@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "fj_flask",
+    "method": "oracle_kmatch",
+    "variant": "km_0_30",
+    "seed": 101,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 0,
+    "oracle_hi": 30,
+    "gmean": 0.5263338572556268,
+    "r0": 0.9567438692098093,
+    "r1": 0.28955223880597014,
+    "rdiff": 0.6671916304038391,
+    "auc": 0.7846160884948554,
+    "mcc": 0.29566351928690404,
+    "n_eval": 3271,
+    "seconds": 3.7,
+    "n_inspected": 0,
+    "job_id": "E25_fj_flask_km_0_30_s101",
+    "written": "2026-11-29T10:46:37+00:00",
+    "cycle": 6
+  }
+]

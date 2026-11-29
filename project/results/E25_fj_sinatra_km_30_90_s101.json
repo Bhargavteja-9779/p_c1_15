@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "fj_sinatra",
+    "method": "oracle_kmatch",
+    "variant": "km_30_90",
+    "seed": 101,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.39075367312702874,
+    "r0": 0.961038961038961,
+    "r1": 0.1588785046728972,
+    "rdiff": 0.8021604563660638,
+    "auc": 0.7173815929657051,
+    "mcc": 0.17904150172718059,
+    "n_eval": 3200,
+    "seconds": 3.53,
+    "n_inspected": 0,
+    "job_id": "E25_fj_sinatra_km_30_90_s101",
+    "written": "2026-11-29T10:50:22+00:00",
+    "cycle": 6
+  }
+]

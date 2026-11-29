@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "broadleaf",
+    "method": "oracle_kmatch",
+    "variant": "km_any",
+    "seed": 100,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 0,
+    "oracle_hi": -1,
+    "gmean": 0.5445341723790841,
+    "r0": 0.9371565590968128,
+    "r1": 0.3164012053379251,
+    "rdiff": 0.6207553537588877,
+    "auc": 0.7858006356483213,
+    "mcc": 0.3161010638731277,
+    "n_eval": 12332,
+    "seconds": 31.65,
+    "n_inspected": 0,
+    "job_id": "E25_broadleaf_km_any_s100",
+    "written": "2026-11-29T10:40:09+00:00",
+    "cycle": 6
+  }
+]

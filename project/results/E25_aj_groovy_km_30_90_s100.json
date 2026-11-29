@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "aj_groovy",
+    "method": "oracle_kmatch",
+    "variant": "km_30_90",
+    "seed": 100,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.5010621504047079,
+    "r0": 0.9442700156985872,
+    "r1": 0.26588081204977076,
+    "rdiff": 0.6783892036488164,
+    "auc": 0.6693844267342723,
+    "mcc": 0.28973676955770405,
+    "n_eval": 6623,
+    "seconds": 10.27,
+    "n_inspected": 0,
+    "job_id": "E25_aj_groovy_km_30_90_s100",
+    "written": "2026-11-29T10:35:13+00:00",
+    "cycle": 6
+  }
+]

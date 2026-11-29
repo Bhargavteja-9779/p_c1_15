@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "fj_celery",
+    "method": "oracle_kmatch",
+    "variant": "km_365_inf",
+    "seed": 101,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 365,
+    "oracle_hi": 1000000000.0,
+    "gmean": 0.5408676565185946,
+    "r0": 0.9364978902953587,
+    "r1": 0.31237424547283704,
+    "rdiff": 0.6241236448225216,
+    "auc": 0.7639905095127729,
+    "mcc": 0.30522452296406194,
+    "n_eval": 11468,
+    "seconds": 21.27,
+    "n_inspected": 0,
+    "job_id": "E25_fj_celery_km_365_inf_s101",
+    "written": "2026-11-29T10:45:52+00:00",
+    "cycle": 6
+  }
+]

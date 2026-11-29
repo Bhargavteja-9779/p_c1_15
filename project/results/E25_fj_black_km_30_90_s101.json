@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "fj_black",
+    "method": "oracle_kmatch",
+    "variant": "km_30_90",
+    "seed": 101,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.5487140938672432,
+    "r0": 0.9626865671641791,
+    "r1": 0.31275720164609055,
+    "rdiff": 0.6499293655180886,
+    "auc": 0.8112431668816411,
+    "mcc": 0.36683725886706814,
+    "n_eval": 1583,
+    "seconds": 1.99,
+    "n_inspected": 0,
+    "job_id": "E25_fj_black_km_30_90_s101",
+    "written": "2026-11-29T10:45:04+00:00",
+    "cycle": 6
+  }
+]

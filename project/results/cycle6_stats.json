@@ -1,0 +1,53 @@
+{
+ "generated": "2026-11-29T10:34:04+00:00",
+ "S1_half_life_nls": {
+  "apachejit": {
+   "n": 8,
+   "median_days": 20.53,
+   "boot_ci95": [
+    4.36,
+    78.48
+   ]
+  },
+  "cabral_test": {
+   "n": 10,
+   "median_days": 11.88,
+   "boot_ci95": [
+    10.1,
+    22.36
+   ]
+  },
+  "criteo": {
+   "n": 8,
+   "median_days": 1.61,
+   "boot_ci95": [
+    1.03,
+    1.99
+   ]
+  },
+  "freshjit": {
+   "n": 8,
+   "median_days": 24.51,
+   "boot_ci95": [
+    10.13,
+    57.3
+   ]
+  },
+  "freshjit2": {
+   "n": 8,
+   "median_days": 35.63,
+   "boot_ci95": [
+    14.78,
+    142.59
+   ]
+  },
+  "all_software": {
+   "n": 34,
+   "median_days": 18.27,
+   "boot_ci95": [
+    12.03,
+    35.59
+   ]
+  }
+ }
+}

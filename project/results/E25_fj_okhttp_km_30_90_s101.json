@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "fj_okhttp",
+    "method": "oracle_kmatch",
+    "variant": "km_30_90",
+    "seed": 101,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.5216139740533996,
+    "r0": 0.9210019267822736,
+    "r1": 0.29541864139020535,
+    "rdiff": 0.6255832853920682,
+    "auc": 0.7835921147018865,
+    "mcc": 0.2536527013171979,
+    "n_eval": 3747,
+    "seconds": 4.92,
+    "n_inspected": 0,
+    "job_id": "E25_fj_okhttp_km_30_90_s101",
+    "written": "2026-11-29T10:48:22+00:00",
+    "cycle": 6
+  }
+]

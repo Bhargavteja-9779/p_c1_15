@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "aj_flink",
+    "method": "oracle_kmatch",
+    "variant": "km_any",
+    "seed": 100,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 0,
+    "oracle_hi": -1,
+    "gmean": 0.7167133259616952,
+    "r0": 0.8982661374556089,
+    "r1": 0.5718550106609808,
+    "rdiff": 0.32641112679462814,
+    "auc": 0.8150191327524838,
+    "mcc": 0.5058515347431546,
+    "n_eval": 7132,
+    "seconds": 17.26,
+    "n_inspected": 0,
+    "job_id": "E25_aj_flink_km_any_s100",
+    "written": "2026-11-29T10:35:05+00:00",
+    "cycle": 6
+  }
+]

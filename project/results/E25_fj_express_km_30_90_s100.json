@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "fj_express",
+    "method": "oracle_kmatch",
+    "variant": "km_30_90",
+    "seed": 100,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.3215794515670096,
+    "r0": 0.9738089862271393,
+    "r1": 0.10619469026548672,
+    "rdiff": 0.8676142959616526,
+    "auc": 0.7234420029958086,
+    "mcc": 0.14416515266383106,
+    "n_eval": 5107,
+    "seconds": 5.98,
+    "n_inspected": 0,
+    "job_id": "E25_fj_express_km_30_90_s100",
+    "written": "2026-11-29T10:46:10+00:00",
+    "cycle": 6
+  }
+]

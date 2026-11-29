@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "camel",
+    "method": "oracle_kmatch",
+    "variant": "km_0_30",
+    "seed": 100,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 0,
+    "oracle_hi": 30,
+    "gmean": 0.6214831883616748,
+    "r0": 0.8855962460471284,
+    "r1": 0.43613707165109034,
+    "rdiff": 0.44945917439603805,
+    "auc": 0.7777033759241905,
+    "mcc": 0.34552872167656834,
+    "n_eval": 25384,
+    "seconds": 96.98,
+    "n_inspected": 0,
+    "job_id": "E25_camel_km_0_30_s100",
+    "written": "2026-11-29T10:41:43+00:00",
+    "cycle": 6
+  }
+]

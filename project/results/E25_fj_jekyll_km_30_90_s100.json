@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "fj_jekyll",
+    "method": "oracle_kmatch",
+    "variant": "km_30_90",
+    "seed": 100,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 30,
+    "oracle_hi": 90,
+    "gmean": 0.49781666944997927,
+    "r0": 0.9329047340736412,
+    "r1": 0.2656449553001277,
+    "rdiff": 0.6672597787735135,
+    "auc": 0.7833777085092105,
+    "mcc": 0.1986649880377623,
+    "n_eval": 9338,
+    "seconds": 15.94,
+    "n_inspected": 0,
+    "job_id": "E25_fj_jekyll_km_30_90_s100",
+    "written": "2026-11-29T10:47:00+00:00",
+    "cycle": 6
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E25",
+    "project": "brackets",
+    "method": "oracle_kmatch",
+    "variant": "km_0_30",
+    "seed": 101,
+    "split": "count_matched",
+    "shuffle_xy": false,
+    "oracle_lo": 0,
+    "oracle_hi": 30,
+    "gmean": 0.6547386991006336,
+    "r0": 0.913106096975516,
+    "r1": 0.4694774961200207,
+    "rdiff": 0.4436286008554953,
+    "auc": 0.8175388144876071,
+    "mcc": 0.42553250433326023,
+    "n_eval": 16364,
+    "seconds": 39.13,
+    "n_inspected": 0,
+    "job_id": "E25_brackets_km_0_30_s101",
+    "written": "2026-11-29T10:37:44+00:00",
+    "cycle": 6
+  }
+]
