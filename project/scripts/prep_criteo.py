@@ -7,7 +7,8 @@ dropped. Writes data/criteo/<campaign>.csv and data/criteo/meta.json. Idempotent
 import os, json, numpy as np, pandas as pd
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 OUT = os.path.join(ROOT, "data", "criteo"); os.makedirs(OUT, exist_ok=True)
-if os.path.exists(os.path.join(OUT, "meta.json")):
+import glob as _glob
+if os.path.exists(os.path.join(OUT, "meta.json")) and len(_glob.glob(os.path.join(OUT, "*.csv"))) >= 8:
     print("exists"); raise SystemExit
 cols = ["timestamp", "campaign", "conversion", "conversion_timestamp", "click", "cost", "time_since_last_click"] + [f"cat{i}" for i in range(1, 10)]
 d = pd.read_csv(os.path.join(ROOT, "data", "criteo_raw", "criteo_attribution_dataset.tsv.gz"), sep="\t", usecols=cols)
