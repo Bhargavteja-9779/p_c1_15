@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "aj_flink",
+    "method": "oracle",
+    "variant": "oracle_blk2000",
+    "seed": 101,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 2000,
+    "gmean": 0.7886593901372337,
+    "r0": 0.8692156219232031,
+    "r1": 0.7155688622754491,
+    "rdiff": 0.15364675964775398,
+    "auc": 0.8793789653568291,
+    "mcc": 0.575207919826593,
+    "n_eval": 8432,
+    "seconds": 17.27,
+    "n_inspected": 0,
+    "job_id": "E16_aj_flink_oracle_blk2000_s101",
+    "written": "2026-11-29T00:19:10+00:00",
+    "cycle": 4
+  }
+]

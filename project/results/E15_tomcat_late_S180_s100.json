@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E15",
+    "project": "tomcat",
+    "method": "nowait",
+    "variant": "late_S180",
+    "seed": 100,
+    "split": "timing",
+    "shuffle_xy": false,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 180,
+    "gmean": 0.3506343131357073,
+    "r0": 0.9699168433067015,
+    "r1": 0.12675769309150195,
+    "rdiff": 0.8431591502151995,
+    "auc": 0.7036326595930019,
+    "mcc": 0.18729176466628242,
+    "n_eval": 17173,
+    "seconds": 39.4,
+    "n_inspected": 0,
+    "job_id": "E15_tomcat_late_S180_s100",
+    "written": "2026-11-29T00:16:59+00:00",
+    "cycle": 4
+  }
+]

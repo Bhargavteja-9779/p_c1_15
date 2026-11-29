@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "aj_kafka",
+    "method": "nowait",
+    "variant": "nowait_blk2000",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 2000,
+    "gmean": 0.7589065860134571,
+    "r0": 0.8380503144654088,
+    "r1": 0.6872370266479664,
+    "rdiff": 0.1508132878174424,
+    "auc": 0.8517977012710929,
+    "mcc": 0.52830170609127,
+    "n_eval": 1349,
+    "seconds": 1.46,
+    "n_inspected": 0,
+    "job_id": "E16_aj_kafka_nowait_blk2000_s100",
+    "written": "2026-11-29T00:22:50+00:00",
+    "cycle": 4
+  }
+]

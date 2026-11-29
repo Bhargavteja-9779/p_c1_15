@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E16",
+    "project": "aj_ignite",
+    "method": "oracle_old",
+    "variant": "oracle_old_H180_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "oracle_H": 180,
+    "gmean": 0.6962063148546088,
+    "r0": 0.9309448926569124,
+    "r1": 0.5206572769953052,
+    "rdiff": 0.4102876156616072,
+    "auc": 0.7955889537507647,
+    "mcc": 0.5014050416150109,
+    "n_eval": 9443,
+    "seconds": 17.55,
+    "n_inspected": 0,
+    "job_id": "E16_aj_ignite_oracle_old_H180_blk500_s100",
+    "written": "2026-11-29T00:22:35+00:00",
+    "cycle": 4
+  }
+]

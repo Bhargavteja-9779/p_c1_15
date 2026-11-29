@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "brackets",
+    "method": "oracle",
+    "variant": "oracle_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.786536342036597,
+    "r0": 0.843242378170761,
+    "r1": 0.7336436514093613,
+    "rdiff": 0.1095987267613997,
+    "auc": 0.8831450605812837,
+    "mcc": 0.538407704047402,
+    "n_eval": 16364,
+    "seconds": 28.45,
+    "n_inspected": 0,
+    "job_id": "E16_brackets_oracle_blk500_s100",
+    "written": "2026-11-29T00:23:59+00:00",
+    "cycle": 4
+  }
+]

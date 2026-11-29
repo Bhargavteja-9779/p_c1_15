@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "aj_flink",
+    "method": "nowait",
+    "variant": "nowait_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.7072959328844712,
+    "r0": 0.882687338501292,
+    "r1": 0.5667550839964633,
+    "rdiff": 0.31593225450482865,
+    "auc": 0.8013228900358009,
+    "mcc": 0.48136237717493635,
+    "n_eval": 6132,
+    "seconds": 16.93,
+    "n_inspected": 0,
+    "job_id": "E16_aj_flink_nowait_blk500_s100",
+    "written": "2026-11-29T00:18:56+00:00",
+    "cycle": 4
+  }
+]

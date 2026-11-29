@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E15",
+    "project": "aj_kafka",
+    "method": "nowait",
+    "variant": "late_S180",
+    "seed": 100,
+    "split": "timing",
+    "shuffle_xy": false,
+    "reveal_min_delay": 180,
+    "reveal_at_age": 180,
+    "gmean": 0.7608423478624067,
+    "r0": 0.8008849557522124,
+    "r1": 0.7228017883755589,
+    "rdiff": 0.07808316737665355,
+    "auc": 0.8452712237711514,
+    "mcc": 0.525397593246954,
+    "n_eval": 1349,
+    "seconds": 1.52,
+    "n_inspected": 0,
+    "job_id": "E15_aj_kafka_late_S180_s100",
+    "written": "2026-11-29T00:11:27+00:00",
+    "cycle": 4
+  }
+]

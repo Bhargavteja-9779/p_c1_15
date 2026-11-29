@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "brackets",
+    "method": "nowait",
+    "variant": "nowait_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.605148881503862,
+    "r0": 0.9447067296151076,
+    "r1": 0.3876389966382208,
+    "rdiff": 0.5570677329768867,
+    "auc": 0.8307104643826698,
+    "mcc": 0.4146787662175297,
+    "n_eval": 16364,
+    "seconds": 32.03,
+    "n_inspected": 0,
+    "job_id": "E16_brackets_nowait_blk500_s100",
+    "written": "2026-11-29T00:23:31+00:00",
+    "cycle": 4
+  }
+]

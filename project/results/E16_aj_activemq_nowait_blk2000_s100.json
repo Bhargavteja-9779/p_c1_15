@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "aj_activemq",
+    "method": "nowait",
+    "variant": "nowait_blk2000",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 2000,
+    "gmean": 0.5725542378966403,
+    "r0": 0.9120879120879121,
+    "r1": 0.3594153052450559,
+    "rdiff": 0.5526726068428562,
+    "auc": 0.6709962310210147,
+    "mcc": 0.3282833770686971,
+    "n_eval": 4257,
+    "seconds": 5.46,
+    "n_inspected": 0,
+    "job_id": "E16_aj_activemq_nowait_blk2000_s100",
+    "written": "2026-11-29T00:17:43+00:00",
+    "cycle": 4
+  }
+]

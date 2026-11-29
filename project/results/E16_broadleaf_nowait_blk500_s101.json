@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "broadleaf",
+    "method": "nowait",
+    "variant": "nowait_blk500",
+    "seed": 101,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.559107648392808,
+    "r0": 0.9431024156518267,
+    "r1": 0.33146067415730335,
+    "rdiff": 0.6116417414945234,
+    "auc": 0.7956889353700936,
+    "mcc": 0.3447871122762465,
+    "n_eval": 12332,
+    "seconds": 27.36,
+    "n_inspected": 0,
+    "job_id": "E16_broadleaf_nowait_blk500_s101",
+    "written": "2026-11-29T00:25:29+00:00",
+    "cycle": 4
+  }
+]

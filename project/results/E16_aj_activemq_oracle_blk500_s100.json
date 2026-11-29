@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "aj_activemq",
+    "method": "oracle",
+    "variant": "oracle_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.7176426159654388,
+    "r0": 0.8171021377672208,
+    "r1": 0.6302895322939867,
+    "rdiff": 0.1868126054732342,
+    "auc": 0.802282189505314,
+    "mcc": 0.4219407390733397,
+    "n_eval": 5557,
+    "seconds": 5.94,
+    "n_inspected": 0,
+    "job_id": "E16_aj_activemq_oracle_blk500_s100",
+    "written": "2026-11-29T00:17:50+00:00",
+    "cycle": 4
+  }
+]

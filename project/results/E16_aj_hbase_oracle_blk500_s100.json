@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "aj_hbase",
+    "method": "oracle",
+    "variant": "oracle_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.7811603248333856,
+    "r0": 0.7509813542688911,
+    "r1": 0.8125520688697584,
+    "rdiff": 0.06157071460086727,
+    "auc": 0.8664376431255193,
+    "mcc": 0.5626543440774688,
+    "n_eval": 7677,
+    "seconds": 11.93,
+    "n_inspected": 0,
+    "job_id": "E16_aj_hbase_oracle_blk500_s100",
+    "written": "2026-11-29T00:20:48+00:00",
+    "cycle": 4
+  }
+]

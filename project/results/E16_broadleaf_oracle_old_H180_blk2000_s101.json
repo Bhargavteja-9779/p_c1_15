@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E16",
+    "project": "broadleaf",
+    "method": "oracle_old",
+    "variant": "oracle_old_H180_blk2000",
+    "seed": 101,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 2000,
+    "oracle_H": 180,
+    "gmean": 0.6280801051316788,
+    "r0": 0.9177082291770823,
+    "r1": 0.42985842985842987,
+    "rdiff": 0.4878497993186524,
+    "auc": 0.811250942687799,
+    "mcc": 0.38323058239215524,
+    "n_eval": 12332,
+    "seconds": 26.67,
+    "n_inspected": 0,
+    "job_id": "E16_broadleaf_oracle_old_H180_blk2000_s101",
+    "written": "2026-11-29T00:26:23+00:00",
+    "cycle": 4
+  }
+]

@@ -30,7 +30,7 @@ ref = base.groupby(["project", "variant"]).auc.mean().unstack()
 
 # ---------------- H14 same-commit timing
 e15 = df[df.experiment == "E15"]
-if len(e15):
+if len(e15) == 104:
     a = e15.groupby(["project", "variant"]).auc.mean().unstack().join(ref[["nowait"]])
     g_e, g_l = a.early_S180 - a.nowait, a.late_S180 - a.nowait
     ratio = np.where(g_l > 0, g_e / g_l, np.where(g_e > 0, np.inf, np.nan))
@@ -43,7 +43,7 @@ if len(e15):
 
 # ---------------- H15 / H15b graded drift
 e16 = df[df.experiment == "E16"]; e13 = df[(df.experiment == "E13") & df.seed.isin(S2)]
-if len(e16) and len(e13):
+if len(e16) == 416 and len(e13):
     rows = []
     for p in projects:
         d = load_any(p); lv = {}
@@ -68,7 +68,7 @@ if len(e16) and len(e13):
 
 # ---------------- H16 fast feedback
 e17 = df[df.experiment == "E17"]
-if len(e17):
+if len(e17) == 156:
     a = e17.groupby(["project", "variant"]).auc.mean().unstack().join(ref[["nowait", "oracle"]])
     gap = a.oracle - a.nowait; rec = {f: (a[f"fast_{f}"] - a.nowait) / gap for f in [10, 25, 50]}
     pd.DataFrame(rec).round(4).to_csv(T / "cycle4_E17_fast_feedback.csv")
@@ -79,7 +79,7 @@ if len(e17):
 
 # ---------------- H17 / H17b Criteo
 e18 = df[df.experiment == "E18"]
-if len(e18):
+if len(e18) == 192:
     rows = []
     for p, g in e18.groupby("project"):
         d = load_any(p); n = len(d); warm, step = int(n * 0.05), max(100, int(n * 0.02))

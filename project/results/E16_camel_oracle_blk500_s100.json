@@ -1,0 +1,24 @@
+[
+  {
+    "experiment": "E16",
+    "project": "camel",
+    "method": "oracle",
+    "variant": "oracle_blk500",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 500,
+    "gmean": 0.7055450427239718,
+    "r0": 0.8489267322694132,
+    "r1": 0.586380176745798,
+    "rdiff": 0.26254655552361517,
+    "auc": 0.8229244678498802,
+    "mcc": 0.4213176055995519,
+    "n_eval": 25384,
+    "seconds": 80.45,
+    "n_inspected": 0,
+    "job_id": "E16_camel_oracle_blk500_s100",
+    "written": "2026-11-29T00:29:34+00:00",
+    "cycle": 4
+  }
+]

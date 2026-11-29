@@ -79,3 +79,4 @@ timestamp,cycle,variant_id,description,data_split_used,metric,value,outcome,note
 2026-11-28T23:29:21+00:00,3,E11_H10,per-label value young30 vs old180 on FreshJIT,freshjit 8 projects seeds 100-104,median v_young / v_old,6.4272/0.1049,H10 supported p=0.0039; H5_rep supported; H11 refuted p=0.0633,pre-registered plan_v6
 2026-11-28T23:59:49+00:00,3,E13_H12,drift-destroying shuffle control,26 held-out projects seeds 100-102,median adv unshuf/shuf; gap unshuf/shuf,5.9036/2.3482; 0.0774/0.0285,H12 supported p=0.00018; H12b supported p=1.5e-8,plan_v7
 2026-11-29T00:01:40+00:00,3,E14_H13,decomposition with logistic regression,26 held-out projects seeds 100-102,projects v_young>v_old; p,20/24; 0.0245,H13 supported (boundary),plan_v8
+2026-11-29T00:31:35+00:00,4,E15_H14,same-commit timing contrast (delay>180 d defects revealed at age 0 vs 180),26 held-out projects seeds 100-101,median AUC gain early/late,0.056/0.0029,H14 supported 26/26 p=1.5e-8,plan_v9

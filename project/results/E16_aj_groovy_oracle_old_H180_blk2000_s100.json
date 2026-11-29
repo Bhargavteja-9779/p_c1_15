@@ -1,0 +1,25 @@
+[
+  {
+    "experiment": "E16",
+    "project": "aj_groovy",
+    "method": "oracle_old",
+    "variant": "oracle_old_H180_blk2000",
+    "seed": 100,
+    "split": "graded_drift",
+    "shuffle_xy": false,
+    "block_shuffle": 2000,
+    "oracle_H": 180,
+    "gmean": 0.6607844943654984,
+    "r0": 0.8880434782608696,
+    "r1": 0.4916833000665336,
+    "rdiff": 0.396360178194336,
+    "auc": 0.7794225558544747,
+    "mcc": 0.3944500767479555,
+    "n_eval": 7023,
+    "seconds": 9.66,
+    "n_inspected": 0,
+    "job_id": "E16_aj_groovy_oracle_old_H180_blk2000_s100",
+    "written": "2026-11-29T00:20:12+00:00",
+    "cycle": 4
+  }
+]
